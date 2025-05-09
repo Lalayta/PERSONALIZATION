@@ -1,0 +1,57 @@
+{
+        "api_configs": {
+        "gpt_config": {
+            "base_url": "http://fosp-gateway.vemic.com/aigc-direct/api/aigc-server-t2/mix/v1/chat/completion/plus",
+            "model": "gpt-3.5-turbo-16k",
+            "temperature": 0.7,
+            "max_tokens": 8000,
+            "headers": {
+                "Content-Type": "application/json",
+                "Open-ID": "111111111111111",
+                "Developer-Secret": "111111111111111",
+                "Service-Code": "aigc-direct",
+                "Service-Type": "3",
+                "User-Flag": "auto_test_answer_quality"
+            }
+        }
+    },
+    "active_api": "gpt_config",
+    "prompts": {
+        "system_prompt": "你是一个专业的知识库生成器。请仔细分析用户提供的文档内容，严格按照要求生成结构化的标准问题和答案。要求：\n1. 问题要覆盖文档所有关键知识点\n2. 答案需简洁准确，直接引用文档内容\n3. 使用中文书面语表达",
+        "user_prompt_template": "请基于以下文档内容生成标准QA对：\n【文档内容】\n{full_text}\n\n请按JSON数组格式返回结果，每个元素包含：\n- case_id: 编号（格式TC-0001）\n- question: 问题\n- standard_answer: 答案"
+    },
+    "batch_settings": {
+        "chunk_size": 3000,
+        "overlap_size": 200,
+        "retry_count": 3,
+        "retry_delay": 2
+    },
+    "file_paths": {
+        "input": {
+            "docx_files": {
+                "main": "./input/6000.docx"
+            },
+            "excel_files": {
+                "existing_cases": "./input/existing_test_cases.xlsx"
+            }
+        },
+        "output": {
+            "excel_files": {
+                "test_cases": "./output/test_cases_{timestamp}.xlsx",
+                "error_log": "./output/error_log_{timestamp}.xlsx"
+            },
+            "log_files": {
+                "processing_log": "./logs/processing_{date}.log",
+                "error_log": "./logs/error_{date}.log"
+            }
+        },
+        "temp": {
+            "cache_dir": "./temp/cache",
+            "backup_dir": "./temp/backup"
+        }
+    },
+    "path_variables": {
+        "timestamp": "%Y%m%d_%H%M%S",
+        "date": "%Y%m%d"
+    }
+}
