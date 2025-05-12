@@ -15,7 +15,7 @@ class SemanticChecker:
     def __init__(self):
         # 指定本地路径
         model_path = r"D:\Users\zhuli1001\pyprojects\bert-base-chinese"
-        model_path_miniLM = r"D:\Users\zhuli1001\pyprojects\paraphrase-multilingual-MiniLM-L12-v2"
+        model_path_miniLM = r"D:\Users\zhuli1001\pyprojects\paraphrase-multilingual-MiniLM-L12-v2" #paraphrase-multilingual-MiniLM-L12-v2
         # 初始化所有模型
         self.tfidf_vectorizer = TfidfVectorizer()
         

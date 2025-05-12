@@ -6,6 +6,7 @@ from utils.get_file_content import DocumentReader
 from utils.get_excel_content import read_excel_columns
 from utils.get_deepseek_api import call_deepseek_api
 from utils.get_chatgpt_api import call_chatgpt_api
+from utils.get_results_response import get_results_response
 from pathlib import Path
 import pandas as pd
 from openpyxl import load_workbook
@@ -143,70 +144,6 @@ def generate_wiki_collections_by_chatgpt(filepath):
     data = call_chatgpt_api(system_prompt=system_prompt,user_prompt=user_prompt)
 
     return data
-
-
-def get_results_response(response, model="deepseek"):
-    """
-    根据模型类型提取 JSON 内容：
-    - deepseek: 使用自定义逻辑清洗 <think> 标签和格式问题
-    - chatgpt: 从 response['data']['text'] 提取 ```json 包裹的内容
-    """
-    try:
-        if model.lower() == "chatgpt":
-            # 针对 ChatGPT 格式结构
-            text = response['data']['text']
-            json_match = re.search(r'```json\n(.*?)\n```', text, re.DOTALL)
-            if not json_match:
-                print("未找到 JSON 格式内容。")
-                return []
-
-            json_str = json_match.group(1)
-            json_str = re.sub(r",\s*([\]}])", r"\1", json_str)  # 安全清理尾逗号
-
-            data = json.loads(json_str)
-            if isinstance(data, list):
-                data = [item for item in data if isinstance(item, dict)]
-            return data
-
-        elif model.lower() == "deepseek":
-            # 针对 deepseek 响应结构
-            content = response['choices'][0]['message']['content']
-
-            # 1. 清理 <think> 标签
-            cleaned_content = re.sub(r"<think>.*?</think>", "", content, flags=re.DOTALL)
-
-            # 2. 清理 markdown 包裹
-            cleaned_content = re.sub(r"```json|```", "", cleaned_content)
-
-            # 3. 去空白
-            json_str = cleaned_content.strip()
-
-            # 4. 找到最后一个 } 作为截断点（避免 trailing 字符）
-            last_good_pos = json_str.rfind("}")
-            if last_good_pos == -1:
-                print("未找到 JSON 对象，返回空数组。")
-                return []
-
-            json_str = json_str[:last_good_pos + 1]
-
-            # 5. 安全清除多余逗号
-            json_str = re.sub(r",\s*([\]}])", r"\1", json_str)
-
-            # 6. 加载 JSON
-            data = json.loads(json_str)
-
-            # 7. 如果是列表，保留字典元素
-            if isinstance(data, list):
-                data = [item for item in data if isinstance(item, dict)]
-
-            return data
-
-        else:
-            raise ValueError(f"未知的模型类型: {model}")
-
-    except Exception as e:
-        print(f"[错误] 提取 JSON 时出错: {e}")
-        return None
 
 def output_wiki_collections(filepath, output_filepath, data):
     rows = []
