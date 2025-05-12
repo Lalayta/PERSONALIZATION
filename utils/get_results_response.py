@@ -9,7 +9,7 @@ def get_results_response(response, model="deepseek"):
     """
     try:
         if model.lower() == "chatgpt":
-            # 针对 ChatGPT 格式结构
+            # 提取 ```json ... ``` 包裹的 JSON 内容
             text = response['data']['text']
             json_match = re.search(r'```json\n(.*?)\n```', text, re.DOTALL)
             if not json_match:
@@ -17,45 +17,40 @@ def get_results_response(response, model="deepseek"):
                 return []
 
             json_str = json_match.group(1)
-            json_str = re.sub(r",\s*([\]}])", r"\1", json_str)  # 安全清理尾逗号
-
+            # 安全清理尾部多余的逗号
+            json_str = re.sub(r",\s*([\]}])", r"\1", json_str)
             data = json.loads(json_str)
+            # 只保留字典类型的数据
             if isinstance(data, list):
                 data = [item for item in data if isinstance(item, dict)]
             return data
 
         elif model.lower() == "deepseek":
-            # 针对 deepseek 响应结构
+            # 提取 deepseek 响应中的 message 内容
             content = response['choices'][0]['message']['content']
 
-            # 1. 清理 <think> 标签
+            # 1. 移除 <think> 标签及其内容
             cleaned_content = re.sub(r"<think>.*?</think>", "", content, flags=re.DOTALL)
 
-            # 2. 清理 markdown 包裹
-            cleaned_content = re.sub(r"```json|```", "", cleaned_content)
-
-            # 3. 去空白
-            json_str = cleaned_content.strip()
-
-            # 4. 找到最后一个 } 作为截断点（避免 trailing 字符）
-            last_good_pos = json_str.rfind("}")
-            if last_good_pos == -1:
-                print("未找到 JSON 对象，返回空数组。")
+            # 2. 清理 ```json ... ``` 包裹
+            json_match = re.search(r"```json\n(.*?)\n```", cleaned_content, re.DOTALL)
+            if not json_match:
+                print("[错误] 未找到 JSON 格式内容。")
                 return []
 
-            json_str = json_str[:last_good_pos + 1]
-
-            # 5. 安全清除多余逗号
+            # 3. 提取并清理 JSON 内容
+            json_str = json_match.group(1).strip()
+            
+            # 4. 清理尾部多余的逗号
             json_str = re.sub(r",\s*([\]}])", r"\1", json_str)
 
-            # 6. 加载 JSON
-            data = json.loads(json_str)
-
-            # 7. 如果是列表，保留字典元素
-            if isinstance(data, list):
-                data = [item for item in data if isinstance(item, dict)]
-
-            return data
+            # 5. 解析 JSON
+            try:
+                data = json.loads(json_str)
+                return [data] if isinstance(data, dict) else data
+            except json.JSONDecodeError as e:
+                print(f"[错误] JSON 解析失败：{e}")
+                return None
 
         else:
             raise ValueError(f"未知的模型类型: {model}")
@@ -67,9 +62,10 @@ def get_results_response(response, model="deepseek"):
 
 if __name__=='__main__':
     str = """
-            {'id': 'chat-9e66818f351a41f48a76f92656b4b8f8', 'object': 'chat.completion', 'created': 1746969569, 'model': '/xuhao/xcxhy/models/DeepSeek-R1-Distill-Qwen-32B-AWQ', 'choices': [{'index': 0, 'message': {'role': 'assistant', 'content': '<think>\n嗯，我现在需要帮用户处理他们上传的文档，按照他们给的场景来比对生成内容和参考内容。首先，我得仔细理解用户的要求，看看他们具体需要什么。用户提到他们是一个专业的文本内容比对工具
-，需要根据生成内容和参考内容的关键词进行比对，然后按照不同的情况判断生成内容是否正确。\n\n首先，我要明确用户的要求有四个主要部分：\n\n1. 生成内容关键词完全包含参考内容：如果生成内容的关键词完全覆盖了参考内容的关键词，那么认为生成内容正确。\n2. 生成内容关键词部分包含参考内容：如果生成内容不完全包含参考内容，需要进一步判断。首先看生成内容的语义是否和参考内容相似，如果是，则认为正确。如果不是，再看生成内容是否部分包含
-参考内容的一部分场景，如果是，则认为部分包含，并指出未包含的部分。\n3. 生成内容关键词完全不包含参考内容：这种情况直接认为生成内容不正确。\n4. 输出格式要求：必须使用JSON格式，每段一个对象，包含iscontain字段，如果是部分包含，还要包含text_1和text_2，指出未包含的部分。\n\n接下来，我需要处理用户提供的生成内容和参考内容。生成内容是一个关于注册用户使用买家背调功能的详细流程，而参考内容则是一个较简短的说明，提到所有注册用户均可使用，并参考下方用例。\n\n首先，我需要分别提取生成内容和参考内容的关键词。生成内容的关键词可能包括：注册用户、买家背调功能、登录注册、手机号、一键登录、默认引导、案例、流程操作、买家背调页面、文本输入、上传图片、手机拍照、邮箱识别、公司名称识别、背调任务、背调结果展示、开发信、挖掘相似买家、关注买家、权限请求、本地图片、摄像头权限、授权、其他功能。\n\n参考内容的关键词可能包括：所有注册用户、均可使用、注册方式、 参考下方用例。\n\n现在，我需要比较生成内容是否完全包含参考内容的关键词。生成内容提到了“注册用户”，但没有提到“所有注册用户”或者“均可使用”，也没有提到“参考下方用例”。所以，生成内容并没有完全包含参考内容的关键词。\n\n接下来，判断生成内容是否部分包含参考内容。生成内容提到了注册用户在使用买家背调功能时的详细流程，但并没有提到“所有注册用户均可使用”这一点，也没有说明注册方式参考下方用例。因此，生成内容没有包含参考内容的关 键词，也没有涵盖参考内容的语义。\n\n因此，生成内容和参考内容完全不相关，生成内容没有包含参考内容的任何部分。所以，根据规则，生成内容不正确，输出为“否”。\n\n最后，按照输出格式的要求，构建JSON对象，只包含iscontain字段，值为“否”。\n</think>\n\n```json\n[\n    {\n        "iscontain": "否"\n    }\n]\n```', 'tool_calls': []}, 'logprobs': None, 'finish_reason': 'stop', 'stop_reason': None}], 'usage': {'prompt_tokens': 792, 'total_tokens': 1413, 'completion_tokens': 621}, 'prompt_logprobs': None}
-        """
+          {'id': 'chatcmpl-45ddd684d7d54778bc1a0cc201b265f6', 'object': 'chat.completion', 'created': 1747041180, 'model': '/xuhao/xcxhy/models/QwQ-32B-AWQ', 'choices': [{'index': 0, 'message': {'role': 'assistant', 'reasoning_content': None, 'content': '好的，我现在需要处理用户的查询，验证生成的答案是否
+在召回内容中出现。首先，用户提供的答案是：“V0.7版本只做小程序版本及提供背调功能，由陈燕华更新。” \n\n接下来，我要检查这个答案是否出现在召回内容的search[0]部分，也就是第一个知识条目。召回内容的search数组里有几个条目，我需要仔细看一下每个部分的内容。\n\n首先看第一个条目（search[0]），它的knowledgec内容是“【创新线3⽉】买家背调\\x01文档变更记录（转测后）\\n文档修订记录”，关键词包括“Other Information”和“Document Change Record”。这里提到的内容主要是文档变更记录，没有提到V0.7版本的具体信息，也没有陈燕华的名字。因此，search[0]应该不包含答案中的信息，所以search_0_match是“否”。\n\n接下来，我需要检查整个召回内容中是否包含答案中的关键词。查看其他条目，特别是第三个条目（knowledge_index为3的那个）。它的knowledgec内容包含一个表格，里面详细列出了各个版本的更新记录，包括V0.5、V0.6和V0.7。其中V0.7那一行明确写着：“本期只做小程序版本及提供背调功能”，更新者是陈燕华，日期是2025-3-11。这与生成的答
+案完全一致，所以full_recall_match应该是“是”。\n\n不过，我需要确认其他条目是否有可能包含这些信息。例如，第二个条目虽然讨论了需求内容中的买家背调功能，但并没有提到版本更新和陈燕华的贡献。而第四个和第五个条目属于国内线的内容，和生成的答案无关。因此，确定第三个条目确实包含了所需的信息，所以总匹配是“是”。\n</think>\n\n```json\n{\n    "search_0_match": "否",\n    "full_recall_match": "是"\n}\n```', 'tool_calls': []}, 'logprobs': None, 'finish_reason': 'stop', 'stop_reason': None}], 'usage': {'prompt_tokens': 3205, 'total_tokens': 3621, 'completion_tokens': 416, 'prompt_tokens_details': None}, 'prompt_logprobs': None}
+          """
     data = get_results_response(str,"deepseek")
+    # 展开嵌套列表
     print(data)

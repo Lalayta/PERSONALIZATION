@@ -13,61 +13,20 @@ import pandas as pd
 from openpyxl import load_workbook
 
 
-# def output_wiki_collections(filepath, output_filepath, data):
-#     rows = []
-
-#     for item in data:
-#         section_text = item.get("section_text", "")
-#         key_entities = ",".join(item.get("key_entities", []))  # 列表转字符串
-
-#         # 查找所有 generated_query_N 并提取编号
-#         for key in item:
-#             if key.startswith("generated_query_") and "_answer" not in key:
-#                 query_value = item[key]
-#                 query_num = key.split("_")[-1]  # 获取编号，例如 "1"、"2"
-
-#                 # 尝试获取对应答案
-#                 answer_key = f"generated_query_{query_num}_answer"
-#                 answer_value = item.get(answer_key, "")
-
-#                 row = {
-#                     "section_text": section_text,
-#                     "key_entities": key_entities,
-#                     "generated_query": query_value,
-#                     "generated_answer": answer_value,
-#                     "召回内容": "",
-#                     "filepath": filepath
-#                 }
-#                 rows.append(row)
-
-#     df = pd.DataFrame(rows)
-
-#     # 将提取到的数据追加写入Excel
-#     try:
-#         existing_df = pd.read_excel(output_filepath)
-#         df = pd.concat([existing_df, df], ignore_index=True)
-#     except FileNotFoundError:
-#         # 如果文件不存在，直接新建
-#         pass
-
-#     df.to_excel(output_filepath, index=False)
-#     print(f"生成内容已经保存到文件：{output_filepath}")
-
-
 def exist_collections_by_deepseek(filepath):
 
 
     system_prompt = """
-                    你是一个AI助手，负责验证生成的答案是否存在于给定的召回内容中
+                    你是一个AI助手，负责验证生成的答案是否存在于给定的召回内容中,请严格按照json格式输出
                     """
-    df = read_excel_columns(filepath,["generated_answer","召回内容"],sheet_name="Sheet4")
+    df = read_excel_columns(filepath,["generated_answer","召回内容"],sheet_name="Sheet1")
 
     datas = []
     for idx,row in df.iterrows():
         print(f"开始读取第{idx}行数据")
         generated_answer = row['generated_answer']
         recall_content = row['召回内容']
-        # print(f"这是第{idx}行的内容，\ngenerated_answer：{generated_answer}\n，recall_content:{recall_content}\n")
+        print(f"这是第{idx}行的内容，\ngenerated_answer：{generated_answer}\n，recall_content:{recall_content}\n")
         try:
             parsed_recall_content = json.loads(recall_content)
         except json.JSONDecodeError:
@@ -102,8 +61,11 @@ def exist_collections_by_deepseek(filepath):
                         """
 
         data = call_deepseek_api(system_prompt=system_prompt,user_prompt=user_prompt)
+        
         output_data = get_results_response(data)
-        print(output_data)
+        if isinstance(output_data, list) and len(output_data) == 1:
+            output_data = output_data[0] 
+        print(f"这个是返回的响应内容：{output_data}")
         datas.append(output_data)
 
     return datas
@@ -176,10 +138,10 @@ def write_recall_to_new_excel(filepath, sheetname, datas):
 
 if __name__ == '__main__':
 
-    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\wiki_query_collections_recall_II.xlsx"
+    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\wiki_query_collectins.xlsx"
 
     # 调用deepseek统计找回内容是否准确
     datas = exist_collections_by_deepseek(file_path)
-    print(datas)
-    write_recall_to_new_excel(file_path, 'Sheet4', datas)
+
+    write_recall_to_new_excel(file_path, 'Sheet1', datas)
     
