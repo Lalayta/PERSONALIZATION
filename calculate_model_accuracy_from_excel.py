@@ -191,7 +191,7 @@ def evaluate_excel(
     input_path: str,
     output_path: str,
     model_path: str,
-    sheet_name: str = "Sheet2",
+    sheet_name: str = "Sheet1",
     mode: str = "similarity"  # 可选项："similarity" 或 "fact"
 ):
     df = read_excel_columns(
