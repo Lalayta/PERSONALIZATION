@@ -51,6 +51,30 @@ def get_results_response(response, model="deepseek"):
             except json.JSONDecodeError as e:
                 print(f"[错误] JSON 解析失败：{e}")
                 return None
+            
+        elif model.lower() == "qianwen":
+            try:
+                # 提取 message 内容
+                content = response['choices'][0]['message']['content']
+                
+                # 使用正则匹配大括号中的 JSON
+                json_match = re.search(r"\{.*?\}", content, re.DOTALL)
+                
+                # 如果匹配到 JSON 内容
+                if json_match:
+                    json_str = json_match.group(0).strip()
+                    
+                    # 尝试解析为 Python 字典
+                    data = json.loads(json_str)
+                    return [data] if isinstance(data, dict) else data
+                
+                else:
+                    print("[错误] 未找到 JSON 格式内容。")
+                    return None
+            
+            except Exception as e:
+                print(f"[错误] 解析 JSON 时出错：{e}")
+                return None
 
         else:
             raise ValueError(f"未知的模型类型: {model}")

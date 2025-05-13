@@ -19,7 +19,7 @@ def call_chatgpt_api(system_prompt: str, user_prompt: str,
     }
     
     data = {
-        "model": "gpt-4o",
+        "model": "gpt-4o-mini",
         "channel": "OpenAI",
         "maxTokens": 10000,
         "messages": [

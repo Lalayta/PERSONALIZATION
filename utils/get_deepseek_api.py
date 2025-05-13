@@ -3,7 +3,7 @@ import requests
 def call_deepseek_api(system_prompt: str, user_prompt: str,
                       url: str = "http://192.168.25.10:30061/v1/chat/completions",
                       model: str = "/xuhao/xcxhy/models/QwQ-32B-AWQ",
-                      max_tokens: int = 5012,
+                      max_tokens: int = 20,
                       top_p: float = 1.0,
                       extra_params: dict = None):
     """

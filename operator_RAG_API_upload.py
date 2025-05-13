@@ -130,6 +130,7 @@ if __name__=="__main__":
     mode对不同文件可选项不同:
     docx和doc只支持0
     图片和pptx,ppt,pdf都支持
+    jpg/jpeg/png/pdf/docx/pptx/ppt/docx/doc
     """
     
 

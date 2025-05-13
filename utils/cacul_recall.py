@@ -21,11 +21,13 @@ def calculate_recall(df, column_names):
 
 if __name__=="__main__":
 
+    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\wiki_query_collectins_checked_20250512_183331.xlsx"
+
     # 读取Excel文件
-    df = pd.read_excel("output/II/aiTesting/wiki/knowledage_ai_customer_service_total_verified(1).xlsx", sheet_name="Sheet1")
+    df = pd.read_excel(file_path, sheet_name="Sheet1")
 
     # 指定需要统计的列（根据实际列名调整）
-    target_columns = ["召回正确"]  # 假设实际列名无".1"后缀
+    target_columns = ["top1准确性"]  # 假设实际列名无".1"后缀
 
     # 计算召回率
     results = calculate_recall(df, target_columns)
