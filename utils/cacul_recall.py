@@ -21,7 +21,7 @@ def calculate_recall(df, column_names):
 
 if __name__=="__main__":
 
-    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\wiki_query_collectins_checked_20250512_183331.xlsx"
+    file_path = r"C:\Users\zhuli1001\Downloads\knowledage_ai_customer_service_total_verified_checked_20250513_201324.xlsx"
 
     # 读取Excel文件
     df = pd.read_excel(file_path, sheet_name="Sheet1")

@@ -1,38 +1,27 @@
-import os
-import re
-import json
 import datetime
 from utils import get_filepath_list
 from utils.get_file_content import DocumentReader
 from utils.get_excel_content import read_excel_columns
-from utils.get_deepseek_api import call_deepseek_api
-from utils.get_chatgpt_api import call_chatgpt_api
-from utils.get_qianwen_api import call_qianwen_api
+from utils.get_aigc_api import AIGCClient
 from utils.get_results_response import get_results_response
 from pathlib import Path
 import pandas as pd
 from openpyxl import load_workbook
 
 
-def exist_collections_by_deepseek_gpt(filepath):
+def exist_collections_by_model(filepath):
 
 
     system_prompt = """
                     你是一个AI助手，负责验证生成的答案是否存在于给定的召回内容中,请严格按照json格式输出/no_think
                     """
-    df = read_excel_columns(filepath,["generated_answer","召回内容"],sheet_name="Sheet3")
+    df = read_excel_columns(filepath,["generated_answer","召回内容"],sheet_name="Sheet2")
 
     datas = []
     for idx,row in df.iterrows():
         print(f"开始读取第{idx}行数据")
         generated_answer = row['generated_answer']
         recall_content = row['召回内容']
-        # print(f"这是第{idx}行的内容，\ngenerated_answer：{generated_answer}\n，recall_content:{recall_content}\n")
-        # try:
-        #     parsed_recall_content = json.loads(recall_content)
-        # except json.JSONDecodeError:
-        #     print(f"第 {idx} 行 recall_content 无法解析为 JSON：{recall_content}")
-        #     parsed_recall_content = {}
 
         json_example = """
         {
@@ -61,8 +50,8 @@ def exist_collections_by_deepseek_gpt(filepath):
                         输出格式（JSON）：
                         {json_example}/no_think
                         """
-
-        data = call_qianwen_api(system_prompt=system_prompt,user_prompt=user_prompt)
+        client = AIGCClient()
+        data = client.call_api(model_type="qianwen",system_prompt=system_prompt,user_prompt=user_prompt)
         output_data = get_results_response(data,"qianwen")
         if isinstance(output_data, list) and len(output_data) == 1:
             output_data = output_data[0] 
@@ -70,36 +59,6 @@ def exist_collections_by_deepseek_gpt(filepath):
         datas.append(output_data)
 
     return datas
-
-
-def write_wiki_collections_by_deepseek(file_path):
-
-    sheet_name = 'Sheet1'  # 根据你的文件实际情况修改
-
-    # 读取Excel文件
-    try:
-        df = pd.read_excel(file_path, sheet_name=sheet_name)
-
-        # 遍历DataFrame的每一行
-        for index, row in df.iterrows():
-            try:
-                # 解析JSON内容
-                recall_result = json.loads(row['返回内容'])
-
-                # 提取需要的字段并写入DataFrame
-                df.at[index, 'top1准确性'] = recall_result.get('search_0_match', '')
-                df.at[index, '召回内容准确性'] = recall_result.get('full_recall_match', '')
-            except json.JSONDecodeError as e:
-                print(f"JSON解析错误，行 {index} 内容：{row['返回内容']} - 错误信息：{e}")
-
-        # 保存更新后的Excel文件
-        output_file = 'updated_' + file_path
-        df.to_excel(output_file, index=False)
-        print(f"数据处理完成，文件已保存到 {output_file}")
-    except FileNotFoundError as e:
-        print(f"文件未找到：{e}")
-    except Exception as e:
-        print(f"发生错误：{e}")
 
 
 def write_recall_to_new_excel(filepath, sheetname, datas):
@@ -139,10 +98,10 @@ def write_recall_to_new_excel(filepath, sheetname, datas):
 
 if __name__ == '__main__':
 
-    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\top1\Intelligent_customer_service_collections.xlsx"
+    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\wiki_query_collectins.xlsx"
 
     # 调用deepseek统计找回内容是否准确
-    datas = exist_collections_by_deepseek_gpt(file_path)
+    datas = exist_collections_by_model(file_path)
 
-    write_recall_to_new_excel(file_path, 'Sheet3', datas)
+    write_recall_to_new_excel(file_path, 'Sheet2', datas)
     

@@ -8,7 +8,7 @@ from typing import List
 from nltk.translate.bleu_score import sentence_bleu
 from sentence_transformers import SentenceTransformer
 from utils.get_excel_content import read_excel_columns
-from utils.get_deepseek_api import call_deepseek_api
+from utils.get_aigc_api import AIGCClient
 
 
 
@@ -172,7 +172,8 @@ def get_deepseek_accuracy(
     请结合 Query 的意图优先分析，并严格根据 system_prompt 中的规则返回 JSON 格式结果。
     """
     
-    result = call_deepseek_api(system_prompt=system_prompt,user_prompt=user_prompt)
+    client = AIGCClient()
+    result = client.call_api(model_type="qianwen",system_prompt=system_prompt,user_prompt=user_prompt)
 
     return result
 
