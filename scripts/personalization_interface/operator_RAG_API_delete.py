@@ -3,7 +3,7 @@ import json
 import time
 import os
 import base64
-from ffs import FfsClient
+from utils.ffs import FfsClient
 from tqdm import tqdm
 import random
 import uuid
