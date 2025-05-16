@@ -134,6 +134,8 @@ if __name__=="__main__":
     """
     
 
+    
+
     path = r"D:\project\knowledgerestesting_v3\knowledgerestesting\input\II\智能客服\ai_chat_testing.pdf"# 买家邮件自动化发送测试方法总结.pdf
     filelabel = "generic"
     storage = "knowledge"

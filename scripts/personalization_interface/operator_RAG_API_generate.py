@@ -1,9 +1,9 @@
 import requests
 import json
 import time
-import sys
 import os
 import base64
+from knowledgerestesting.utils.ffs import FfsClient
 from tqdm import tqdm
 import random
 import uuid
@@ -11,11 +11,8 @@ import pandas as pd
 from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from utils.get_excel_content import read_excel_columns
-from utils.get_recall import SemanticChecker
-from utils.ffs import FfsClient
+from knowledgerestesting.utils.get_excel_content import read_excel_columns
+from knowledgerestesting.utils.get_recall import SemanticChecker
 
 url = "http://192.168.25.70:31347"
 
@@ -199,7 +196,7 @@ def write_excel_columns(input_excel_path: str, write_columns_name: str, contents
 def write_answers_to_excel(
     input_excel_path: str,
     results: List[dict],
-    column_name: str = "召回内容",
+    column_name: str = "生成内容",
     sheet_name: str = "Sheet1"
 ):
     # 读取指定 Sheet 页内容
@@ -238,9 +235,9 @@ def safe_test_query(question, top_k=5):
         return json.dumps({"error": str(e)}, ensure_ascii=False)
     
 def get_recall(file_path):
-    df = read_excel_columns(file_path=file_path, columns=["相似问题"], sheet_name="Sheet1")
+    df = read_excel_columns(file_path=file_path, columns=["generated_query"], sheet_name="Sheet1")
 
-    questions = df["相似问题"].tolist()
+    questions = df["generated_query"].tolist()
 
     all_recalls = []
 
@@ -262,14 +259,14 @@ if __name__=="__main__":
     图片和pptx,ppt,pdf都支持
     """
     
-    file_path = r"D:\project\knowledgerestesting_v3\knowledgerestesting\output\III\wiki_generate_collections_by_syncquery.xlsx"
+    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\aiTesting\wiki\wiki_query_collectins.xlsx"
 
     answer_results = []
     checker = SemanticChecker()
-    df = read_excel_columns(file_path=file_path, sheet_name="Sheet1", columns=["相似问题"])
+    df = read_excel_columns(file_path=file_path, sheet_name="Sheet1", columns=["generated_query"])
     for index,row in df.iterrows():
         print(f"开始读取第{index}行的数据")
-        generated_query = row['相似问题']
+        generated_query = row['generated_query']
         response = test_query(generated_query,5)
         answer = test_generate(generated_query,response)
         
@@ -277,4 +274,4 @@ if __name__=="__main__":
         
         answer_results.append(answer)
 
-    write_answers_to_excel(input_excel_path=file_path,results=answer_results,column_name="召回内容",sheet_name="Sheet1")
+    write_answers_to_excel(input_excel_path=file_path,results=answer_results,column_name="生成内容",sheet_name="Sheet1")
