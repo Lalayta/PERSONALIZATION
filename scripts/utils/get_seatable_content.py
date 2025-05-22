@@ -82,5 +82,4 @@ if __name__ == '__main__':
     # 获取多列
     multi_col_data = client.get_column_values(['问题', '相似问题'])
     print("多列 column9 和 column3 内容：")
-    for item in multi_col_data:
-        print(item)
+    print(multi_col_data)

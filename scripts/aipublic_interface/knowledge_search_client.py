@@ -1,6 +1,7 @@
 import os
 import json
 import requests
+from get_session import SessionManager
 from urllib3.exceptions import InsecureRequestWarning
 
 
@@ -72,14 +73,12 @@ class KnowledgeSearchClient:
             "knowledgeBaseId": knowledge_base_id
         }
 
-        # 设置Content-Type
-        headers = {
-            "Content-Type": "application/x-www-form-urlencoded",
-            "Cookie": "f_x=7e60cc74c89c41018f31eb107a66752b; SESSION_ID=d73673ea-c7db-4c5e-9ca0-83e07acdb711"
-        }
+        # 从当前的requests.Session实例中赋值一份请求头
+        request_headers = self.session.headers.copy()
+        request_headers["Content-Type"] = "application/x-www-form-urlencoded"
 
         try:
-            response = self.session.get(search_url, params=params, headers= headers, verify=False)
+            response = self.session.get(search_url, params=params, headers= request_headers, verify=False)
             response.raise_for_status()
             result = response.json()
             print(f"[成功] 查询成功: {query} -> 返回 {len(result.get('data', []))} 条结果")
@@ -95,11 +94,23 @@ if __name__ == "__main__":
     使用生产环境
     client = KnowledgeClient(env="prod")
     """
-    search_client = KnowledgeSearchClient(env="prod")
-
-    # 示例调用
-    query = "请假"
+    env = "prod"
     kb_id = 80125
+    query = "请帮我转人工"
+    user_name = "zhuli1001"
+    
+    # 创建共享session 并设置Session_ID
+    session = requests.Session()
+    session_manager = SessionManager(env=env)
+    session_id = session_manager.get_session_id(user_name)
+
+    if not session_id:
+        print("[错误] 无法获取 SESSION_ID，终止测试")
+        exit(1)
+
+    session.headers["Cookie"] = f"SESSION_ID={session_id}"
+
+    search_client = KnowledgeSearchClient(env=env,session=session)
     result = search_client.search_knowledge(query, knowledge_base_id=kb_id)
 
     print(json.dumps(result, indent=2, ensure_ascii=False))

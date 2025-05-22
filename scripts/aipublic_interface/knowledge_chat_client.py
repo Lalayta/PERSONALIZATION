@@ -52,12 +52,12 @@ class KnowledgeChatClient:
             "knowledgeBaseId": knowledge_base_id
         }
 
-        headers = {
-            "Content-Type": "application/x-www-form-urlencoded"
-        }
+        # 从当前的requests.Session实例中赋值一份请求头
+        request_headers = self.session.headers.copy()
+        request_headers["Content-Type"] = "application/x-www-form-urlencoded"
 
         try:
-            response = self.session.get(chat_url, params=params, headers=headers, verify=False)
+            response = self.session.get(chat_url, params=params, headers=request_headers, verify=False)
             response.raise_for_status()
             res_data = response.json()
             print(f"[成功] 问答完成，响应长度：{len(response.text)} 字符")
