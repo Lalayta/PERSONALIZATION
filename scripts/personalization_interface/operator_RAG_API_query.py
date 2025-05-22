@@ -12,7 +12,7 @@ from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
 from utils.get_excel_content import read_excel_columns
-from utils.get_recall import SemanticChecker
+from scripts.utils.get_recall_transform_similarity_tfidf import SemanticChecker
 
 url = "http://192.168.25.70:31347"
 
@@ -285,4 +285,4 @@ if __name__=="__main__":
         print(f"正在写入第{index}行的数据")
         results.append(result)
         
-    write_match_results_to_excel(file_path,results)# 将结果写入到文档中
+    # write_match_results_to_excel(file_path,results)# 将结果写入到文档中

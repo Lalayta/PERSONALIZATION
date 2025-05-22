@@ -3,7 +3,7 @@ import json
 import time
 import os
 import base64
-from utils.ffs import FfsClient
+import sys
 from tqdm import tqdm
 import random
 import uuid
@@ -11,8 +11,10 @@ import pandas as pd
 from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
-from utils.get_excel_content import read_excel_columns
-from utils.get_recall import SemanticChecker
+
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils.ffs import FfsClient
 
 url = "http://192.168.25.70:31347"
 
