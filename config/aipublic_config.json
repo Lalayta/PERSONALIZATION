@@ -1,0 +1,14 @@
+{
+    "base_url": "https://aipublic.vemic.com",
+    "headers": {
+        "Cookie": "f_x=7e60cc74c89c41018f31eb107a66752b; SESSION_ID=cb674952-5bdc-42a8-9390-cb9394daf7bc"
+    },
+    "proxies": {
+        "http": "http://192.168.53.199:24099",
+        "https": "http://192.168.53.199:24099" 
+    },
+    "upload": {
+        "biz_type": "6",
+        "default_file_type": "application/pdf"
+    }
+}

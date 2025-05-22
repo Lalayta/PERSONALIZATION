@@ -3,7 +3,10 @@ import json
 import time
 import os
 import base64
-from knowledgerestesting.utils.ffs import FfsClient
+import sys
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils.ffs import FfsClient
 from tqdm import tqdm
 import random
 import uuid
@@ -11,8 +14,11 @@ import pandas as pd
 from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
-from knowledgerestesting.utils.get_excel_content import read_excel_columns
-from knowledgerestesting.utils.get_recall import SemanticChecker
+from utils.get_excel_content import read_excel_columns
+from utils.get_recall import SemanticChecker
+import datetime
+import ast
+
 
 url = "http://192.168.25.70:31347"
 
@@ -190,8 +196,60 @@ def write_excel_columns(input_excel_path: str, write_columns_name: str, contents
         else:
             break
 
-    df.to_excel(input_excel_path, index=False)
-    print(f"写入完成，已经保存到 {input_excel_path}")
+
+    # 构造新的文件名，加入时间戳
+    timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
+    new_filename = Path(input_excel_path).stem + f'_checked_{timestamp}.xlsx'
+    new_filepath = str(Path(input_excel_path).parent / new_filename)
+
+        # 保存为新文件
+    df.to_excel(new_filepath, index=False)
+    print(f"写入完成，文件已保存到: {new_filepath}")
+
+
+
+
+# def write_answers_to_excel(
+#     input_excel_path: str,
+#     results: List[dict],
+#     column_name: str = "生成内容",
+#     sheet_name: str = "Sheet1"
+# ):
+#     # 读取指定 Sheet 页内容
+#     try:
+#         df = pd.read_excel(input_excel_path, sheet_name=sheet_name)
+#     except ValueError:
+#         print(f"Sheet 名称 '{sheet_name}' 不存在，将创建新 Sheet。")
+#         df = pd.DataFrame()
+
+#     # 确保目标列存在
+#     if column_name not in df.columns:
+#         df[column_name] = ""
+
+#     # 写入 answer 内容
+#     for idx, result in enumerate(results):
+#         if idx >= len(df):
+#             # 超出已有行，添加新行
+#             df.loc[idx] = [None] * len(df.columns)
+#         answer = result.get("answer", "").strip()
+#         df.at[idx, column_name] = answer
+
+#     # 将结果写回指定 Sheet
+#     with pd.ExcelWriter(input_excel_path, mode='a', if_sheet_exists='replace', engine='openpyxl') as writer:
+#         df.to_excel(writer, sheet_name=sheet_name, index=False)
+
+#     # 构造新的文件名，加入时间戳
+#     timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
+#     new_filename = Path(input_excel_path).stem + f'_checked_{timestamp}.xlsx'
+#     new_filepath = str(Path(input_excel_path).parent / new_filename)
+
+#     # 保存为新文件
+#     df.to_excel(new_filepath, index=False)
+#     print(f"写入完成，文件已保存到: {new_filepath}")
+
+#     print(f"写入完成，已保存至：{input_excel_path}，Sheet：{sheet_name}")
+
+
 
 def write_answers_to_excel(
     input_excel_path: str,
@@ -199,30 +257,34 @@ def write_answers_to_excel(
     column_name: str = "生成内容",
     sheet_name: str = "Sheet1"
 ):
-    # 读取指定 Sheet 页内容
+    # 读取原始 Excel 文件
     try:
         df = pd.read_excel(input_excel_path, sheet_name=sheet_name)
     except ValueError:
-        print(f"Sheet 名称 '{sheet_name}' 不存在，将创建新 Sheet。")
+        print(f"❌ Sheet '{sheet_name}' 不存在，将创建新表。")
         df = pd.DataFrame()
 
     # 确保目标列存在
     if column_name not in df.columns:
         df[column_name] = ""
 
-    # 写入 answer 内容
+    # 将 answer 写入 DataFrame 中
     for idx, result in enumerate(results):
         if idx >= len(df):
-            # 超出已有行，添加新行
+            # 超出已有行数，添加新行（用 None 填充）
             df.loc[idx] = [None] * len(df.columns)
         answer = result.get("answer", "").strip()
         df.at[idx, column_name] = answer
 
-    # 将结果写回指定 Sheet
-    with pd.ExcelWriter(input_excel_path, mode='a', if_sheet_exists='replace', engine='openpyxl') as writer:
-        df.to_excel(writer, sheet_name=sheet_name, index=False)
+    # 构造新文件路径（加时间戳）
+    timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
+    new_filename = Path(input_excel_path).stem + f'_checked_{timestamp}.xlsx'
+    new_filepath = Path(input_excel_path).parent / new_filename
 
-    print(f"写入完成，已保存至：{input_excel_path}，Sheet：{sheet_name}")
+    # 保存为新文件
+    df.to_excel(new_filepath, sheet_name=sheet_name, index=False)
+    print(f"✅ 写入完成，已保存到新文件：{new_filepath}")
+
 
 
 def safe_test_query(question, top_k=5):
@@ -235,9 +297,9 @@ def safe_test_query(question, top_k=5):
         return json.dumps({"error": str(e)}, ensure_ascii=False)
     
 def get_recall(file_path):
-    df = read_excel_columns(file_path=file_path, columns=["generated_query"], sheet_name="Sheet1")
+    df = read_excel_columns(file_path=file_path, columns=["相似问题"], sheet_name="Sheet1")
 
-    questions = df["generated_query"].tolist()
+    questions = df["相似问题"].tolist()
 
     all_recalls = []
 
@@ -259,19 +321,47 @@ if __name__=="__main__":
     图片和pptx,ppt,pdf都支持
     """
     
-    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\aiTesting\wiki\wiki_query_collectins.xlsx"
+    file_path = r"D:\project\knowledgerestesting_v3\knowledgerestesting\output\III\wiki_generate_collections_by_syncquery_checked_20250516_135949.xlsx"
 
     answer_results = []
     checker = SemanticChecker()
-    df = read_excel_columns(file_path=file_path, sheet_name="Sheet1", columns=["generated_query"])
-    for index,row in df.iterrows():
+    df = read_excel_columns(file_path=file_path, sheet_name="Sheet1", columns=["相似问题","召回内容"])
+    # for index,row in df.iterrows():
+    #     print(f"开始读取第{index}行的数据")
+    #     generated_query = row['相似问题']
+    #     recall_content = row['召回内容']
+    #     # response = test_query(generated_query,7)
+    #     answer = test_generate(generated_query, recall_content)
+        
+    #     print(f"我的问题是：{generated_query}\n,我的答案是：{answer}")
+        
+    #     answer_results.append(answer)
+
+
+    for index, row in df.iterrows():
         print(f"开始读取第{index}行的数据")
-        generated_query = row['generated_query']
-        response = test_query(generated_query,5)
-        answer = test_generate(generated_query,response)
+        generated_query = row['相似问题']
+        recall_content_raw = row['召回内容']
+        
+        try:
+            # 如果是字符串，解析为字典（推荐用 ast.literal_eval 更安全）
+            if isinstance(recall_content_raw, str):
+                recall_content = ast.literal_eval(recall_content_raw)
+            else:
+                recall_content = recall_content_raw
+        except Exception as e:
+            print(f"第{index}行召回内容格式解析失败，跳过。错误：{e}")
+            continue
+
+        # print(f"{generated_query}")
+        answer = test_generate(generated_query, recall_content)
         
         print(f"我的问题是：{generated_query}\n,我的答案是：{answer}")
         
         answer_results.append(answer)
 
     write_answers_to_excel(input_excel_path=file_path,results=answer_results,column_name="生成内容",sheet_name="Sheet1")
+
+
+## 运行指令
+## python -m knowledgerestesting.scripts.personalization_interface.operator_RAG_API_generate

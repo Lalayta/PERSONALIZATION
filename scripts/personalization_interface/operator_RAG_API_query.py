@@ -9,9 +9,13 @@ import base64
 # from utils.ffs import FfsClient
 # from utils.get_excel_content import read_excel_columns
 # from utils.get_recall import SemanticChecker
-from knowledgerestesting.utils.ffs import FfsClient
-from knowledgerestesting.utils.get_excel_content import read_excel_columns
-from knowledgerestesting.utils.get_recall import SemanticChecker
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils.ffs import FfsClient
+from utils.get_excel_content import read_excel_columns
+from utils.get_recall import SemanticChecker
 import datetime
 from tqdm import tqdm
 import random
@@ -329,4 +333,5 @@ if __name__=="__main__":
     except Exception as e:
         print(f"写入新 Excel 文件失败：{e}")
 
-#
+## 运行指令
+## python -m knowledgerestesting.scripts.personalization_interface.operator_RAG_API_query

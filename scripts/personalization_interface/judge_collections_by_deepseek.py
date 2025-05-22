@@ -1,4 +1,8 @@
 import datetime
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utils import get_filepath_list
 from utils.get_file_content import DocumentReader
 from utils.get_excel_content import read_excel_columns
@@ -15,12 +19,12 @@ def exist_collections_by_model(filepath):
     system_prompt = """
                     你是一个AI助手，负责验证生成的答案是否存在于给定的召回内容中,请严格按照json格式输出/no_think
                     """
-    df = read_excel_columns(filepath,["generated_answer","召回内容"],sheet_name="Sheet2")
+    df = read_excel_columns(filepath,["生成内容","召回内容"],sheet_name="Sheet1")
 
     datas = []
     for idx,row in df.iterrows():
         print(f"开始读取第{idx}行数据")
-        generated_answer = row['generated_answer']
+        generated_answer = row['生成内容']
         recall_content = row['召回内容']
 
         json_example = """
@@ -34,13 +38,13 @@ def exist_collections_by_model(filepath):
                         你是一个AI助手，任务是验证生成的答案是否在召回内容中出现。 
 
                         任务要求：
-                        1. 检查生成的答案是否出现在召回内容的 "search[0]" 部分。
+                        1. 检查生成内容是否出现在召回内容的 "search[0]" 部分。
                         2. 如果在 "search[0]" 中未找到，再检查是否出现在整个召回内容中。
                         3. 只要关键词一致或者语义相近，即可视为找到，即使字面表达有所不同。
                         4. 如果内容不是标准的json格式，那么就使用获取到的第一个分割线以上的内容，处理逻辑与前面三个相同
 
                         输入：
-                        - 生成的答案（generated_answer）：{generated_answer}
+                        - 生成内容（generated_answer）：{generated_answer}
                         - 召回内容（recalled_content）：{recall_content}
 
                         输出：
@@ -98,10 +102,14 @@ def write_recall_to_new_excel(filepath, sheetname, datas):
 
 if __name__ == '__main__':
 
-    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\智能客服\wiki\wiki_query_collectins.xlsx"
+    file_path = r"D:\project\knowledgerestesting_v3\knowledgerestesting\output\III\wiki_generate_collections_by_syncquery_checked_20250516_135949_checked_20250516_185109.xlsx"
 
     # 调用deepseek统计找回内容是否准确
     datas = exist_collections_by_model(file_path)
 
-    write_recall_to_new_excel(file_path, 'Sheet2', datas)
+    write_recall_to_new_excel(file_path, 'Sheet1', datas)
+
+
+## 运行指令
+## python -m knowledgerestesting.scripts.personalization_interface.judge_collections_by_deepseek
     

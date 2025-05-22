@@ -1,9 +1,14 @@
 import datetime
-from knowledgerestesting.utils import get_filepath_list
-from knowledgerestesting.utils.get_file_content import DocumentReader
-from knowledgerestesting.utils.get_excel_content import read_excel_columns
-from knowledgerestesting.utils.get_aigc_api import AIGCClient
-from knowledgerestesting.utils.get_results_response import get_results_response
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from utils import get_filepath_list
+from utils.get_file_content import DocumentReader
+from utils.get_excel_content import read_excel_columns
+from utils.get_aigc_api import AIGCClient
+from utils.get_results_response import get_results_response
 from pathlib import Path
 import pandas as pd
 from openpyxl import load_workbook
@@ -93,14 +98,15 @@ def write_recall_to_new_excel(filepath, sheetname, datas):
 
 if __name__ == '__main__':
 
-    file_path = r"knowledgerestesting\output\II\智能客服\wiki\wiki_generate_syncquery.xlsx"
+    file_path = r"D:\project\knowledgerestesting_v4\output\II\智能客服\wiki\total_recall.xlsx"
 
     # 调用deepseek统计找回内容是否准确
     datas = exist_collections_by_model(file_path)
 
     write_recall_to_new_excel(file_path, 'Sheet1', datas)
     
-
+    # df = read_excel_columns(file_path,["问题"],sheet_name="Sheet1")
+    # print(df)
 
 ## 运行指令
 ## python -m knowledgerestesting.scripts.personalization_interface.generator_SynecQuery_qianwen

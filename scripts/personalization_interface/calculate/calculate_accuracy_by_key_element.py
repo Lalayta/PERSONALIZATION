@@ -92,7 +92,7 @@ class TextPrecisionAnalyzer:
 def main():
     try:
         # 设置输入文件路径
-        input_file = 'knowledgerestesting\output\I\8000\8000_1.xlsx'
+        input_file = '/knowledgeGen/output/I/8000\\8000_1.xlsx'
         
         # 创建分析器实例
         analyzer = TextPrecisionAnalyzer(input_file)
