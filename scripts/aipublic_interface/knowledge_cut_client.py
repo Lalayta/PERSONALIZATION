@@ -2,7 +2,7 @@ import os
 import ssl
 import json
 import requests
-from FileUploadClient import FileUploadClient  # 确保路径正确
+from scripts.aipublic_interface.file_upload_client import FileUploadClient  # 确保路径正确
 from urllib3.exceptions import InsecureRequestWarning
 
 # 禁用 SSL 证书验证警告

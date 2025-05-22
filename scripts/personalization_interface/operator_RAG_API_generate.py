@@ -12,7 +12,7 @@ from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
 from utils.get_excel_content import read_excel_columns
-from utils.get_recall import SemanticChecker
+from scripts.utils.get_recall_transform_similarity_tfidf import SemanticChecker
 
 url = "http://192.168.25.70:31347"
 

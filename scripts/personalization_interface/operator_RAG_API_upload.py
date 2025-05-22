@@ -2,8 +2,8 @@ import requests
 import json
 import time
 import os
+import sys
 import base64
-from utils.ffs import FfsClient
 from tqdm import tqdm
 import random
 import uuid
@@ -11,8 +11,10 @@ import pandas as pd
 from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
-from utils.get_excel_content import read_excel_columns
-from utils.get_recall import SemanticChecker
+
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils.ffs import FfsClient
 
 url = "http://192.168.25.70:31347"
 
@@ -134,7 +136,7 @@ if __name__=="__main__":
     """
     
 
-    path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\input\II\wiki\知识库评测数据集V2.0\需求文档"# 买家邮件自动化发送测试方法总结.pdf
+    path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\input\II\智能客服\ai_chat_testing.pdf"# 买家邮件自动化发送测试方法总结.pdf
     filelabel = "generic"
     storage = "knowledge"
     mode = "0"
