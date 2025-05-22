@@ -2,21 +2,8 @@ import requests
 import json
 import time
 import os
-import sys
 import base64
-# sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-# sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-# from utils.ffs import FfsClient
-# from utils.get_excel_content import read_excel_columns
-# from utils.get_recall import SemanticChecker
-import sys
-import os
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utils.ffs import FfsClient
-from utils.get_excel_content import read_excel_columns
-from utils.get_recall import SemanticChecker
-import datetime
 from tqdm import tqdm
 import random
 import uuid
@@ -24,7 +11,8 @@ import pandas as pd
 from typing import List, Union
 from pathlib import Path
 from datetime import timedelta
-
+from utils.get_excel_content import read_excel_columns
+from utils.get_recall import SemanticChecker
 
 url = "http://192.168.25.70:31347"
 
@@ -205,66 +193,34 @@ def write_excel_columns(input_excel_path: str, write_columns_name: str, contents
     df.to_excel(input_excel_path, index=False)
     print(f"写入完成，已经保存到 {input_excel_path}")
 
-# def write_match_results_to_excel(
-#     input_excel_path: str,
-#     results: List[dict],
-#     sync_query: str = "相似问题",
-#     # recall_column: str = "召回内容准确性"
-# ):
-#     # 读取 Excel
-#     df = pd.read_excel(input_excel_path)
+def write_match_results_to_excel(
+    input_excel_path: str,
+    results: List[dict],
+    top1_column: str = "top1准确性",
+    recall_column: str = "召回内容准确性"
+):
+    # 读取 Excel
+    df = pd.read_excel(input_excel_path)
 
-#     # # 确保这两列存在
-#     if sync_query not in df.columns:
-#         df[sync_query] = ""
-#     # if recall_column not in df.columns:
-#     #     df[recall_column] = ""
+    # 确保这两列存在
+    if top1_column not in df.columns:
+        df[top1_column] = ""
+    if recall_column not in df.columns:
+        df[recall_column] = ""
 
-#     # for idx, result in enumerate(results):
-#     #     if idx >= len(df):
-#     #         break
-#     #     top1_value = result.get("search[0]_match", {})
-#     #     recall_value = result.get("any_match", {})
-#     #     df.at[idx, top1_column] = str(top1_value)
-#     #     df.at[idx, recall_column] = str(recall_value)
+    for idx, result in enumerate(results):
+        if idx >= len(df):
+            break
+        top1_value = result.get("search[0]_match", {})
+        recall_value = result.get("any_match", {})
+        df.at[idx, top1_column] = str(top1_value)
+        df.at[idx, recall_column] = str(recall_value)
 
-#     # 保存写入结果
-#     df.to_excel(input_excel_path, index=False)
-#     print(f"写入完成，已保存至：{input_excel_path}")
+    # 保存写入结果
+    df.to_excel(input_excel_path, index=False)
+    print(f"写入完成，已保存至：{input_excel_path}")
 
-def write_recall_to_new_excel(filepath, sheetname, datas):
-    """
-    将datas中的准确性结果写入到新的Excel文件中，并保留原始数据。
-    文件名中加入时间戳避免覆盖。
-    """
-    try:
-        # 读取原始Excel
-        df = pd.read_excel(filepath, sheet_name=sheetname)
-
-        # 检查列是否存在，不存在则新建
-        if '召回内容' not in df.columns:
-            df['召回内容'] = ''
-
-
-        # 写入准确性数据
-        for idx, result in enumerate(datas):
-            if idx >= len(df):
-                break
-            df.at[idx, '召回内容'] = result.get('召回内容', '')
-
-        # 构造新的文件名，加入时间戳
-        timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
-        new_filename = Path(filepath).stem + f'_checked_{timestamp}.xlsx'
-        new_filepath = str(Path(filepath).parent / new_filename)
-
-        # 保存为新文件
-        df.to_excel(new_filepath, index=False)
-        print(f"写入完成，文件已保存到: {new_filepath}")
-
-    except Exception as e:
-        print(f"写入新Excel文件时发生错误: {e}")
-
-def safe_test_query(question, top_k=7):
+def safe_test_query(question, top_k=5):
     """安全调用 test_query，异常自动处理"""
     try:
         recall_content = test_query(question, top_k)
@@ -274,9 +230,9 @@ def safe_test_query(question, top_k=7):
         return json.dumps({"error": str(e)}, ensure_ascii=False)
     
 def get_recall(file_path):
-    df = read_excel_columns(file_path=file_path, columns=["相似问题"], sheet_name="Sheet1")
+    df = read_excel_columns(file_path=file_path, columns=["generated_query"], sheet_name="Sheet1")
 
-    questions = df["相似问题"].tolist()
+    questions = df["generated_query"].tolist()
 
     all_recalls = []
 
@@ -298,40 +254,35 @@ if __name__=="__main__":
     图片和pptx,ppt,pdf都支持
     """
     
-    file_path = r"D:\project\knowledgerestesting_v3\knowledgerestesting\output\III\wiki_generate_collections_by_syncquery.xlsx"
+    file_path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\aiTesting\wiki\wiki_query_collection_need.xlsx"
 
-    # path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\input\II\wiki\知识库评测数据集V2.0\需求文档"# 买家邮件自动化发送测试方法总结.pdf
-    # filelabel = "generic"
-    # storage = "knowledge"
-    # mode = "0"
+    path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\input\II\wiki\知识库评测数据集V2.0\需求文档"# 买家邮件自动化发送测试方法总结.pdf
+    filelabel = "generic"
+    storage = "knowledge"
+    mode = "0"
     # test_delete()
     # test_upload(path, filelabel, storage, mode)
-    res = test_query("图片支持批量下载吗？?", 7)
-    print(res)
+    # res = test_query("图片支持批量下载吗？?", 5)
+    # print(res)
     # print(test_generate("邮箱是？", res))
     # get_recall(file_path)
     # 多列
     results = []
     checker = SemanticChecker()
-    df = read_excel_columns(file_path=file_path, sheet_name="Sheet1", columns=["相似问题"])
-    for index, row in df.iterrows():
-        print(f"开始读取第 {index} 行的数据")
-        question = row['相似问题']
+    df = read_excel_columns(file_path=file_path, sheet_name="Sheet1", columns=["generated_answer","召回内容"])
+    for index,row in df.iterrows():
+        print(f"开始读取第{index}行的数据")
+        generated_answers = row['generated_answer']
+        recall_content = row['召回内容']
         
         try:
-            recall = safe_test_query(question, 7)  # 封装好的稳定接口调用函数
-        except Exception as e:
-            print(f"第 {index} 行召回接口调用失败：{e}")
-            recall = ""
+            parsed_recall_content = json.loads(recall_content)
+        except json.JSONDecodeError:
+            print(f"第 {index} 行 recall_content 无法解析为 JSON：{recall_content}")
+            parsed_recall_content = {}
         
-        results.append({"召回内容": recall})
-        print(f"完成第 {index} 行召回内容写入")
-
-    try:
-        write_recall_to_new_excel(file_path,"Sheet1", results)
-        print("所有召回内容写入完成。")
-    except Exception as e:
-        print(f"写入新 Excel 文件失败：{e}")
-
-## 运行指令
-## python -m knowledgerestesting.scripts.personalization_interface.operator_RAG_API_query
+        result = checker.check_content(generated_answers,parsed_recall_content)
+        print(f"正在写入第{index}行的数据")
+        results.append(result)
+        
+    write_match_results_to_excel(file_path,results)# 将结果写入到文档中
