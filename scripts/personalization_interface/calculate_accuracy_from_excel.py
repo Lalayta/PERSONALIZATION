@@ -2,14 +2,17 @@ import re
 import json
 import jieba
 # import spacy
+import sys
+import os
 import numpy as np
 import pandas as pd
 from typing import List
 from nltk.translate.bleu_score import sentence_bleu
 from sentence_transformers import SentenceTransformer
-from utils.get_excel_content import read_excel_columns
-from utils.get_aigc_api import AIGCClient
-
+from scripts.utils.get_excel_content import read_excel_columns
+from scripts.utils.get_aigc_api import AIGCClient
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
 #========== ✅ 获取文本 ==========
@@ -198,7 +201,7 @@ def evaluate_excel(
     df = read_excel_columns(
         file_path=input_path,
         sheet_name=sheet_name,
-        columns=["generated_query", "生成内容", "generated_answer"]
+        columns=["问题", "生成内容", "标准答案"]
     )
 
     model = SentenceTransformer(model_path)
@@ -206,9 +209,18 @@ def evaluate_excel(
 
     for index, row in df.iterrows():
         
-        query = str(row["generated_query"])
-        generated = str(row["生成内容"])
-        reference = str(row["generated_answer"])
+        query = str(row["问题"])
+        generated = str(row["生成内容"]).strip()
+        # raw_generated = str(row["生成内容"]).strip()
+        # # 提取 data.result
+        # try:
+        #     json_data = json.loads(raw_generated)
+        #     generated = json_data.get("data", {}).get("result", "").strip()
+        # except json.JSONDecodeError:
+        #     print(f"行 {index + 1} 的生成内容不是合法的JSON，使用原始内容")
+        #     generated = raw_generated
+
+        reference = str(row["标准答案"]).strip()
         print(f"\n📌 正在处理第 {index+1} 行，查询问题是：{query}")
 
         result = {
@@ -263,14 +275,14 @@ def evaluate_excel(
 
 # ========== ✅ 脚本入口 ==========
 if __name__ == "__main__":
-    input_excel = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\aiTesting\wiki\wiki_query_collectins.xlsx"
-    output_excel = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\output\II\aiTesting\wiki\accuracy\deepseek准确率.xlsx"
-    model_path = r"D:\Users\zhuli1001\pyprojects\paraphrase-multilingual-MiniLM-L12-v2"
+    input_excel = r"D:\downloads\knowledgerestesting-AIM_PL_2025_03 (1)\knowledgerestesting-AIM_PL_2025_03\output\公共服务\wiki\智能客服_完整输出_20250528_180133.xlsx"
+    output_excel = r"D:\downloads\knowledgerestesting-AIM_PL_2025_03 (1)\knowledgerestesting-AIM_PL_2025_03\output\公共服务\wiki\智能客服_cos.xlsx"
+    model_path = r"D:\project\paraphrase-multilingual-MiniLM-L12-v2"
 
     # 可选："similarity" 或 "fact"
     evaluate_excel(
         input_path=input_excel,
         output_path=output_excel,
         model_path=model_path,
-        mode="deepseek"  # 或 "fact"
+        mode="similarity"  # 或 "fact"
     )

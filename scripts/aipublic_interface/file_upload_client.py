@@ -13,7 +13,7 @@ requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
 
 class FileUploadClient:
     def __init__(self, config_path=None):
-        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"))
+        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../")) # “os.path.abspath” 是 Python 中 “os.path” 模块下的一个函数。它的作用是将指定的路径转换为绝对路径。
         if config_path is None:
             config_path = os.path.join(root_dir, "config", "aipublic_config.json")
 
@@ -57,8 +57,10 @@ class FileUploadClient:
             print(f"[错误] 文件不存在: {file_path}")
             return {}
 
+        # os.path.basename 是 Python 中 os.path 模块的一个函数，它用于从完整的文件路径中提取出文件名部分。
         file_name = os.path.basename(file_path)
         name = os.path.splitext(file_name)[0]  # 新增：不带扩展名
+        # Path(file_path).suffix 会获取文件路径对应的文件扩展名部分
         file_type = Path(file_path).suffix.lower().strip(".")
 
         try:
