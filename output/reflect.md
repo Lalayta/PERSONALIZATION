@@ -1,3 +1,34 @@
+# utils
+
+## [cacul_recall.py](assets/cacul_recall.py)
+
+计算指定列的召回率
+
+```
+        correct = df[col].apply(lambda x: 
+            1 if str(x).strip() in ['是', '1'] else 
+            0 if str(x).strip() in ['否', '0'] else 
+            None
+```
+
+将 DataFrame df 中某一列 col 的值转换为 1、0 或 None，规则如下：
+如果值是 '是' 或 '1'（忽略前后空格），则转为 1
+如果值是 '否' 或 '0'（忽略前后空格），则转为 0
+其他情况返回 None
+结果保存在变量 correct 中。
+
+## [ffs.py](assets/ffs.py)
+
+
+
+
+
+
+
+
+
+
+
 # aipublic_interface
 
 ## [file_upload_client.py](assets/file_upload_client.py)

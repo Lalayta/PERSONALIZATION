@@ -14,7 +14,7 @@ from datetime import timedelta
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from utils.ffs import FfsClient
+from scripts.utils.ffs import FfsClient
 
 url = "http://192.168.25.70:31347"
 

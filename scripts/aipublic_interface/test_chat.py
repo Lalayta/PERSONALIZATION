@@ -24,7 +24,7 @@ def get_seatable_columns(table: str,column_values):
 def main():
     # 指定环境和用户名
     env = "prod"
-    user_name = "zhuli1001"
+    user_name = "luobin"
 
     # 初始化 SessionManager 并获取 SESSION_ID
     session_manager = SessionManager(env=env)
@@ -59,23 +59,23 @@ def main():
         query_client.session.headers['Cookie'] = cookie_str
 
     # 调用查询接口
-    df = get_seatable_columns(table="智能客服-相似问题",column_values=['相似问题','标准答案'])
-    querys = pd.DataFrame(df)
+    df = get_seatable_columns(table="智能客服-相似问题",column_values=['问题','标准答案'])
+    querys = pd.DataFrame(df).iloc[:]
     kb_id = 80125   # 查询知识库
     output_records = []
     # 遍历并输出“相似问题”列
     for idx, row in querys.iterrows():
         standard_answer = row['标准答案']
-        origional_question = row['相似问题']
+        origional_question = row['问题']
         # file_path = row['file_path']
         
         print(f"我的查询问题是：{origional_question}")
         try:
-            result = query_client.chat(query=row, prompt=PROMPT, knowledge_base_id=kb_id)
+            result = query_client.chat(query=origional_question, prompt=PROMPT, knowledge_base_id=kb_id)
 
             # 保存每条记录
             output_records.append({
-                "相似问题": origional_question,
+                "问题": origional_question,
                 "标准答案": standard_answer,
                 "生成内容": json.dumps(result,ensure_ascii=False,indent=2),
                 # "file_path": file_path
@@ -85,7 +85,7 @@ def main():
             print(f"[错误] 查询失败：{origional_question} -> {str(e)}")
             # 保存每条记录
             output_records.append({
-                "相似问题": origional_question,
+                "问题": origional_question,
                 "标准答案": standard_answer,
                 "生成内容": json.dumps(result,ensure_ascii=False,indent=2),# 将字典转化为一个结构清晰，缩进2个空格的Json字符串
                 # "file_path": file_path
