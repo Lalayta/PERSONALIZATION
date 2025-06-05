@@ -1,0 +1,1252 @@
+Message-ID: <2027894042.1852.1745221206307.JavaMail.confluence@L10f-wiki-out-01>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_1851_132848120.1745221206307"
+
+------=_Part_1851_132848120.1745221206307
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>WEB UI =E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        font-size: 10pt;
+        line-height: 1.2;
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: #fff !important;
+        color: #000 !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: #000;
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        page-break-after: avoid;
+    }
+
+    pre {
+        font-family: Monaco, "Courier New", monospace;
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>WEB UI =E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95</h1>
+    <div class=3D"Section1">
+        <div class=3D"table-wrap">
+<table class=3D"confluenceTable">
+<tbody>
+<tr>
+<td colspan=3D"1" class=3D"confluenceTd"><strong><span style=3D"color: rgb(=
+0,0,0);">=E7=9F=A5=E8=AF=86=E8=B4=A1=E7=8C=AE=E8=80=85=EF=BC=9A</span></str=
+ong></td>
+<td colspan=3D"1" class=3D"confluenceTd"><span style=3D"color: rgb(0,0,0);"=
+>=E6=96=B0=E4=B8=80=E7=AB=99=E5=85=AC=E5=8F=B8 =E4=BA=A7=E5=93=81=E4=B8=AD=
+=E5=BF=83 =E7=A0=94=E5=8F=91=E9=83=A8 =E6=B5=8B=E8=AF=95=E9=83=A8 =E9=99=88=
+=E7=8C=9B&nbsp;<span class=3D"confluence-embedded-file-wrapper"><img class=
+=3D"confluence-embedded-image confluence-external-resource" src=3D"http://w=
+iki.vemic.com/confluence/download/attachments/61615395/%E6%98%9F%E6%98%9F.J=
+PG?api=3Dv2" data-image-src=3D"http://wiki.vemic.com/confluence/download/at=
+tachments/61615395/%E6%98%9F%E6%98%9F.JPG?api=3Dv2"></span></span></td>
+<td colspan=3D"1" class=3D"confluenceTd"><strong>=E6=8E=A8=E8=8D=90=E4=BA=
+=BA=EF=BC=9A</strong></td>
+<td colspan=3D"1" class=3D"confluenceTd">=E4=BD=95=E5=AD=A6=E5=8B=87</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><strong>=E6=8E=A8=E8=8D=90=E8=AF=BB=E8=80=85=EF=
+=BC=9A</strong></td>
+<td class=3D"confluenceTd">=E6=9C=89=E4=B8=80=E5=AE=9Ajava=E5=9F=BA=E7=A1=
+=80=E7=9A=84=E6=B5=8B=E8=AF=95=E4=BA=BA=E5=91=98</td>
+<td colspan=3D"1" class=3D"confluenceTd"><strong>=E5=BB=BA=E8=AE=AE=E9=98=
+=85=E8=AF=BB=E6=97=B6=E9=97=B4=EF=BC=9A</strong></td>
+<td colspan=3D"1" class=3D"confluenceTd">20=E5=88=86=E9=92=9F</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h1 style=3D"text-align: center;" id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=
+=B5=8B=E8=AF=95-WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95">WEB UI =
+=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95</h1>
+<p>&nbsp;</p>
+<h1 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E5=
+=AE=9E=E7=8E=B0=E5=8E=9F=E7=90=86=E3=80=91">=E3=80=90=E5=AE=9E=E7=8E=B0=E5=
+=8E=9F=E7=90=86=E3=80=91</h1>
+<div class=3D"aui-message hint shadowed information-macro">
+<span class=3D"aui-icon icon-hint">Icon</span>
+<div class=3D"message-content">
+<ul>
+<li>WEB UI=E8=87=AA=E5=8A=A8=E5=8C=96=E5=9F=BA=E4=BA=8Eselenium webdriver =
+=E5=AE=9E=E7=8E=B0=EF=BC=8C=E4=BD=BF=E7=94=A8=E9=A1=B5=E9=9D=A2=E5=AF=B9=E8=
+=B1=A1=E6=A8=A1=E5=BC=8F=EF=BC=8C=E6=89=80=E6=9C=89=E7=9A=84=E5=85=83=E7=B4=
+=A0=E5=AE=9A=E4=BD=8D=E5=8F=8A=E6=93=8D=E4=BD=9C=E9=83=BD=E5=B0=81=E8=A3=85=
+=E5=9C=A8=E6=8A=BD=E8=B1=A1=E7=9A=84=E9=A1=B5=E9=9D=A2=E5=AF=B9=E8=B1=A1=E9=
+=87=8C=E3=80=82=E5=B0=81=E8=A3=85=E4=BA=86=E9=A1=B5=E9=9D=A2=E5=9F=BA=E7=B1=
+=BB=E5=B9=B6=E6=8F=90=E4=BE=9B=E5=85=AC=E5=85=B1=E7=9A=84=E6=93=8D=E4=BD=9C=
+=E6=96=B9=E6=B3=95=EF=BC=8C<br>=E6=89=80=E6=9C=89=E7=BB=A7=E6=89=BF=E5=9F=
+=BA=E7=B1=BB=E7=9A=84=E9=A1=B5=E9=9D=A2=E5=AF=B9=E8=B1=A1=E5=9C=A8=E5=88=9D=
+=E5=A7=8B=E5=8C=96=E6=97=B6=E4=BC=9A=E8=87=AA=E5=8A=A8=E6=9F=A5=E6=89=BE=E9=
+=A1=B5=E9=9D=A2=E5=AF=B9=E8=B1=A1=E4=B8=AD=E6=89=80=E6=9C=89=E4=BD=BF=E7=94=
+=A8@FindBy=E6=B3=A8=E8=A7=A3=E7=9A=84=E5=85=83=E7=B4=A0=E3=80=82</li>
+</ul>
+<ul>
+<li>=E4=BD=BF=E7=94=A8testng=E7=9A=84=E6=96=B9=E5=BC=8F=E7=BB=84=E7=BB=87=
+=E7=94=A8=E4=BE=8B=EF=BC=8Cwebdriver=E5=AF=B9=E8=B1=A1=E8=B4=AF=E7=A9=BF=E6=
+=95=B4=E4=B8=AA=E7=94=A8=E4=BE=8B=E7=94=9F=E5=91=BD=E5=91=A8=E6=9C=9F=EF=BC=
+=8C=E5=9C=A8=E5=88=9D=E5=A7=8B=E5=8C=96webdriver=E7=9A=84=E6=97=B6=E5=80=99=
+=E4=BD=BF=E7=94=A8TC=E5=9F=BA=E7=B1=BB=E6=8F=90=E4=BE=9B=E7=9A=84=E5=88=9D=
+=E5=A7=8B=E5=8C=96=E6=96=B9=E6=B3=95=EF=BC=8C=E4=BC=9A=E7=9C=81=E5=8E=BB=E5=
+=BE=88=E5=A4=9A=E9=85=8D=E7=BD=AE=EF=BC=8C=E5=B9=B6=E4=B8=94=E4=B8=8D=E9=9C=
+=80=E8=A6=81=E5=85=B3=E6=B3=A8=E8=BF=90=E8=A1=8C=E7=8E=AF=E5=A2=83=E3=80=82=
+</li>
+<li>=E9=80=9A=E8=BF=87testng=E6=8F=90=E4=BE=9B=E7=9A=84=E7=9B=91=E5=90=AC=
+=E5=99=A8=E5=AE=9E=E7=8E=B0=E5=A4=B1=E8=B4=A5=E8=87=AA=E5=8A=A8=E6=88=AA=E5=
+=9B=BE=E3=80=81=E5=A4=B1=E8=B4=A5=E9=87=8D=E8=AF=95=E3=80=81=E6=B5=8B=E8=AF=
+=95=E7=BB=93=E6=9E=9C=E8=AE=B0=E5=BD=95=E5=88=B0=E6=95=B0=E6=8D=AE=E5=BA=93=
+=E7=AD=89=E6=93=8D=E4=BD=9C</li>
+</ul>
+</div>
+</div>
+<p>&nbsp;</p>
+<h1 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E8=
+=A7=84=E8=8C=83=E8=AF=B4=E6=98=8E=E3=80=91">=E3=80=90=E8=A7=84=E8=8C=83=E8=
+=AF=B4=E6=98=8E=E3=80=91</h1>
+<ul>
+<li>=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E5=9C=A8=E6=B5=8B=E8=AF=95=E6=A1=
+=86=E6=9E=B6=E5=86=85=E6=8C=89=E7=85=A7=E8=A7=84=E8=8C=83=E5=BC=80=E5=8F=91=
+=E3=80=82=E6=8C=89=E7=85=A7=E8=A7=84=E8=8C=83=E5=BC=80=E5=8F=91=E7=9A=84=E7=
+=94=A8=E4=BE=8B=E4=BC=9A=E5=8A=A0=E8=BD=BD=E5=88=B0=E8=87=AA=E5=8A=A8=E5=8C=
+=96=E6=B5=8B=E8=AF=95=E5=B9=B3=E5=8F=B0=E3=80=82</li>
+<li>=E6=AF=8F=E4=B8=AA=E7=BB=A7=E6=89=BFTC=E7=B1=BB=E7=9A=84=E5=AD=90=E7=B1=
+=BB=E9=83=BD=E6=98=AF=E4=B8=80=E4=B8=AA=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=
+=EF=BC=8C=E7=B1=BB=E4=B8=AD=E7=9A=84=E6=AF=8F=E4=B8=AA@Test=E6=B3=A8=E8=A7=
+=A3=E7=9A=84=E6=96=B9=E6=B3=95=E9=83=BD=E6=98=AF=E6=B5=8B=E8=AF=95=E6=AD=A5=
+=E9=AA=A4=E3=80=82</li>
+<li>=E6=AF=8F=E4=B8=AA=E6=B5=8B=E8=AF=95=E7=B1=BB=E9=83=BD=E5=8F=AF=E4=BB=
+=A5=E5=8D=95=E7=8B=AC=E8=BF=90=E8=A1=8C=E5=8F=8A=E8=B0=83=E8=AF=95=E3=80=82=
+</li>
+<li>=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E5=8F=82=E6=95=B0=E5=8C=96=EF=BC=
+=8C=E5=A6=82=E7=94=A8=E6=88=B7=E5=90=8D=E5=AF=86=E7=A0=81=E7=AD=89=EF=BC=8C=
+=E5=AF=B9=E4=BA=8E=E5=8F=82=E6=95=B0=E8=A7=84=E5=AE=9A=E4=BD=BF=E7=94=A8@Op=
+tional=E6=B3=A8=E8=A7=A3=E6=9D=A5=E7=BB=99=E5=AE=9A=E9=BB=98=E8=AE=A4=E5=80=
+=BC=EF=BC=8C=E5=A6=82=E6=9E=9C=E4=B8=8D=E4=BB=8E=E5=A4=96=E7=95=8C=E4=BC=A0=
+=E5=85=A5=E5=8F=82=E6=95=B0=E5=88=99=E4=BD=BF=E7=94=A8=E8=AF=A5=E9=BB=98=E8=
+=AE=A4=E5=80=BC=E3=80=82</li>
+<li>=E6=AF=8F=E4=B8=AA=E6=B5=8B=E8=AF=95=E7=B1=BB=E4=B8=AD=E9=83=BD=E5=BF=
+=85=E9=A1=BB=E5=8C=85=E6=8B=AC=E5=A6=82=E4=B8=8B=E9=83=A8=E5=88=86=EF=BC=9A=
+@BeforeMethod --&gt;=E3=80=90=E6=AF=8F=E4=B8=AA=E6=B5=8B=E8=AF=95=E6=AD=A5=
+=E9=AA=A4=E6=89=A7=E8=A1=8C=E5=89=8D=E7=9A=84=E5=88=9D=E5=A7=8B=E5=8C=96=E6=
+=93=8D=E4=BD=9C=E3=80=91=EF=BC=9B@AfterMethod--&gt;=E3=80=90=E6=AF=8F=E4=B8=
+=AA=E6=B5=8B=E8=AF=95=E6=AD=A5=E9=AA=A4=E6=89=A7=E8=A1=8C=E5=90=8E=E7=9A=84=
+=E9=94=80=E6=AF=81=E6=93=8D=E4=BD=9C=E3=80=91=EF=BC=9B@Test--&gt;=E3=80=90=
+=E6=B5=8B=E8=AF=95=E6=AD=A5=E9=AA=A4=EF=BC=8C=E9=80=9A=E8=BF=87priority=E5=
+=8F=82=E6=95=B0=E6=8C=87=E5=AE=9A=E6=B5=8B=E8=AF=95=E6=AD=A5=E9=AA=A4=E7=9A=
+=84=E6=89=A7=E8=A1=8C=E9=A1=BA=E5=BA=8F=E3=80=91=E3=80=82</li>
+<li>=E6=AF=8F=E4=B8=AA=E6=B5=8B=E8=AF=95=E7=B1=BB=E4=B8=AD=E5=8F=AF=E5=8C=
+=85=E5=90=AB=E5=A6=82=E4=B8=8B=E9=83=A8=E5=88=86=EF=BC=9A@BeforeClass--&gt;=
+=E3=80=90=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E6=89=A7=E8=A1=8C=E5=89=8D=E7=
+=9A=84=E5=88=9D=E5=A7=8B=E5=8C=96=E6=93=8D=E4=BD=9C=E3=80=91=EF=BC=9B@DataP=
+rovider=E2=80=93&gt;=E3=80=90=E5=A6=82=E6=9E=9C=E6=B5=8B=E8=AF=95=E6=AD=A5=
+=E9=AA=A4=E4=B8=AD=E6=9C=89=E6=95=B0=E6=8D=AE=E9=9B=86=E9=9C=80=E8=A6=81=E6=
+=89=A7=E8=A1=8C=EF=BC=8C=E4=BD=BF=E7=94=A8=E8=AF=A5=E6=B3=A8=E8=A7=A3=E3=80=
+=91</li>
+<li>=E6=AF=8F=E4=B8=AA=E6=B5=8B=E8=AF=95=E7=B1=BB=E4=B8=AD=EF=BC=8C=E9=83=
+=BD=E8=87=B3=E5=B0=91=E5=8C=85=E5=90=ABWebDriver=E5=8F=98=E9=87=8F=E3=80=82=
+=E5=9C=A8@BeforeMethod=E4=B8=AD=E5=88=9D=E5=A7=8B=E5=8C=96=E3=80=82</li>
+<li>DataService=E7=B1=BB=E6=8F=90=E4=BE=9B=E4=BA=86=E4=B8=80=E4=BA=9Bexcel=
+=E6=95=B0=E6=8D=AE=E9=9B=86=E7=9A=84=E6=93=8D=E4=BD=9C=EF=BC=9BXXXBaseServi=
+ce=E4=B8=AD=E6=8F=90=E4=BE=9B=E4=BA=86=E4=B8=80=E4=BA=9B=E5=85=AC=E5=85=B1=
+=E7=9A=84=E4=B8=9A=E5=8A=A1=E6=96=B9=E6=B3=95=EF=BC=8C=E5=A6=82=E3=80=90=E7=
+=99=BB=E5=BD=95=E3=80=91=E3=80=81=E3=80=90=E7=99=BB=E5=87=BA=E3=80=91=E3=80=
+=81=E3=80=90=E6=8A=95=E4=BF=9D=E3=80=91=E7=AD=89=E3=80=82</li>
+<li>=E6=A1=86=E6=9E=B6=E4=BD=BF=E7=94=A8PO=EF=BC=88=E9=A1=B5=E9=9D=A2=E5=AF=
+=B9=E8=B1=A1=EF=BC=89=E6=A8=A1=E5=BC=8F=EF=BC=8CPO=E5=AF=B9=E8=B1=A1=E9=83=
+=BD=E8=A6=81=E9=9B=86=E6=88=90BasePage=E7=B1=BB=EF=BC=8C=E6=89=80=E6=9C=89=
+=E7=9A=84=E5=85=83=E7=B4=A0=E6=9F=A5=E6=89=BE=E3=80=81=E6=93=8D=E4=BD=9C=E9=
+=83=BD=E5=9C=A8XXXPage=E4=B8=AD=E3=80=82=E6=96=AD=E8=A8=80=E6=93=8D=E4=BD=
+=9C=E9=83=BD=E5=9C=A8XXXTest=E4=B8=AD=E3=80=82</li>
+<li>=E6=89=80=E6=9C=89=E7=9A=84=E6=B5=8B=E8=AF=95=E7=B1=BB=E9=83=BD=E8=A6=
+=81=E9=80=9A=E8=BF=87@Description=E6=B3=A8=E8=A7=A3=E6=A0=87=E6=B3=A8=EF=BC=
+=8C=E6=8F=8F=E8=BF=B0=E6=B8=85=E6=A5=9A=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=
+=E7=9A=84=E7=94=A8=E9=80=94=E5=8F=8A=E5=86=85=E5=AE=B9=EF=BC=9B=E6=89=80=E6=
+=9C=89=E7=9A=84=E9=A1=B5=E9=9D=A2=E5=AF=B9=E8=B1=A1=E9=83=BD=E8=A6=81=E9=80=
+=9A=E8=BF=87@Description=E6=B3=A8=E8=A7=A3=EF=BC=8C=E6=8F=8F=E8=BF=B0=E6=B8=
+=85=E6=A5=9A=E9=A1=B5=E9=9D=A2=E7=9A=84=E4=BD=9C=E7=94=A8=EF=BC=9B=E6=89=80=
+=E6=9C=89@Test=E9=83=BD=E8=A6=81=E6=9C=89description=E5=8F=82=E6=95=B0=EF=
+=BC=8C=E6=8F=8F=E8=BF=B0=E8=AF=A5=E6=B5=8B=E8=AF=95=E6=AD=A5=E9=AA=A4=E7=9A=
+=84=E4=BD=9C=E7=94=A8=E3=80=82</li>
+<li>=E5=91=BD=E5=90=8D=E8=A7=84=E8=8C=83=EF=BC=9A=E3=80=90ApolloXXXTest=E3=
+=80=81ApolloXXXPage=E3=80=81XXXService=E3=80=91</li>
+<li>=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E6=8C=89=E7=85=A7=E8=A7=84=E5=AE=
+=9A=E4=BD=8D=E7=BD=AE=E5=AD=98=E6=94=BE=E3=80=82</li>
+</ul>
+<h1 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E4=
+=BB=A3=E7=A0=81=E7=A4=BA=E4=BE=8B=E3=80=91">=E3=80=90=E4=BB=A3=E7=A0=81=E7=
+=A4=BA=E4=BE=8B=E3=80=91</h1>
+<p>&nbsp;</p>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E9=
+=A1=B5=E9=9D=A2=E5=9F=BA=E7=B1=BBWebPage=E3=80=91"><strong>=E3=80=90=E9=A1=
+=B5=E9=9D=A2=E5=9F=BA=E7=B1=BBWebPage=E3=80=91</strong></h3>
+<div class=3D"syntaxhighlighter  java">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">public abstract cl=
+ass WebPage extends BaseService {
+=20
+    private JsExcutor jsExcutor;
+    private WebDriver driver;
+    private Actions actions;
+    private Wait wait;
+=20
+    /**
+ * @return url=E7=94=B1=E5=AD=90=E7=B1=BB=E5=AE=9E=E7=8E=B0
+ */
+ public abstract String getUrl();
+=20
+    /**
+ * =E6=89=80=E6=9C=89=E9=A1=B5=E9=9D=A2=E5=BF=85=E9=A1=BB=E7=BB=A7=E6=89=BF=
+=E6=AD=A4=E7=B1=BB=EF=BC=8C=E5=88=9D=E5=A7=8B=E5=8C=96=E6=89=80=E6=9C=89=E9=
+=A1=B5=E9=9D=A2=E5=85=83=E7=B4=A0
+ *
+ * @param driver
+ */
+ protected WebPage(WebDriver driver) {
+        super(driver);
+        this.driver =3D driver;
+        this.actions =3D new Actions(driver);
+        this.jsExcutor =3D new JsExcutor(driver);
+        this.wait =3D new Wait(driver);
+        PageFactory.initElements(driver, this);
+    }
+=20
+    public Wait waitFor() throws Exception {
+        return this.wait;
+    }
+=20
+    /**
+ * =E6=A0=B9=E6=8D=AEurl=E5=88=87=E6=8D=A2=E7=AA=97=E5=8F=A3
+ */
+ public void switchTo() {
+        try {
+            pause(2000l);//=E5=9C=A8=E5=88=87=E6=8D=A2=E5=88=B0=E6=96=B0=E7=
+=AA=97=E5=8F=A3=E6=97=B6chrome=E8=A6=81=E7=AD=89=E5=BE=85=E4=B8=80=E6=AE=B5=
+=E6=97=B6=E9=97=B4=EF=BC=8C=E5=90=A6=E5=88=99=E5=88=87=E6=8D=A2=E4=B8=8D=E6=
+=88=90=E5=8A=9F
+ waitForPageLoad();
+            switchToWindowByUrl(getUrl(), true);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+//=E7=95=A5
+}</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E6=
+=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E5=9F=BA=E7=B1=BBTC=E3=80=91"><strong>=E3=
+=80=90=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E5=9F=BA=E7=B1=BBTC=E3=80=91</st=
+rong></h3>
+<div class=3D"syntaxhighlighter  java">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">public class TC {
+    private WebDriver driver;
+=20
+    public WebDriver getDriver() {
+        return this.driver;
+    }
+=20
+    public void setDriver(WebDriver driver) {
+        this.driver =3D driver;
+    }
+=20
+    /**
+ * =E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E5=9F=BA=E7=B1=BB=EF=BC=8C=E8=AE=A9=
+=E5=AD=90=E7=B1=BB=E7=9B=B4=E6=8E=A5=E8=B0=83=E7=94=A8=E5=88=9D=E5=A7=8B=E5=
+=8C=96
+ *
+ * @param nodeUrl
+ * @param browser
+ * @return
+ * @throws Exception
+ */
+ public WebDriver init(String nodeUrl, String browser) throws Exception {
+        this.driver =3D DriverFactory.getDriver(nodeUrl).getBrowser(browser=
+);
+        return this.driver;
+    }
+=20
+    /**
+ * =E5=88=9D=E5=A7=8B=E5=8C=96=E9=BB=98=E8=AE=A4=E7=9A=84webdriver
+ *
+ * @return
+ * @throws Exception
+ */
+ public WebDriver init() throws Exception {
+        return init(null, "chrome");
+    }
+=20
+    /**
+ * =E5=88=9D=E5=A7=8B=E5=8C=96=E4=B8=80=E4=B8=AAAndroid=E9=A9=B1=E5=8A=A8
+ *
+ * @param server appium server =E5=A6=82=EF=BC=9Ahttp://192.168.27.46:4723/=
+wd/hub
+ * @param uuid =E7=9C=9F=E6=9C=BA=E6=88=96=E8=80=85=E6=A8=A1=E6=8B=9F=E5=99=
+=A8=E7=9A=84ID=EF=BC=9AAndroid =E9=80=9A=E8=BF=87 adb devices =E5=91=BD=E4=
+=BB=A4=E6=9F=A5=E7=9C=8B=EF=BC=8C=E5=A6=82=EF=BC=9A80SQBDQC22KWF
+ * @return
+ * @throws Exception
+ */
+ public AndroidDriver initAndroid(String server, String uuid) throws Except=
+ion {
+        this.driver =3D AppFactory.getAndroidDriver(server, uuid);
+        return (AndroidDriver) this.driver;
+    }
+=20
+    /**
+ * =E5=88=9D=E5=A7=8B=E5=8C=96IOS=E9=A9=B1=E5=8A=A8
+ *
+ * @param server appium server =E5=A6=82=EF=BC=9Ahttp://192.168.27.46:4723/=
+wd/hub
+ * @param uuid =E7=9C=9F=E6=9C=BA=E6=88=96=E8=80=85=E6=A8=A1=E6=8B=9F=E5=99=
+=A8=E7=9A=84ID=EF=BC=9AIOS =E4=BD=BF=E7=94=A8instruments -s devices =E6=9F=
+=A5=E7=9C=8B
+ * @return
+ * @throws Exception
+ */
+ public IOSDriver initIOS(String server, String uuid) throws Exception {
+        this.driver =3D AppFactory.getIosDriver(server, uuid);
+        return (IOSDriver) this.driver;
+    }
+=20
+    /**
+ * =E5=88=9D=E5=A7=8B=E5=8C=96=E6=89=8B=E6=9C=BA=E6=B5=8F=E8=A7=88=E5=99=A8=
+=EF=BC=8C=E4=BD=BF=E7=94=A8chromedriver remote debugging =E9=A9=B1=E5=8A=A8=
+=E6=89=8B=E6=9C=BAchrome=E6=89=A7=E8=A1=8C=E3=80=82
+ *
+ * @param server
+ * @param uuid
+ * @return
+ * @throws Exception
+ */
+ public AppiumDriver initMobile(String server, String uuid) throws Exceptio=
+n {
+        this.driver =3D AppFactory.getMobileDriver(server, uuid);
+        return (AppiumDriver) this.driver;
+    }
+=20
+    /**
+ * =E9=80=80=E5=87=BA=E9=A9=B1=E5=8A=A8=EF=BC=8CWebUI=E9=80=80=E5=87=BA=E6=
+=B5=8F=E8=A7=88=E5=99=A8=EF=BC=8CAndroid=E3=80=81iOS=E9=80=80=E5=87=BAAPP=
+=EF=BC=8C=E8=A7=A6=E5=B1=8F=E9=80=80=E5=87=BA=E6=89=8B=E6=9C=BA=E6=B5=8F=E8=
+=A7=88=E5=99=A8
+ */
+ public void quit() {
+        driver.quit();
+    }
+=20
+=20
+    /**
+ * =E5=A4=B1=E8=B4=A5=E8=87=AA=E5=8A=A8=E6=88=AA=E5=9B=BE=EF=BC=8C=E7=9B=91=
+=E5=90=AC=E5=99=A8=E8=B0=83=E7=94=A8
+ *
+ * @param path
+ * @return
+ */
+ public boolean takeScreenShot(String path) {
+        if (null !=3D getDriver()) {
+            File scrFile =3D ((TakesScreenshot) getDriver()).getScreenshotA=
+s(OutputType.FILE);
+            try {
+                FileUtils.copyFile(scrFile, new File(path), false);
+                return true;
+            } catch (Exception e) {
+                e.printStackTrace();
+                return false;
+            }
+        }
+        return false;
+    }
+//=E7=95=A5
+}</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E5=
+=A4=B1=E8=B4=A5=E9=87=8D=E8=AF=95=E7=9B=91=E5=90=AC=E5=99=A8=E3=80=91"><str=
+ong>=E3=80=90<strong>=E5=A4=B1=E8=B4=A5=E9=87=8D=E8=AF=95=E7=9B=91=E5=90=AC=
+=E5=99=A8</strong>=E3=80=91</strong></h3>
+<div class=3D"syntaxhighlighter  java">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: false; theme: Emacs" data-theme=3D"Emacs">public class Fail=
+RetryListener implements IAnnotationTransformer {
+=20
+    /**
+     * =E5=B0=86=E6=89=80=E6=9C=89=E7=9A=84Test=E5=8A=A8=E6=80=81=E7=BB=91=
+=E5=AE=9AretryAnalyzer,=E5=BD=93=E9=85=8D=E7=BD=AE=E5=90=AF=E7=94=A8isFailR=
+etry
+     * @param annotation
+     * @param testClass
+     * @param testConstructor
+     * @param testMethod
+     */
+    public void transform(ITestAnnotation annotation, Class testClass, Cons=
+tructor testConstructor, Method testMethod) {
+         if(CoreConfig.IS_FAIL_RETRY){
+            IRetryAnalyzer retry =3D annotation.getRetryAnalyzer();
+            if (retry =3D=3D null) {
+                annotation.setRetryAnalyzer(FailRetryAnalyzer.class);
+            }
+        }
+    }
+}
+=20
+=20
+public class FailRetryAnalyzer implements IRetryAnalyzer {
+    private final int m_maxRetries =3D 1;
+    private final int m_sleepBetweenRetries =3D 1000;
+    private int currentTry;
+    private String previousTest =3D null;
+    private String currentTest =3D null;
+=20
+    public FailRetryAnalyzer() {
+        currentTry =3D 0;
+    }
+=20
+    public synchronized boolean retry(final ITestResult result) {
+        /*dataProvider,invocationCount =E6=83=85=E5=86=B5=E4=B8=8D=E9=80=82=
+=E5=BA=94=E9=87=8D=E8=AF=95*/
+        Test test =3D result.getMethod().getConstructorOrMethod().getMethod=
+().getAnnotation(Test.class);
+        if (StringUtils.isNotBlank(test.dataProvider()) || test.invocationC=
+ount() &gt; 1) {
+            return false;
+        }
+        boolean retValue =3D false;
+        String maxRetriesStr =3D result.getTestContext().getSuite().getPara=
+meter("maxRetries");
+        int maxRetries =3D m_maxRetries;
+        if (maxRetriesStr !=3D null) {
+            try {
+                maxRetries =3D Integer.parseInt(maxRetriesStr);
+            } catch (final NumberFormatException e) {
+                System.out.println("NumberFormatException while parsing max=
+Retries from suite file." + e);
+            }
+        }
+        String sleepBetweenRetriesStr =3D result.getTestContext().getSuite(=
+).getParameter("sleepBetweenRetries");
+        int sleepBetweenRetries =3D m_sleepBetweenRetries;
+        if (sleepBetweenRetriesStr !=3D null) {
+            try {
+                sleepBetweenRetries =3D Integer.parseInt(sleepBetweenRetrie=
+sStr);
+            } catch (final NumberFormatException e) {
+                System.out.println("NumberFormatException while parsing sle=
+epBetweenRetries from suite file." + e);
+            }
+        }
+        currentTest =3D result.getTestContext().getCurrentXmlTest().getName=
+();
+        if (previousTest =3D=3D null) {
+            previousTest =3D currentTest;
+        }
+        if (!(previousTest.equals(currentTest))) {
+            currentTry =3D 0;
+        }
+        if (currentTry &lt; maxRetries &amp;&amp; !result.isSuccess()) {
+            try {
+                Thread.sleep(sleepBetweenRetries);
+            } catch (final InterruptedException e) {
+                e.printStackTrace();
+            }
+            currentTry++;
+            result.setStatus(ITestResult.SUCCESS_PERCENTAGE_FAILURE);
+            retValue =3D true;
+        } else {
+            currentTry =3D 0;
+        }
+        previousTest =3D currentTest;
+        return retValue;
+    }
+}</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E6=
+=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E7=A4=BA=E4=BE=8B=E3=80=91"><strong>=E3=
+=80=90=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B=E7=A4=BA=E4=BE=8B=E3=80=91</stro=
+ng></h3>
+<div class=3D"syntaxhighlighter  java">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">@Description(name =
+=3D "=E4=BA=A7=E5=93=81=E9=81=8D=E5=8E=86=E6=8A=95=E4=BF=9D=E6=B5=8B=E8=AF=
+=95=E7=94=A8=E4=BE=8B", desc =3D "=E7=99=BB=E5=BD=95=E6=8A=95=E4=BF=9D=E3=
+=80=81=E6=9C=AA=E7=99=BB=E5=BD=95=E6=8A=95=E4=BF=9D=E3=80=81=E8=B4=AD=E7=89=
+=A9=E8=BD=A6=E6=8A=95=E4=BF=9D=EF=BC=8C=E4=BA=A7=E5=93=81=E5=8C=85=E5=90=AB=
+=E5=88=86=E7=B1=BB=EF=BC=9A")
+public class ApolloGexianToubaoTest extends TC {
+    private WebDriver driver;
+    private ApolloBaseService service;
+    private DataService dataService;
+=20
+    private String userName;
+    private String userPass;
+=20
+    @Parameters({"userName", "userPass"})
+    @BeforeClass
+    public void beforeClass(@Optional("auto01") String userName, @Optional(=
+"ins1234") String userPass) throws Exception {
+        this.userName =3D userName;
+        this.userPass =3D userPass;
+    }
+=20
+    @Parameters({"nodeUrl", "browser"})
+    @BeforeMethod(alwaysRun =3D true)
+    public void setUp(@Optional String nodeUrl, @Optional("chrome") String =
+browser) throws Exception {
+        driver =3D init(nodeUrl, browser);
+        service =3D new ApolloBaseService(driver);
+    }
+=20
+    @AfterMethod(alwaysRun =3D true)
+    public void tearDown() {
+        quit();
+    }
+=20
+=20
+    @DataProvider(name =3D "insIterator")
+    public Iterator&lt;Object[]&gt; insIterator() throws Exception {
+        try {
+            dataService =3D new DataService("apollo/apollo-prod-list.xls");
+            return dataService.getSheetIterator("insDataGexian", ProdDataBe=
+an.class);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return null;
+    }
+=20
+=20
+    @Test(description =3D "=E6=96=B0=E4=B8=80=E7=AB=99=E5=AE=98=E7=BD=91=E7=
+=99=BB=E5=BD=95=E6=8A=95=E4=BF=9D", dataProvider =3D "insIterator", priorit=
+y =3D 0)
+    public void LoginToubao(ProdDataBean prodDataBean) throws Exception {
+        service.ApolloLoginFront(this.userName, this.userPass);
+        //=E4=B8=AA=E9=99=A9=E6=8A=95=E4=BF=9D
+        if (StringUtils.isNotBlank(prodDataBean.getKind()) &amp;&amp; Const=
+ant.PROD_TYPE_GEXIAN.equals(prodDataBean.getKind()) &amp;&amp; StringUtils.=
+isNotBlank(prodDataBean.getUrl())) {
+            service.GetOrderNotPay(prodDataBean, Constant.APP_STAT_C);
+            assertStringTrue("=E9=80=89=E6=8B=A9=E6=94=AF=E4=BB=98=E9=93=B6=
+=E8=A1=8C");
+        }
+    }
+=20
+    @Test(description =3D "=E6=96=B0=E4=B8=80=E7=AB=99=E5=AE=98=E7=BD=91=E6=
+=9C=AA=E7=99=BB=E5=BD=95=E6=8A=95=E4=BF=9D", dataProvider =3D "insIterator"=
+, priority =3D 1)
+    public void NoLoginToubao(ProdDataBean prodDataBean) throws Exception {
+        if (StringUtils.isNotBlank(prodDataBean.getKind()) &amp;&amp; Const=
+ant.PROD_TYPE_GEXIAN.equals(prodDataBean.getKind()) &amp;&amp; StringUtils.=
+isNotBlank(prodDataBean.getUrl())) {
+            service.GetOrderNotPay(prodDataBean, Constant.APP_STAT_C);
+            assertStringTrue("=E9=80=89=E6=8B=A9=E6=94=AF=E4=BB=98=E9=93=B6=
+=E8=A1=8C");
+        }
+    }
+}</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E5=
+=85=AC=E5=85=B1=E6=9C=8D=E5=8A=A1=E7=A4=BA=E4=BE=8B=E3=80=91"><strong>=E3=
+=80=90=E5=85=AC=E5=85=B1=E6=9C=8D=E5=8A=A1=E7=A4=BA=E4=BE=8B=E3=80=91</stro=
+ng></h3>
+<p>&nbsp;</p>
+<p><strong><br></strong></p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">private WebDriver =
+driver;
+=20
+public ApolloBaseService(WebDriver driver) {
+    super(driver, new ApolloDataChecker());
+    this.driver =3D driver;
+}
+=20
+public ApolloBaseService(WebDriver driver, DataChecker checker) {
+    super(driver, checker);
+    this.driver =3D driver;
+}
+=20
+/**
+ * =E6=96=B0=E4=B8=80=E7=AB=99Web=E7=AB=AF=E7=99=BB=E5=BD=95=E6=96=B9=E6=B3=
+=95
+ *
+ * @param userName
+ * @param pass
+ * @throws Exception
+ */
+public void ApolloLoginFront(String userName, String pass) throws Exception=
+ {
+    ApolloLoginFront(userName, pass, true);
+}
+=20
+=20
+/**
+ * =E6=96=B0=E4=B8=80=E7=AB=99Web=E7=AB=AF=E7=99=BB=E5=BD=95=E6=96=B9=E6=B3=
+=95=E3=80=81=E7=99=BB=E5=BD=95=E5=90=8E=E6=98=AF=E5=90=A6=E8=B7=B3=E8=BD=AC=
+=E5=88=B0=E4=BC=9A=E5=91=98=E4=B8=AD=E5=BF=83
+ *
+ * @param username
+ * @param pass
+ * @param go2Home
+ * @throws Exception
+ */
+public void ApolloLoginFront(String username, String pass, boolean go2Home)=
+ throws Exception {
+    ApolloHomePage homePage =3D new ApolloHomePage(driver);
+    homePage.openPage();
+    homePage.clickLoginBtn();
+    ApolloLoginPage loginPage =3D new ApolloLoginPage(driver);
+    loginPage.login(username, pass);
+    if (go2Home) {
+        homePage.navTo();
+    } else {
+        ApolloMemCenterPage centerPage =3D new ApolloMemCenterPage(driver);
+        centerPage.navTo();
+    }
+}</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+<pre>&nbsp;</pre>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E9=
+=A1=B5=E9=9D=A2=E5=AF=B9=E8=B1=A1=E7=A4=BA=E4=BE=8B=E3=80=91"><strong>=E3=
+=80=90=E9=A1=B5=E9=9D=A2=E5=AF=B9=E8=B1=A1=E7=A4=BA=E4=BE=8B=E3=80=91</stro=
+ng></h3>
+<div class=3D"syntaxhighlighter  java">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">@Description(name =
+=3D "=E6=96=B0=E4=B8=80=E7=AB=99=E4=BF=9D=E9=99=A9=E7=BD=91=E7=99=BB=E5=BD=
+=95=E9=A1=B5",desc =3D "=E6=96=B0=E4=B8=80=E7=AB=99=E4=BF=9D=E9=99=A9=E7=BD=
+=91=E7=99=BB=E5=BD=95=E4=B8=BB=E9=A1=B5=E9=9D=A2")
+public class ApolloLoginPage extends WebPage {
+    @Override
+    public String getUrl() {
+        return "http://www.xyz.cn/login/";
+    }
+=20
+    public ApolloLoginPage(WebDriver driver) {
+        super(driver);
+    }
+=20
+    @FindBy(xpath =3D "//input[@id=3D'username']")
+    private WebElement username;
+    @FindBy(name =3D "password")
+    private WebElement password;
+    @FindBy(id =3D "defaultLogin")
+    private WebElement loginBtn;
+    @FindBy(id =3D "logout")
+    private WebElement logoutBtn;
+=20
+    //=E5=BF=98=E8=AE=B0=E5=AF=86=E7=A0=81
+    @FindBy(id =3D "findPassword")
+    private WebElement forgetPass;
+=20
+=20
+    public void login(String user,String pass) throws Exception{
+        inputText(username,user);
+        inputText(password,pass);
+        click(loginBtn);
+        waitForPageLoad();
+    }
+=20
+    public void logout() throws Exception{
+        click(logoutBtn);
+        waitForPageLoad();
+    }
+=20
+    /**
+    * =E7=82=B9=E5=87=BB=E5=BF=98=E8=AE=B0=E5=AF=86=E7=A0=81=EF=BC=8C=E5=88=
+=B0=E9=87=8D=E7=BD=AE=E5=AF=86=E7=A0=81=E9=A1=B5=E9=9D=A2
+    */
+    public void clickForgetPass(){
+        click(forgetPass);
+        waitForPageLoad();
+    }
+}</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E7=
+=94=A8=E4=BE=8B=E5=89=8D=E6=89=A7=E8=A1=8Csql=E8=84=9A=E6=9C=AC=E7=9A=84=E7=
+=A4=BA=E4=BE=8B=E3=80=91"><strong>=E3=80=90=E7=94=A8=E4=BE=8B=E5=89=8D=E6=
+=89=A7=E8=A1=8Csql=E8=84=9A=E6=9C=AC=E7=9A=84=E7=A4=BA=E4=BE=8B=E3=80=91</s=
+trong></h3>
+<p>a.=E5=AD=98=E6=94=BE=E4=BD=8D=E7=BD=AE=E6=8C=89=E7=85=A7=E6=A8=A1=E5=9D=
+=97</p>
+<p>b.=E6=96=87=E4=BB=B6=E5=91=BD=E5=90=8D=E6=8C=89=E7=85=A7=E5=A2=9E=E5=88=
+=A0=E6=94=B9=E6=9F=A5=E5=91=BD=E5=90=8D=EF=BC=8CDEL/ADD/MOD/QUERY</p>
+<p><span class=3D"confluence-embedded-file-wrapper"><img class=3D"confluenc=
+e-embedded-image" src=3D"64285026cfc0b1ff2446cb05934c50ba" data-image-src=
+=3D"/confluence/download/attachments/68177658/image2018-1-29%2019-53-45.png=
+?version=3D2&amp;modificationDate=3D1523327518000&amp;api=3Dv2" data-unreso=
+lved-comment-count=3D"0" data-linked-resource-id=3D"68259510" data-linked-r=
+esource-version=3D"2" data-linked-resource-type=3D"attachment" data-linked-=
+resource-default-alias=3D"image2018-1-29 19-53-45.png" data-base-url=3D"htt=
+ps://wiki.vemic.com/confluence" data-linked-resource-content-type=3D"image/=
+png" data-linked-resource-container-id=3D"68177658" data-linked-resource-co=
+ntainer-version=3D"9" width=3D"441" height=3D"320"></span></p>
+<p>c.=E4=BD=BF=E7=94=A8@Task=E5=B0=86sql=E8=84=9A=E6=9C=AC=E7=BB=91=E5=AE=
+=9A=E5=88=B0=E6=B5=8B=E8=AF=95=E7=94=A8=E4=BE=8B</p>
+<div class=3D"syntaxhighlighter  java">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">@Task(taskName =3D=
+ "DEL_PRD_SCOPE_PLAT.sql",paras =3D {"param0=3Dcimon009"})</pre>=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<p>d.sql=E8=84=9A=E6=9C=AC=E7=BC=96=E5=86=99=E6=96=B9=E5=BC=8F</p>
+<div class=3D"syntaxhighlighter  sql">
+<p>&nbsp;</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: sql; gutter: true; theme: Emacs" data-theme=3D"Emacs">select sub_login_id=
+ as "param1" from cps.sub_member_login a where a.sub_login_name=3D#{param0}=
+;
+delete from cps.spread_channel_prod_link a where a.login_id=3D#{param1};
+delete from cps.spread_prod_plat_link a where a.login_id=3D#{param1};
+delete from cps.sub_member_login a where a.sub_login_id=3D#{param1};</pre>=
+=20
+</div>
+</div>
+<p>&nbsp;</p>
+</div>
+<h3 id=3D"WEBUI=E8=87=AA=E5=8A=A8=E5=8C=96=E6=B5=8B=E8=AF=95-=E3=80=90=E6=
+=B5=8B=E8=AF=95=E6=95=B0=E6=8D=AE=E7=9A=84=E4=BD=BF=E7=94=A8=E7=A4=BA=E4=BE=
+=8B=E3=80=91">=E3=80=90=E6=B5=8B=E8=AF=95=E6=95=B0=E6=8D=AE=E7=9A=84=E4=BD=
+=BF=E7=94=A8=E7=A4=BA=E4=BE=8B=E3=80=91</h3>
+<p>a=E3=80=81=E6=B5=8B=E8=AF=95=E6=95=B0=E6=8D=AE=E6=9A=82=E7=94=A8excel=E7=
+=BB=B4=E6=8A=A4=EF=BC=8C=E5=AD=98=E6=94=BE=E5=9C=A8data=E7=9B=AE=E5=BD=95</=
+p>
+<p><span class=3D"confluence-embedded-file-wrapper"><img class=3D"confluenc=
+e-embedded-image" src=3D"64285026cfc0b1ff2446cb05934c50ba" data-image-src=
+=3D"/confluence/download/attachments/68177658/image2018-1-29%2019-53-45.png=
+?version=3D2&amp;modificationDate=3D1523327518000&amp;api=3Dv2" data-unreso=
+lved-comment-count=3D"0" data-linked-resource-id=3D"68259510" data-linked-r=
+esource-version=3D"2" data-linked-resource-type=3D"attachment" data-linked-=
+resource-default-alias=3D"image2018-1-29 19-53-45.png" data-base-url=3D"htt=
+ps://wiki.vemic.com/confluence" data-linked-resource-content-type=3D"image/=
+png" data-linked-resource-container-id=3D"68177658" data-linked-resource-co=
+ntainer-version=3D"9" width=3D"441" height=3D"320"></span></p>
+<p>b=E3=80=81=E4=BD=BF=E7=94=A8excel=E6=95=B0=E6=8D=AE</p>
+<div class=3D"code panel pdl" style=3D"border-width: 1px;">
+<div class=3D"codeContent panelContent pdl">=20
+<pre class=3D"syntaxhighlighter-pre" data-syntaxhighlighter-params=3D"brush=
+: java; gutter: true; theme: Emacs" data-theme=3D"Emacs">@DataProvider(name=
+ =3D "prodData")
+public Iterator&lt;Object[]&gt; insIterator() throws Exception {
+    dataService =3D new DataService("union/product/product-test.xls");
+    return dataService.getSheetIterator("gexian", ProductDataBean.class);
+}
+=20
+@Test(description =3D "=E4=B8=AA=E9=99=A9=E6=8A=95=E4=BF=9D=E6=B5=8B=E8=AF=
+=95", dataProvider =3D "prodData", priority =3D 0)
+public void Login(ProductDataBean productDataBean) throws Exception {
+    //=E7=99=BB=E5=BD=95
+    service.UnionLoginFront(userName, userPass);
+    //=E6=A0=B9=E6=8D=AE=E4=BA=A7=E5=93=81ID=E8=BD=AC=E5=8A=A0=E5=AF=86=E4=
+=B8=B2=EF=BC=8C=E7=9B=B4=E6=8E=A5=E6=89=93=E5=BC=80=E4=BA=A7=E5=93=81=E8=AF=
+=A6=E6=83=85=E9=A1=B5
+    service.UnionProdDetail(productDataBean.getProdid(), true);
+    UnionToubaoPage toubaoPage =3D new UnionToubaoPage(driver);
+    toubaoPage.setApplanForm(productDataBean.getMainkind());
+}</pre>=20
+</div>
+</div>
+<p></p>
+    </div>
+</body>
+</html>
+------=_Part_1851_132848120.1745221206307
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Location: file:///C:/64285026cfc0b1ff2446cb05934c50ba
+
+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
+------=_Part_1851_132848120.1745221206307--

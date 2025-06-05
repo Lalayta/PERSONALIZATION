@@ -1,0 +1,411 @@
+Message-ID: <1883065118.1796.1745217925366.JavaMail.confluence@L10f-wiki-out-01>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_1795_1780574683.1745217925366"
+
+------=_Part_1795_1780574683.1745217925366
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>=E7=8E=AF=E5=A2=83=E9=85=8D=E7=BD=AE=E4=BF=A1=E6=81=AF</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        font-size: 10pt;
+        line-height: 1.2;
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: #fff !important;
+        color: #000 !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: #000;
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        page-break-after: avoid;
+    }
+
+    pre {
+        font-family: Monaco, "Courier New", monospace;
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>=E7=8E=AF=E5=A2=83=E9=85=8D=E7=BD=AE=E4=BF=A1=E6=81=AF</h1>
+    <div class=3D"Section1">
+        <div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col style=3D"width: 133.0px;">
+<col style=3D"width: 333.0px;">
+<col style=3D"width: 106.0px;">
+<col style=3D"width: 63.0px;">
+<col style=3D"width: 402.0px;">
+<col style=3D"width: 190.0px;">
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=E7=8E=AF=E5=A2=83</th>
+<th class=3D"confluenceTh">=E6=9C=8D=E5=8A=A1=E5=99=A8=E9=85=8D=E7=BD=AE</t=
+h>
+<th class=3D"confluenceTh">IP</th>
+<th class=3D"confluenceTh">=E5=AF=B9=E6=8E=A5=E4=BA=BA</th>
+<th class=3D"confluenceTh">=E9=85=8D=E7=BD=AE=E4=BF=A1=E6=81=AF</th>
+<th class=3D"confluenceTh">=E7=BD=91=E7=BB=9C=E9=85=8D=E7=BD=AE=E4=BF=A1=E6=
+=81=AF</th>
+<th colspan=3D"1" class=3D"confluenceTh">=E5=A4=87=E6=B3=A8</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=E4=BA=A7=E5=93=81=E9=AA=8C=E6=94=B6=E6=B5=8B=E8=
+=AF=95=E7=8E=AF=E5=A2=83</td>
+<td class=3D"confluenceTd"><p>CPU=EF=BC=9A32=E6=A0=B8</p><p>=E5=86=85=E5=AD=
+=98=EF=BC=9A256G</p><p>=E7=A1=AC=E7=9B=98=EF=BC=9A4T</p><p>=E6=93=8D=E4=BD=
+=9C=E7=B3=BB=E7=BB=9F=EF=BC=9ACentos7.5</p></td>
+<td class=3D"confluenceTd">192.168.51.99</td>
+<td class=3D"confluenceTd">=E8=B4=BE=E6=B4=8B</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(51,67,86);">&nbsp;</sp=
+an></td>
+<td class=3D"confluenceTd"><br></td>
+<td colspan=3D"1" class=3D"confluenceTd">=E8=BF=90=E7=BB=B4=E6=94=AF=E6=8C=
+=81=EF=BC=9A<span style=3D"color: rgb(51,51,51);">=E7=8E=8B=E7=82=B3=E9=94=
+=9F[005666]</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=E4=BA=A7=E5=93=81=E8=AF=95=E7=94=A8=E7=8E=AF=E5=
+=A2=83</td>
+<td class=3D"confluenceTd"><p>CPU=EF=BC=9AIntel(R) Xeon(R) CPU E5-2609 v3 @=
+ 1.90GHz<br>=EF=BC=8812=E6=A0=B8=EF=BC=8C2CPU*6=E6=A0=B8*=E5=8D=95=E7=BA=BF=
+=E7=A8=8B=3D12=E6=A0=B8=EF=BC=89<br>=E5=86=85=E5=AD=98=EF=BC=9A64G</p></td>
+<td class=3D"confluenceTd"><p>192.168.50.86</p><p>=E7=AB=AF=E5=8F=A3=EF=BC=
+=9A37799</p><p><br></p><p>2021=E5=B9=B4<span style=3D"color: rgb(51,51,51);=
+">7=E6=9C=8826=E6=97=A5=E5=9B=A0=E5=8E=9F=E6=9C=BA=E6=88=BF=E5=8D=B3=E5=B0=
+=86=E5=88=B0=E6=9C=9F=E9=81=82=E8=BF=81=E8=87=B3=E6=B5=8B=E8=AF=95=E6=9C=BA=
+=E6=88=BFip=E4=BF=AE=E6=94=B9=E4=B8=BA</span>10.110.8.13</p><p><br></p><p>2=
+021=E5=B9=B411=E6=9C=8823=E6=97=A5=E5=9B=A0=E6=9C=8D=E5=8A=A1=E5=99=A8=E9=
+=9C=80=E6=9B=B4=E6=8D=A2=EF=BC=8C=E4=BF=AE=E6=94=B9ip=E4=B8=BA10.110.3.48</=
+p></td>
+<td class=3D"confluenceTd"><p>=E8=B4=BE=E6=B4=8B</p></td>
+<td class=3D"confluenceTd"><p>1=E3=80=81=E6=9C=8D=E5=8A=A1=E5=99=A8=E4=B8=
+=8A=E9=83=A8=E7=BD=B2=E4=BA=86FineBI=E3=80=81FineReport</p><p>2=E3=80=81=E5=
+=A4=96=E6=8E=A5Mysql=E6=95=B0=E6=8D=AE=E5=BA=93192.168.56.181=EF=BC=88=E6=
+=95=B0=E6=8D=AE=E5=BA=93=E8=BF=90=E7=BB=B4=EF=BC=9A=E5=94=90=E5=AE=87=E6=B3=
+=A2=EF=BC=89</p><p><span style=3D"color: rgb(51,67,86);">3=E3=80=81FineBI=
+=E7=99=BB=E5=BD=95=E4=BF=A1=E6=81=AF</span><br><span style=3D"color: rgb(51=
+,67,86);">&nbsp;</span><span><a href=3D"http://ip:37799/webroot/decision" c=
+lass=3D"external-link" rel=3D"nofollow">http://192.168.50.86:37799/webroot/=
+decision</a></span><span style=3D"color: rgb(51,67,86);">&nbsp;</span><span=
+ style=3D"color: rgb(51,67,86);">&nbsp;</span><br>=E6=9B=BE=E7=94=A8=E5=9F=
+=9F=E5=90=8D=EF=BC=9A<a href=3D"http://reports-finebi.vemic.com/" class=3D"=
+external-link" rel=3D"nofollow">http://reports-finebi.vemic.com</a><a href=
+=3D"http://ip:37799/webroot/decision" class=3D"external-link" rel=3D"nofoll=
+ow">/webroot/decision</a><span style=3D"color: rgb(51,67,86);">&nbsp;</span=
+></p><p>=E5=BD=93=E5=89=8D=E5=9F=9F=E5=90=8D=EF=BC=9A=E5=8C=BA=E5=88=86PC=
+=E7=AB=AF=E5=92=8CWAP=E7=AB=AF</p><p>PC=E7=AB=AF=E5=9F=9F=E5=90=8D=E4=B8=BA=
+=EF=BC=9A<span><a href=3D"http://nbi.vemic.com" class=3D"external-link" rel=
+=3D"nofollow">nbi.vemic.com</a>&nbsp;</span></p><p>WAP=E7=AB=AF=E5=9F=9F=E5=
+=90=8D=E4=B8=BA=EF=BC=9A<span><a href=3D"http://wapnbi.vemic.com" class=3D"=
+external-link" rel=3D"nofollow">wapnbi.vemic.com</a></span></p><p><strong>P=
+C=E5=92=8CWAP=E7=BB=9F=E4=B8=80=E6=B5=8F=E8=A7=88=E5=99=A8=E8=AE=BF=E9=97=
+=AE=E5=9C=B0=E5=9D=80=E4=B8=BA=EF=BC=9A<a href=3D"http://nbi.vemic.com" cla=
+ss=3D"external-link" rel=3D"nofollow">nbi.vemic.com</a>&nbsp;</strong></p><=
+p><span style=3D"color: rgb(0,0,0);">APP=E7=AB=AF=E4=B8=8B=E8=BD=BD=E5=9C=
+=B0=E5=9D=80=EF=BC=9A</span><a style=3D"text-decoration: none;" href=3D"htt=
+p://www.fanruan.com/finemobile/download" rel=3D"nofollow" class=3D"external=
+-link"><span style=3D"color: rgb(0,0,0);">http://www.fanruan.com/finemobile=
+/download</span></a><br><span style=3D"color: rgb(0,0,0);">=E6=89=93=E5=BC=
+=80vpn</span><br><span style=3D"color: rgb(0,0,0);">=E6=89=AB=E6=8F=8F=E6=
+=9C=8D=E5=8A=A1=E5=99=A8=E4=BA=8C=E7=BB=B4=E7=A0=81=EF=BC=9Afocus</span></p=
+></td>
+<td class=3D"confluenceTd"><p>FineBI=E9=85=8D=E7=BD=AE=E5=A6=82=E4=B8=8B=EF=
+=BC=9A</p><p>=EF=BC=88=E5=A7=9A=E5=BF=97=E5=85=B5=EF=BC=89</p><p>=E5=8A=9E=
+=E5=85=AC=E7=BD=91=E7=BB=9C=EF=BC=9A192.168.16.25</p><p>=E5=88=86=E5=85=AC=
+=E5=8F=B8=E7=BD=91=E7=BB=9C=EF=BC=9A<span>172.16.111.25</span></p><p><span>=
+=E5=85=AC=E7=BD=91=EF=BC=88=E8=94=A1=E5=BB=BA=E6=B8=85=EF=BC=89=EF=BC=9A</s=
+pan></p><p>=E7=94=B5=E4=BF=A1=EF=BC=9A<span>218.94.54.148</span></p><p>=E8=
+=81=94=E9=80=9A=EF=BC=9A<span>58.240.26.22</span></p><p>=E7=A7=BB=E5=8A=A8=
+=EF=BC=9A<span>58.240.26.22</span></p></td>
+<td colspan=3D"1" class=3D"confluenceTd"><p>=E5=8A=9E=E5=85=AC=E7=BD=91=E7=
+=BB=9C&amp;=E5=88=86=E5=85=AC=E5=8F=B8=E7=BD=91=E7=BB=9C=E8=BF=90=E7=BB=B4=
+=EF=BC=9A=E5=A7=9A=E5=BF=97=E5=85=B5</p><p>=E5=85=AC=E7=BD=91=E8=BF=90=E7=
+=BB=B4=EF=BC=9A=E8=94=A1=E5=BB=BA=E6=B8=85</p><p>=E5=9F=9F=E5=90=8D=E8=A7=
+=A3=E6=9E=90=EF=BC=9A=E5=BC=A0=E4=B8=9C=E4=BA=95</p><p>DNS=E8=A7=A3=E6=9E=
+=90=EF=BC=9A=E9=99=88=E7=A5=9A=E4=B8=9C&amp;=E7=8E=8B=E5=BF=97=E8=BF=9C</p>=
+<p>=E7=94=B3=E8=AF=B7=E5=9F=9F=E5=90=8D=E7=9A=84=E6=97=B6=E5=80=99=E8=A6=81=
+=E5=B0=86=E7=AB=AF=E5=8F=A3=E5=8F=B7=E4=B8=80=E8=B5=B7=E7=BB=91=E5=AE=9A=EF=
+=BC=8C=E7=AB=AF=E5=8F=A3=E5=8F=B7=EF=BC=9A37799</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=E6=AD=A3=E5=BC=8F=E7=8E=AF=E5=A2=83</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=E9=85=8D=
+=E7=BD=AE=EF=BC=9ADELL-R740CPU:4110*2=EF=BC=88=E5=8D=95=E9=A2=978=E6=A0=B8=
+=E5=BF=8316=E7=BA=BF=E7=A8=8B=EF=BC=89=EF=BC=9B</span><br style=3D"text-ali=
+gn: left;"><span style=3D"color: rgb(23,43,77);">=E5=86=85=E5=AD=98=EF=BC=
+=9A16G*8=EF=BC=9B=E7=A1=AC=E7=9B=98=EF=BC=9A900G*4=EF=BC=8815000=E8=BD=AC=
+=EF=BC=89=EF=BC=9B</span><br style=3D"text-align: left;"><span style=3D"col=
+or: rgb(23,43,77);">Raid=E5=8D=A1=EF=BC=9AH740P=EF=BC=88=E7=BC=93=E5=AD=988=
+G=EF=BC=89</span><br style=3D"text-align: left;"><span style=3D"color: rgb(=
+23,43,77);">IDRAC=E4=BC=81=E4=B8=9A=E7=89=88=EF=BC=9B=E5=AF=BC=E8=BD=A8=EF=
+=BC=9B=E5=8F=8C=E7=94=B5=E6=BA=90=EF=BC=9B=E5=8E=9F=E5=8E=825=E5=B9=B4=E4=
+=BF=9D</span></td>
+<td class=3D"confluenceTd">192.168.53.100</td>
+<td class=3D"confluenceTd">=E8=B4=BE=E6=B4=8B</td>
+<td class=3D"confluenceTd"><p>=E5=BD=93=E5=89=8D=E5=9F=9F=E5=90=8D=EF=BC=9A=
+=E5=8C=BA=E5=88=86PC=E7=AB=AF=E5=92=8CWAP=E7=AB=AF</p><p>PC=E7=AB=AF=E5=9F=
+=9F=E5=90=8D=E4=B8=BA=EF=BC=9A<span><a href=3D"http://nbi.vemic.com" class=
+=3D"external-link" rel=3D"nofollow">nbi.vemic.com</a>&nbsp;</span></p><p>WA=
+P=E7=AB=AF=E5=9F=9F=E5=90=8D=E4=B8=BA=EF=BC=9A<span><a href=3D"http://wapnb=
+i.vemic.com" class=3D"external-link" rel=3D"nofollow">wapnbi.vemic.com</a><=
+/span></p><p><strong>PC=E5=92=8CWAP=E7=BB=9F=E4=B8=80=E6=B5=8F=E8=A7=88=E5=
+=99=A8=E8=AE=BF=E9=97=AE=E5=9C=B0=E5=9D=80=E4=B8=BA=EF=BC=9A<a href=3D"http=
+://nbi.vemic.com" class=3D"external-link" rel=3D"nofollow">nbi.vemic.com</a=
+>&nbsp;</strong></p><p>=E5=A4=96=E6=8E=A5Mysql=E6=95=B0=E6=8D=AE=E5=BA=9319=
+2.168.100.49</p></td>
+<td class=3D"confluenceTd">=E5=8A=9E=E5=85=AC=E7=BD=91=EF=BC=8C=E5=88=86=E5=
+=85=AC=E5=8F=B8=E7=BD=91=E7=BB=9C=EF=BC=8C=E5=85=AC=E7=BD=91</td>
+<td colspan=3D"1" class=3D"confluenceTd"><br></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>=E5=8F=A6=E5=A4=96=E6=9C=8D=E5=8A=A1=E5=99=A8=E7=9B=B8=E5=85=B3=E9=83=A8=
+=E7=BD=B2=E4=BF=A1=E6=81=AF=E5=A6=82=E4=B8=8B=EF=BC=9A</p>
+<div class=3D"table-wrap">
+<table class=3D"relative-table wrapped confluenceTable" style=3D"width: 62.=
+644%;">
+<colgroup>
+<col style=3D"width: 9.02717%;">
+<col style=3D"width: 24.4522%;">
+<col style=3D"width: 7.97546%;">
+<col style=3D"width: 13.8475%;">
+<col style=3D"width: 35.6705%;">
+<col style=3D"width: 9.02717%;">
+</colgroup>
+<tbody>
+<tr>
+<td class=3D"confluenceTd">=E4=BD=BF=E7=94=A8=E7=9A=84BI=E7=89=88=E6=9C=AC<=
+/td>
+<td class=3D"confluenceTd">jar=E5=8C=85=E7=89=88=E6=9C=AC</td>
+<td class=3D"confluenceTd">=E9=83=A8=E7=BD=B2=E7=9A=84=E5=AE=B9=E5=99=A8</t=
+d>
+<td class=3D"confluenceTd">jdk=E7=89=88=E6=9C=AC</td>
+<td class=3D"confluenceTd">=E6=9C=8D=E5=8A=A1=E5=99=A8=E9=85=8D=E7=BD=AE=EF=
+=BC=88=E5=86=85=E5=AD=98=E7=A3=81=E7=9B=98=E6=A0=B8=E6=95=B0=EF=BC=89</td>
+<td class=3D"confluenceTd">BI=E5=88=86=E9=85=8D=E7=9A=84=E5=86=85=E5=AD=98<=
+/td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">5.1.0</td>
+<td class=3D"confluenceTd">JAR:Build#persist-2019.09.18.22.57.30.480</td>
+<td class=3D"confluenceTd">tomcat</td>
+<td class=3D"confluenceTd">java version "1.8.0_65"</td>
+<td class=3D"confluenceTd">CPU=EF=BC=9AIntel(R) Xeon(R) CPU E5-2609 v3 @ 1.=
+90GHz<br>=EF=BC=8812=E6=A0=B8=EF=BC=8C2CPU*6=E6=A0=B8*=E5=8D=95=E7=BA=BF=E7=
+=A8=8B=3D12=E6=A0=B8=EF=BC=89<br>=E5=86=85=E5=AD=98=EF=BC=9A64G</td>
+<td class=3D"confluenceTd">xmx32157m</td>
+</tr>
+</tbody>
+</table>
+</div>
+    </div>
+</body>
+</html>
+------=_Part_1795_1780574683.1745217925366--
