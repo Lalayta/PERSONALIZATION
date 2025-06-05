@@ -1,4 +1,6 @@
+# -*- coding: utf-8 -*-
 import re
+import ast
 import json
 
 def get_results_response(response, model="deepseek"):
@@ -9,21 +11,31 @@ def get_results_response(response, model="deepseek"):
     """
     try:
         if model.lower() == "chatgpt":
-            # 提取 ```json ... ``` 包裹的 JSON 内容
-            text = response['data']['text']
+            
+            text = response.get("data", {}).get("text", "")
             json_match = re.search(r'```json\n(.*?)\n```', text, re.DOTALL)
+
             if not json_match:
-                print("未找到 JSON 格式内容。")
+                print("[错误] 未找到 JSON 格式内容。")
                 return []
 
             json_str = json_match.group(1)
-            # 安全清理尾部多余的逗号
+
+            # 清理尾部多余的逗号
             json_str = re.sub(r",\s*([\]}])", r"\1", json_str)
-            data = json.loads(json_str)
-            # 只保留字典类型的数据
-            if isinstance(data, list):
-                data = [item for item in data if isinstance(item, dict)]
-            return data
+
+            try:
+                data = json.loads(json_str)
+                if isinstance(data, list):
+                    return [item for item in data if isinstance(item, dict)]
+                elif isinstance(data, dict):
+                    return [data]
+                else:
+                    print("[错误] JSON 内容不是 dict 或 list 类型。")
+                    return []
+            except Exception as e:
+                print(f"[错误] JSON 解析失败：{e}")
+                return []
 
         elif model.lower() == "deepseek":
             # 提取 deepseek 响应中的 message 内容
@@ -73,7 +85,7 @@ def get_results_response(response, model="deepseek"):
                     return None
             
             except Exception as e:
-                print(f"[错误] 解析 JSON 时出错：{e}")
+                print(f"[错误] JSON 解析失败：{e}")
                 return None
 
         else:
@@ -86,10 +98,13 @@ def get_results_response(response, model="deepseek"):
 
 if __name__=='__main__':
     str = """
-          {'id': 'chatcmpl-45ddd684d7d54778bc1a0cc201b265f6', 'object': 'chat.completion', 'created': 1747041180, 'model': '/xuhao/xcxhy/models/QwQ-32B-AWQ', 'choices': [{'index': 0, 'message': {'role': 'assistant', 'reasoning_content': None, 'content': '好的，我现在需要处理用户的查询，验证生成的答案是否
-在召回内容中出现。首先，用户提供的答案是：“V0.7版本只做小程序版本及提供背调功能，由陈燕华更新。” \n\n接下来，我要检查这个答案是否出现在召回内容的search[0]部分，也就是第一个知识条目。召回内容的search数组里有几个条目，我需要仔细看一下每个部分的内容。\n\n首先看第一个条目（search[0]），它的knowledgec内容是“【创新线3⽉】买家背调\\x01文档变更记录（转测后）\\n文档修订记录”，关键词包括“Other Information”和“Document Change Record”。这里提到的内容主要是文档变更记录，没有提到V0.7版本的具体信息，也没有陈燕华的名字。因此，search[0]应该不包含答案中的信息，所以search_0_match是“否”。\n\n接下来，我需要检查整个召回内容中是否包含答案中的关键词。查看其他条目，特别是第三个条目（knowledge_index为3的那个）。它的knowledgec内容包含一个表格，里面详细列出了各个版本的更新记录，包括V0.5、V0.6和V0.7。其中V0.7那一行明确写着：“本期只做小程序版本及提供背调功能”，更新者是陈燕华，日期是2025-3-11。这与生成的答
-案完全一致，所以full_recall_match应该是“是”。\n\n不过，我需要确认其他条目是否有可能包含这些信息。例如，第二个条目虽然讨论了需求内容中的买家背调功能，但并没有提到版本更新和陈燕华的贡献。而第四个和第五个条目属于国内线的内容，和生成的答案无关。因此，确定第三个条目确实包含了所需的信息，所以总匹配是“是”。\n</think>\n\n```json\n{\n    "search_0_match": "否",\n    "full_recall_match": "是"\n}\n```', 'tool_calls': []}, 'logprobs': None, 'finish_reason': 'stop', 'stop_reason': None}], 'usage': {'prompt_tokens': 3205, 'total_tokens': 3621, 'completion_tokens': 416, 'prompt_tokens_details': None}, 'prompt_logprobs': None}
+            {'success': True, 'code': 'AS0000', 'message': 'Success.', 'data': {'text': '```json\n{\n    "是否准确": "否，\'不连贯的语句原始内容\': \'在 VO 任意页面点击 AI 麦可头像，点击“产品发布”，选择“重复产品调整” 2）选择需要调整的重复产品名称，点击生成标题 3）生成成功后,点击待替换,可以直接替换,也可以微调名称后进行替换 详见： https://service.made-in-china.com/help/guide/mai/14568.htm 标准问题: 产品图册智能排版是什么? 答案:在线生成的图册效果不满意?智能排版帮你: √一键重新排版产品图册，多样化呈现 √支持同时批量排版多个产品图册 操作方法见操作指南——五、产品图册智能排版:https://service.made-in- china.com/help/guide/mai/14569.htm 标准问题：如果对产品图册智能排版的效果不满意，想换回原来的图册怎么办? 答案:进入对应图册的编辑页面,点击“提交”按钮,即可恢复原本“在线生成”类型的产品 图册。\' "\n}\n```', 'reasoningContent': None, 'functionCall': None, 'functionCalls': None, 'finishReason': 'stop', 'usage': {'promptTokens': 1246, 'completionTokens': 260, 'totalTokens': 1506}, 'requestSensitiveWordResult': None, 'responseSensitiveWordResult': None, 'equivalenceChannel': None}}
           """
-    data = get_results_response(str,"deepseek")
-    # 展开嵌套列表
-    print(data)
+    try:
+        # 使用 ast.literal_eval 安全转换为 Python 字典对象
+        response = ast.literal_eval(str)
+        result = get_results_response(response, model="chatgpt")
+        print("提取结果：")
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    except Exception as e:
+        print(f"[主程序错误] 无法解析原始响应：{e}")
