@@ -136,10 +136,10 @@ def output_table_data_QA_to_seatable(filepath, data, seatable_config):
         print("⚠️ 没有需要写入的数据")
 
 if __name__ == '__main__':
-    input_file = r"D:\project\knowledgerestesting_lgl\output\表格\多主题表格数据_20250626_150007.xlsx"
+    input_file = r"D:\project\knowledgerestesting_lgl\output\表格\小数据测试.xlsx"
     seatable_config = {
         'api_token': '14ae3c82ec669afd66ab20d343bf2a6ad7815441',
-        'table_name': 'table_test',
+        'table_name': 'table_test2',
         'server_url': 'https://seatable.vemic.com/'
     }
 

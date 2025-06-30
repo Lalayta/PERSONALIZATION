@@ -193,7 +193,7 @@ if __name__ == "__main__":
         'user_name': "liuguolian",  # 用户名
 
         # SeaTable配置
-        'table_name': "table_test1",  # 表名（读写同一张表）
+        'table_name': "table_test2",  # 表名（读写同一张表）
         'read_columns': ['问题', '标准答案'],  # 要读取的列名
         'write_column': '生成内容',  # 写入的列名
         'token': '14ae3c82ec669afd66ab20d343bf2a6ad7815441',  # SeaTable API token

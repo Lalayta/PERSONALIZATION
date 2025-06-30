@@ -183,7 +183,7 @@ if __name__ == "__main__":
         'server_url': 'https://seatable.vemic.com/',  # SeaTable服务器地址
 
         # 使用同一张表进行读写
-        'table_name': "table_test1",  # 表名（读写同一张表）
+        'table_name': "table_test2",  # 表名（读写同一张表）
 
         # 列配置
         'source_columns': ['问题', '标准答案'],  # 需要处理的源列名

@@ -17,7 +17,7 @@ def verify_generated_answers():
     """
     # ================ SeaTable配置 ================
     api_token = '14ae3c82ec669afd66ab20d343bf2a6ad7815441'
-    table_name = "code_test3"
+    table_name = "table_test2"
     server_url = 'https://seatable.vemic.com/'
 
     print(f"使用SeaTable配置:")

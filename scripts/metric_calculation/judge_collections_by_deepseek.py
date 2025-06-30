@@ -1,9 +1,13 @@
 import json
 import datetime
-from scripts.utils.get_aigc_api import AIGCClient
-from scripts.utils.get_results_response import get_results_response
-from scripts.utils.get_seatable_content import SeaTableClient
-from scripts.utils.write_seatable_content import InputSeaTableClient
+import os
+import sys
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils.get_aigc_api import AIGCClient
+from utils.get_results_response import get_results_response
+from utils.get_seatable_content import SeaTableClient
+from utils.write_seatable_content import InputSeaTableClient
 
 
 def extract_content_from_recall(recall_json):
@@ -155,7 +159,7 @@ if __name__ == '__main__':
     # SeaTable配置信息
     API_TOKEN = '14ae3c82ec669afd66ab20d343bf2a6ad7815441'  # 替换为实际的API Token
     SERVER_URL = 'https://seatable.vemic.com/'  # SeaTable服务器地址
-    TABLE_NAME = 'Table_test_sim'  # SeaTable中的表名
+    TABLE_NAME = 'table_test2'  # SeaTable中的表名
 
     # 从Seatable读取数据并处理
     results = exist_collections_by_seatable(
