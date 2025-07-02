@@ -54,16 +54,33 @@ class KnowledgeChatClient:
 
         # 从当前的requests.Session实例中赋值一份请求头
         request_headers = self.session.headers.copy()
-        request_headers["Content-Type"] = "application/x-www-form-urlencoded"
+        request_headers["Content-Type"] = "application/json"
 
         try:
-            response = self.session.get(chat_url, params=params, headers=request_headers, verify=False)
-            response.raise_for_status()
-            res_data = response.json()
-            print(f"[成功] 问答完成，响应长度：{len(response.text)} 字符")
-            return res_data
+            # 修复：使用 json 参数而不是 params
+            response = self.session.post(
+                chat_url,
+                json=params,  # 自动处理 JSON 序列化
+                headers=request_headers,
+                verify=False,
+                timeout=30  # 添加超时
+            )
+            response.raise_for_status()  # 检查 HTTP 错误
+
+            result = response.json()
+            if result.get("success"):
+                print(f"[成功] {result.get('data', {}).get('result', '')}")
+                return result
+            else:
+                error_msg = result.get("message", "Unknown API error")
+                print(f"[API错误] {error_msg}")
+                return {}
+
         except requests.RequestException as e:
-            print(f"[错误] 调用问答接口失败: {e}")
+            print(f"[请求错误] 调用问答接口失败: {str(e)}")
+            return {}
+        except json.JSONDecodeError:
+            print(f"[响应错误] 无效的JSON响应: {response.text[:200]}")
             return {}
 
 

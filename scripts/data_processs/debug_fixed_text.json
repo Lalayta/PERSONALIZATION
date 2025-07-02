@@ -1,0 +1,18 @@
+[
+    {
+        "question": "文档中提到的#配置说明链接是什么？",
+        "answer": "文档中提到的#配置说明链接是一个锚链接，指向同一页面内的配置说明部分，完整URL为#config-section。"
+    },
+    {
+        "question": "#配置说明链接提供什么功能？",
+        "answer": "#配置说明链接的功能是引导用户跳转到文档中的配置说明部分，使其可以快速获取相关的配置信息。"
+    },
+    {
+        "question": "如何访问#配置说明资源？",
+        "answer": "要访问#配置说明资源，只需在当前页面中点击链接，或在浏览器地址栏输入完整URL #config-section 即可直接导航到配置说明部分。"
+    },
+    {
+        "question": "相对路径#config-section解析后的完整URL是什么？",
+        "answer": "相对路径#config-section的完整URL是网页当前地址后加上#config-section，具体形式为https://www.jetbrains.com/pycharm/download/#config-section（假设当前页面是该网址）。"
+    }
+]

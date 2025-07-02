@@ -118,6 +118,7 @@ def get_upload(path, filelabel, storage, mode):
             return None
 
         response_content = response.json()
+        print(response_content)
         if response_content.get("success") != 1 or "data" not in response_content:
             print(f"Upload request failed: {response_content}")
             return None
@@ -318,14 +319,15 @@ if __name__=="__main__":
     mode = "1"
     # get_pre_search()
     # read_ffs(["07b32b27kno","1ae9bb7ekno"])
-    task_id = get_upload(path, filelabel, storage, mode)
-    print(f"Task ID: {task_id}")
-    # task_id = "491be8cc"
-    get_task_result(task_id)
+    # task_id = get_upload(path, filelabel, storage, mode)
+    # print(f"Task ID: {task_id}")
+    # # task_id = "491be8cc"
+    # data = get_task_result(task_id)
+    # print(data)
 
     
-    # ffs_key_list = ['dac8de32']
-    # read_ffs(ffs_key_list)
+    ffs_key_list = ['948fd2b7']
+    read_ffs(ffs_key_list)
     
     # # write_ffs(task_id)
     # knowledge_list = read_json("/xuhao/exploit/aim-knowledgebase-2025/test/test_output.json")

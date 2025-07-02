@@ -40,16 +40,8 @@ class KnowledgeSearchClient:
         
         self.config = all_config[env]
         self.session = session or requests.Session()
-
-        # 设置请求头
-        default_headers = self.config.get("headers",{})
-        self.session.headers.update(default_headers)
-
-        # 设置代理
-        proxies = self.config.get("proxies",{})
-        self.session.proxies.update(proxies)
-
-        # 设置base_url
+        self.session.headers.update(self.config.get("headers", {}))
+        self.session.proxies.update(self.config.get("proxies", {}))
         self.base_url = self.config.get("base_url", "https://aipublic.vemic.com")
 
     @staticmethod
@@ -65,24 +57,33 @@ class KnowledgeSearchClient:
                          page_no: int = 1, page_size: int = 20) -> dict:
         """调用知识搜索接口"""
         search_url = f"{self.base_url}/knowledge-base/search"
-        params = {
+        params = json.dumps({
             "pageNo": page_no,
             "pageSize": page_size,
             "query": query,
             "recallCount": recall_count,
             "knowledgeBaseId": knowledge_base_id
-        }
+        })
 
         # 从当前的requests.Session实例中赋值一份请求头
         request_headers = self.session.headers.copy()
-        request_headers["Content-Type"] = "application/x-www-form-urlencoded"
+        request_headers["Content-Type"] = "application/json"
 
         try:
-            response = self.session.get(search_url, params=params, headers= request_headers, verify=False)
-            response.raise_for_status()
+            print(f"{params}, {request_headers}")
+            response = self.session.post(search_url, data=params, headers= request_headers, verify=False)
             result = response.json()
-            print(f"[成功] 查询成功: {query} -> 返回 {len(result.get('data', []))} 条结果")
-            return result
+            if result["success"] == True:
+                count = sum(1 for item in result["data"]["items"] if "knowledgeName" in item)
+                if count > 0:
+                    print(f"[成功] 查询成功: {query} -> 返回 {count} 条结果")
+                    return result
+                else:
+                    print(f"召回内容为空")
+                    return result
+            else:
+                print(f"[失败] 查询失败，响应结果为{result}")
+                return None
         except requests.RequestException as e:
             print(f"[错误] 查询失败: {e}")
             return {}
@@ -94,23 +95,22 @@ if __name__ == "__main__":
     使用生产环境
     client = KnowledgeClient(env="prod")
     """
-    env = "prod"
-    kb_id = 80125
-    query = "请帮我转人工"
+    kb_id = 60624
+    query = "买家背调的作者是谁"
     user_name = "zhuli1001"
     
-    # 创建共享session 并设置Session_ID
-    session = requests.Session()
-    session_manager = SessionManager(env=env)
+    # 获取登录会话
+    session_manager = SessionManager(env="prod")
+
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 无法获取 SESSION_ID，终止测试")
-        exit(1)
+        print("[错误] 获取 SESSION_ID 失败，无法继续上传。")
 
-    session.headers["Cookie"] = f"SESSION_ID={session_id}"
+    # ✅ 设置 Cookie
+    session_manager.session.cookies.set("SESSION_ID", session_id)
 
-    search_client = KnowledgeSearchClient(env=env,session=session)
+    search_client = KnowledgeSearchClient(env="prod",session=session_manager.session)
     result = search_client.search_knowledge(query, knowledge_base_id=kb_id)
 
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    print(result)

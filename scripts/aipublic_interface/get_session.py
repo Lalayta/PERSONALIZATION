@@ -41,11 +41,15 @@ class SessionManager:
 
         # 设置请求头
         default_headers = self.config.get("headers",{})
-        self.session.headers.update(default_headers)
+        if default_headers:
+            self.session.headers.update(default_headers)
+        # self.session.headers.update(default_headers)
 
         # 设置代理
         proxies = self.config.get("proxies",{})
-        self.session.proxies.update(proxies)
+        if proxies:
+            self.session.proxies.update(proxies)
+        # self.session.proxies.update(proxies)
 
         # 设置base_url
         self.base_url = self.config.get("base_url", "https://aipublic.vemic.com")

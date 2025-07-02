@@ -66,8 +66,8 @@ class KnowledgeListClient:
 
 if __name__ == "__main__":
     env = "prod"
-    kb_id = 43005
-    user_name = "liuguolian"
+    kb_id = 120245
+    user_name = "cuiwenjie"
 
     session = requests.Session()
     session_manager = SessionManager(env=env)

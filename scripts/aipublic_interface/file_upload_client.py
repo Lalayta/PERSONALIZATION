@@ -5,23 +5,29 @@ import requests
 import pandas as pd
 from pathlib import Path
 from urllib3.exceptions import InsecureRequestWarning
-
-
+from get_session import SessionManager
 
 # 禁用 SSL 证书验证警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
 
 class FileUploadClient:
-    def __init__(self, config_path=None):
-        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../")) # “os.path.abspath” 是 Python 中 “os.path” 模块下的一个函数。它的作用是将指定的路径转换为绝对路径。
+    def __init__(self, env="prod", config_path=None, session=None):
+        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"))
         if config_path is None:
             config_path = os.path.join(root_dir, "config", "aipublic_config.json")
 
-        self.config = self.load_config(config_path)
-        self.session = requests.Session()
+        # 加载整个config文件
+        all_config = self.load_config(config_path)
+
+        if env not in all_config:
+            raise Exception(f"{env} is not a valid environment")
+
+        self.config = all_config[env]  # ✅ 只取对应环境的配置部分
+        self.session = session or requests.Session()
         self.session.headers.update(self.config.get("headers", {}))
         self.session.proxies.update(self.config.get("proxies", {}))
         self.base_url = self.config.get("base_url", "https://aipublic.vemic.com")
+        print(self.session)
 
     @staticmethod
     def load_config(config_path) -> dict:
@@ -57,18 +63,14 @@ class FileUploadClient:
             print(f"[错误] 文件不存在: {file_path}")
             return {}
 
-        # os.path.basename 是 Python 中 os.path 模块的一个函数，它用于从完整的文件路径中提取出文件名部分。
         file_name = os.path.basename(file_path)
-        name = os.path.splitext(file_name)[0]  # 新增：不带扩展名
-        # Path(file_path).suffix 会获取文件路径对应的文件扩展名部分
+        name = os.path.splitext(file_name)[0]
         file_type = Path(file_path).suffix.lower().strip(".")
 
         try:
             with open(file_path, 'rb') as file:
                 files = {'file': (file_name, file, 'application/octet-stream')}
                 response = self.session.post(upload_url, data=payload, files=files, verify=False)
-                print(f"{response}")
-                response.raise_for_status()
                 data = response.json()
                 ffs_id = data.get("data", {}).get("ffsId", "")
 
@@ -88,10 +90,31 @@ class FileUploadClient:
             print(f"[错误] 文件上传失败: {e}")
             return {}
 
+def main():
+    user_name = "cuiwenjie"
+    file_path = r"D:\downloads\knowledgerestesting-AIM_PL_zhenli_01\input\II\wiki\知识库评测数据集V2.0\需求文档\【海外线2月】Sourcing AI 用户体验优化+精确匹配场景深入.pdf"
+
+    # 获取登录会话
+    session_manager = SessionManager(env="prod")
+    session_id = session_manager.get_session_id(user_name)
+
+    if not session_id:
+        print("[错误] 获取 SESSION_ID 失败，无法继续上传。")
+        return None
+
+    # 设置 Cookie
+    session_manager.session.cookies.set("SESSION_ID", session_id)
+
+    # 使用已认证的 session 初始化上传客户端
+    uploader = FileUploadClient(env="prod", session=session_manager.session)
+
+    # 执行上传并获取结果
+    result = uploader.upload_file(file_path=file_path)
+    print(f"[上传结果]: {result}")
+
+    # 返回上传结果供其他模块使用
+    return result
+
+
 if __name__ == "__main__":
-    path = r"D:\Users\zhuli1001\pyprojects\knowledgetesting\knowledgeGen\input\I\6000\6000_1.xlsx"
-
-    client = FileUploadClient()
-    result = client.upload_file(file_path=path, biz_type='6')
-
-    print("上传结果：", result)
+    uploaded_file_info = main()

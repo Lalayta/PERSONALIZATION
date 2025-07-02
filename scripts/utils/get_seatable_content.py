@@ -11,8 +11,9 @@ class SeaTableClient:
         """
         self.api_token = api_token
         self.table_name = table_name
-        self.server_url = server_url
+        self.server_url = server_url.rstrip('/')
         self.base = None
+        self.authenticate()
 
     def authenticate(self):
         """
@@ -20,6 +21,12 @@ class SeaTableClient:
         """
         self.base = Base(self.api_token, self.server_url)
         self.base.auth()
+
+        # 添加 list_rows 方法
+
+    def list_rows(self):
+        """获取表的所有行"""
+        return self.base.list_rows(self.table_name)
 
     def get_all_rows(self):
         """
