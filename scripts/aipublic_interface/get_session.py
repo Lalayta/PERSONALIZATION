@@ -93,7 +93,7 @@ class SessionManager:
 
 
 if __name__ == "__main__":
-    user_name = "liuguolian"
+    user_name = "zhuli1001"
     session_manager = SessionManager()
     session_id = session_manager.get_session_id(user_name)
     print(session_id)
