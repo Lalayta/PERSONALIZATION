@@ -5,14 +5,25 @@ import json
 import pandas as pd
 from datetime import datetime
 import requests
+import difflib
+
+import PyPDF2
+import docx
+import subprocess
+import numpy as np
+from sentence_transformers import SentenceTransformer
+from sklearn.metrics.pairwise import cosine_similarity
+import time
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 # 添加路径依赖
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts.utils.write_seatable_content import InputSeaTableClient
 from scripts.utils.get_aigc_api import AIGCClient
-from knowledge_list_client import KnowledgeListClient
-from get_session import SessionManager
+from scripts.aipublic_interface.knowledge_list_client import KnowledgeListClient
+from scripts.aipublic_interface.get_session import SessionManager
 
 # 系统提示词（用于 AI 评估）
 system_prompt = """
@@ -33,7 +44,7 @@ system_prompt = """
    - 是否存在前文/后文过多引用或切割过碎导致语义重复或缺失
 
 ⚠️返回要求：
-- 请只返回以下JSON结构（不要输出任何其他内容，如说明、标点、开场白、```json标签），且只能用“是”或“否”回答每个维度：
+- 请只返回以下JSON结构（不要输出任何其他内容，如说明、标点、开场白、```json标签），且只能用"是"或"否"回答每个维度：
 - 返回示例
 {
   "语义连贯": "是",         // 只能是 "是" 或 "否"
@@ -41,6 +52,241 @@ system_prompt = """
   "重叠度合适": "否"        // 只能是 "是" 或 "否"
 }
 """
+
+
+# ======================= 新增函数：语义相似度计算 =======================
+
+def calculate_semantic_similarity(original_text, merged_text):
+    """
+    计算原始文档与合并后切片内容的语义相似度
+    """
+    # 使用本地预训练模型
+    model_path = "D:\\project\\paraphrase-multilingual-MiniLM-L12-v2"
+    model = SentenceTransformer(model_path)
+
+    # 处理长文本
+    def process_long_text(text):
+        """将长文本分割为段落并获取平均嵌入"""
+        if len(text) > 500:  # 如果文本过长，分段处理
+            paragraphs = []
+            start = 0
+            while start < len(text):
+                end = min(start + 500, len(text))
+                # 尝试在句子边界处分割（如果找到句号，则按句子分割，否则按500字符分割）
+                split_point = text.rfind('.', start, end) + 1
+                if split_point <= start:
+                    split_point = text.rfind('。', start, end) + 1
+                if split_point <= start:  # 如果没有找到，则在end处分割
+                    split_point = end
+                paragraphs.append(text[start:split_point])
+                start = split_point
+            embeddings = model.encode(paragraphs)
+            return np.mean(embeddings, axis=0)
+        else:
+            return model.encode([text])[0]
+
+    try:
+        # 计算文本嵌入
+        orig_embedding = process_long_text(original_text)
+        merged_embedding = process_long_text(merged_text)
+
+        # 计算余弦相似度
+        similarity = cosine_similarity([orig_embedding], [merged_embedding])[0][0]
+        return float(similarity)  # 转换为Python float
+    except Exception as e:
+        print(f"[错误] 计算语义相似度失败: {str(e)}")
+        return 0.0  # 返回默认值
+
+
+# ======================= 文档处理与比较函数修改 =======================
+
+def compare_original_with_slices(original_text: str, slice_data: list) -> dict:
+    """比较原始文档与合并后的切片内容"""
+    # 合并所有切片内容
+    merged_content = "".join([item.get("content", "") for item in slice_data])
+    merged_text = extract_pure_text(merged_content)
+
+    # 计算字符级相似度
+    char_similarity = difflib.SequenceMatcher(None, original_text, merged_text).ratio()
+
+    # 计算语义相似度
+    semantic_similarity = calculate_semantic_similarity(original_text, merged_text)
+
+    # 创建SequenceMatcher对象
+    matcher = difflib.SequenceMatcher(None, original_text, merged_text)
+
+    # 检测内容缺失
+    missing_text = ""
+    if len(original_text) > len(merged_text):
+        # 寻找缺失的部分
+        for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+            if tag == 'delete':
+                missing_text += original_text[i1:i2]
+
+    # 检测内容错误
+    errors = []
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == 'replace':
+            original_segment = original_text[i1:i2]
+            merged_segment = merged_text[j1:j2]
+            errors.append({
+                "position": i1,
+                "original": original_segment,
+                "merged": merged_segment
+            })
+
+    # 创建标记缺失后的参考内容
+    marked_missing_content = original_text
+    if missing_text:
+        # 用HTML标记高亮缺失部分
+        marked_missing_content = re.sub(
+            re.escape(missing_text),
+            f'<span style="background-color: #ffcccc; font-weight: bold;">{missing_text}</span>',
+            marked_missing_content
+        )
+
+    # 创建标记错误后的合并内容
+    marked_merged_content = merged_content
+    for error in errors:
+        # 用HTML标记高亮错误部分
+        marked_merged_content = re.sub(
+            re.escape(error["merged"]),
+            f'<span style="background-color: #ffcc00; font-weight: bold;">{error["merged"]}</span>',
+            marked_merged_content
+        )
+
+    return {
+        "char_similarity": float(char_similarity),  # 转换为Python float
+        "semantic_similarity": float(semantic_similarity),  # 转换为Python float
+        "original_length": len(original_text),
+        "merged_length": len(merged_text),
+        "missing_text": missing_text[:500] + ("..." if len(missing_text) > 500 else ""),
+        "error_count": len(errors),
+        "errors": json.dumps(errors) if errors else "",  # 只保存前3个错误示例
+        "original_content": original_text,  # 参考文档完整内容
+        "merged_content": merged_content,  # 切分合并后内容
+        "marked_missing_content": marked_missing_content,  # 标记缺失后的参考内容
+        "marked_errors_content": marked_merged_content  # 标记错误后的合并内容
+    }
+
+
+def extract_pure_text(text: str) -> str:
+    """提取纯文本内容：只保留中文、英文和数字，完全去除所有标点符号、空格和特殊字符"""
+    # 保留中文、英文、数字
+    cleaned_text = re.sub(r'[^\u4e00-\u9fa5a-zA-Z0-9]', '', text)
+    return cleaned_text.lower()
+
+
+def read_reference_document(file_path: str) -> str:
+    """读取原始文档内容并提取纯文本"""
+    if not os.path.exists(file_path):
+        print(f"[错误] 文件不存在: {file_path}")
+        return ""
+
+    file_ext = os.path.splitext(file_path)[1].lower()
+
+    if file_ext == '.pdf':
+        return extract_text_from_pdf(file_path)
+    elif file_ext == '.docx':
+        return extract_text_from_docx(file_path)
+    elif file_ext == '.doc':
+        return extract_text_from_doc(file_path)
+    else:
+        # 尝试使用文本文件读取
+        try:
+            with open(file_path, 'r', encoding='utf-8', errors='ignore') as f:
+                content = f.read()
+            return extract_pure_text(content)
+        except Exception:
+            return ""
+
+def extract_text_from_pdf(file_path: str) -> str:
+    """从PDF文件中提取文本内容，然后提取纯文本"""
+    contents = []
+    try:
+        with open(file_path, 'rb') as pdf_file:
+            pdf_reader = PyPDF2.PdfReader(pdf_file)
+            for page in pdf_reader.pages:
+                text = page.extract_text()
+                if text:
+                    contents.append(text)
+        return extract_pure_text("".join(contents))
+    except Exception:
+        return ""
+
+def extract_text_from_docx(file_path: str) -> str:
+    """从DOCX文件中提取文本内容，然后提取纯文本"""
+    try:
+        doc = docx.Document(file_path)
+        text = "".join(para.text for para in doc.paragraphs if para.text.strip())
+        return extract_pure_text(text)
+    except Exception:
+        return ""
+
+def extract_text_from_doc(file_path: str) -> str:
+    """从DOC文件中提取文本内容，然后提取纯文本"""
+    try:
+        result = subprocess.run(
+            ['antiword', file_path],
+            capture_output=True,
+            text=True,
+            encoding='utf-8',
+            errors='ignore'
+        )
+        if result.returncode == 0:
+            return extract_pure_text(result.stdout)
+        return ""
+    except Exception:
+        return ""
+
+def upload_comparison_to_seatable(comparison_result: dict, file_path: str):
+    """将原始文档与切片合并内容的比较结果上传到SeaTable"""
+    # 配置 SeaTable 连接参数
+    api_token = '14ae3c82ec669afd66ab20d343bf2a6ad7815441'
+    table_name = '文档完整性评估结果'
+    server_url = 'https://seatable.vemic.com/'
+
+    # 初始化客户端
+    client = InputSeaTableClient(api_token=api_token, table_name=table_name, server_url=server_url)
+
+    # 确保表存在并创建所需列
+    expected_columns = {
+        "文件路径": "text",  # 新增文件路径列
+        "参考文档完整内容": "long-text",  # 新增参考文档完整内容
+        "切分合并后内容": "long-text",  # 新增切分合并后内容
+        "标记缺失后的参考内容": "long-text",  # 新增标记缺失后的参考内容
+        "标记错误后的合并内容": "long-text",  # 新增标记错误后的合并内容
+        "字符相似度": "number",
+        "语义相似度": "number",
+        "原始文档长度": "number",
+        "合并内容长度": "number",
+        "缺失内容摘要": "long-text",
+        "错误数量": "number",
+        "错误示例": "long-text"
+    }
+    client.ensure_columns_exist(expected_columns)
+
+    # 准备要插入的行数据
+    row_data = {
+        "文件路径": file_path,  # 新增文件路径
+        "参考文档完整内容": comparison_result["original_content"],  # 新增参考文档完整内容
+        "切分合并后内容": comparison_result["merged_content"],  # 新增切分合并后内容
+        "标记缺失后的参考内容": comparison_result["marked_missing_content"],  # 新增标记缺失后的参考内容
+        "标记错误后的合并内容": comparison_result["marked_errors_content"],  # 新增标记错误后的合并内容
+        "字符相似度": comparison_result["char_similarity"],
+        "语义相似度": comparison_result["semantic_similarity"],
+        "原始文档长度": comparison_result["original_length"],
+        "合并内容长度": comparison_result["merged_length"],
+        "缺失内容摘要": comparison_result["missing_text"],
+        "错误数量": comparison_result["error_count"],
+        "错误示例": comparison_result["errors"]
+    }
+
+    # 插入行
+    client.append_rows([row_data])
+    print(f"[完成] 成功上传文档完整性评估结果到 SeaTable 表 [{table_name}]")
+
+# ======================= 原有函数保持不变 =======================
 
 def evaluate_slices(full_data: dict) -> list:
     aigc_client = AIGCClient()
@@ -52,7 +298,7 @@ def evaluate_slices(full_data: dict) -> list:
         raw_item_str = json.dumps(item, ensure_ascii=False)
 
         user_prompt = f"""
-                    请基于以下文本切片内容，严格判断“语义连贯”、“语义完整”、“重叠度合适”三个指标，每项只能是“是”或“否”。
+                    请基于以下文本切片内容，严格判断"语义连贯"、"语义完整"、"重叠度合适"三个指标，每项只能是"是"或"否"。
 
                     只返回严格符合如下格式的JSON，不要有任何其他内容：
 
@@ -138,15 +384,16 @@ def export_to_excel(evaluated_results: list, output_dir: str):
     print(f"[完成] 评估结果已保存到 {output_path}")
 
 
-def upload_to_seatable(evaluated_results: list):
+def upload_to_seatable(evaluated_results: list, file_path: str):
     """
     将评估结果批量上传到 SeaTable 表格中。
-    
+
     :param evaluated_results: 评估后的结果列表
+    :param file_path: 原始文件路径（新增）
     """
     # 配置 SeaTable 连接参数
     api_token = '14ae3c82ec669afd66ab20d343bf2a6ad7815441'  # 替换为你的实际 API Token
-    table_name = '上传文本切片质量评估'       # 表名可自定义
+    table_name = '上传文本切片质量评估'  # 表名可自定义
     server_url = 'https://seatable.vemic.com/'
 
     # 初始化客户端
@@ -156,6 +403,7 @@ def upload_to_seatable(evaluated_results: list):
     rows_data = []
     for idx, result in enumerate(evaluated_results, start=1):
         row = {
+            "文件路径": file_path,  # 新增文件路径
             "原始数据": result["raw_slice_item"],
             "内容": result["content"],
             "语义连贯": result["语义连贯"] or "",
@@ -166,6 +414,7 @@ def upload_to_seatable(evaluated_results: list):
 
     # 确保表和列存在，并上传数据
     expected_columns = {
+        "文件路径": "text",  # 新增文件路径列
         "原始数据": "long-text",
         "内容": "long-text",
         "语义连贯": "long_text",
@@ -182,9 +431,27 @@ def upload_to_seatable(evaluated_results: list):
 if __name__ == "__main__":
     env = "prod"
     user_name = "cuiwenjie"
-    knowledge_base_id = 43695
+    knowledge_base_id = 124325 # 知识ID，并非知识库ID
+    original_doc_path = r"D:\downloads\knowledgerestesting-AIM_PL_2025_07\output\url\PDF\url_long.pdf"  # 原始文档路径
 
+    # 创建支持重试和禁用SSL验证的会话
     session = requests.Session()
+
+    # 禁用SSL验证（仅用于测试环境）
+    session.verify = False
+
+    # 添加重试机制
+    retry_strategy = Retry(
+        total=5,  # 最大重试次数
+        status_forcelist=[429, 500, 502, 503, 504],  # 需要重试的状态码
+        allowed_methods=["GET", "POST"],  # 重试的HTTP方法
+        backoff_factor=1,  # 重试间隔因子
+    )
+    adapter = HTTPAdapter(max_retries=retry_strategy)
+    session.mount("http://", adapter)
+    session.mount("https://", adapter)
+
+    # 获取会话ID
     session_manager = SessionManager(env=env)
     session_id = session_manager.get_session_id(user_name)
 
@@ -199,62 +466,103 @@ if __name__ == "__main__":
     all_slice_data = []
     page_no = 1
     page_size = 400
+    max_retries = 3  # 最大重试次数
+    retry_delay = 2  # 重试延迟（秒）
 
     while True:
-        result = client.list_knowledge(knowledge_base_id=knowledge_base_id, page_no=page_no, page_size=page_size)
+        result = None
+        for attempt in range(max_retries):
+            try:
+                print(f"[Info] 正在获取第 {page_no} 页数据 (尝试 {attempt + 1}/{max_retries})...")
+                result = client.list_knowledge(knowledge_base_id=knowledge_base_id, page_no=page_no,
+                                               page_size=page_size)
+                if result:
+                    break  # 成功获取数据，跳出重试循环
+            except requests.exceptions.SSLError as e:
+                print(f"[SSL错误] 第 {page_no} 页请求失败: {e}")
+                if attempt < max_retries - 1:
+                    print(f"[Info] {retry_delay}秒后重试...")
+                    time.sleep(retry_delay)
+            except Exception as e:
+                print(f"[请求错误] 第 {page_no} 页请求失败: {e}")
+                if attempt < max_retries - 1:
+                    print(f"[Info] {retry_delay}秒后重试...")
+                    time.sleep(retry_delay)
+
         if not result:
-            print(f"[警告] 第 {page_no} 页查询失败或无数据，停止获取")
-            break
+            print(f"[错误] 第 {page_no} 页请求失败，已达到最大重试次数")
+            # 尝试降级处理 - 如果之前已获取部分数据，则继续处理
+            if all_slice_data:
+                print(f"[警告] 使用已获取的 {len(all_slice_data)} 条数据继续处理")
+                break
+            else:
+                print("[错误] 未获取到任何切片内容，终止测试")
+                exit(1)
 
         items = result.get("data", {}).get("items", [])
         total_item = result.get("data", {}).get("totalItem", 0)
         print(f"[Info] 第 {page_no} 页获取到 {len(items)} 条数据，共 {total_item} 条")
 
+        if not items:
+            print(f"[警告] 第 {page_no} 页无数据，停止获取")
+            break
+
         all_slice_data.extend(items)
 
-        if len(all_slice_data) >= total_item:
-            print(f"[完成] 已获取全部 {total_item} 条数据")
+        # 如果已获取全部数据或达到总条目数
+        if len(all_slice_data) >= total_item or total_item == 0:
+            print(f"[完成] 已获取全部 {len(all_slice_data)} 条数据")
             break
 
         page_no += 1
 
     if not all_slice_data:
         print("[警告] 未提取到任何切片内容，请检查接口返回结果")
+        exit(1)
+
+    # 1. 切片质量评估
+    evaluated_results = []
+    for idx, item in enumerate(all_slice_data, 1):
+        # 为每条切片创建独立的完整响应
+        single_response = {
+            "success": True,
+            "code": 0,
+            "msg": "",
+            "data": {
+                "items": [item],
+                "totalItem": 1
+            }
+        }
+
+        print(f"\n[Info] 正在评估第 {idx} 条切片 (ID={item.get('id', 'unknown')}) ...")
+        results = evaluate_slices(single_response)
+        evaluated_results.extend(results)
+
+    # 上传切片质量评估结果（添加文件路径参数）
+    upload_to_seatable(evaluated_results, original_doc_path)
+
+    # 2. 文档完整性比较
+    print("\n[Info] 开始文档完整性比较...")
+
+    # 读取原始文档
+    print(f"[Info] 正在读取原始文档: {original_doc_path}")
+    original_text = read_reference_document(original_doc_path)
+    if not original_text:
+        print("[错误] 无法读取原始文档内容")
     else:
-        # 构造每条切片对应的完整响应
-        full_responses = []
-        original_data = result.get("data", {})
+        print(f"[Info] 原始文档内容长度: {len(original_text)} 字符")
 
-        for item in all_slice_data:
-            new_data = {
-                **original_data,
-                "items": [item]
-            }
+        # 比较原始文档与合并切片
+        comparison_result = compare_original_with_slices(original_text, all_slice_data)
+        print(f"[Info] 文档完整性比较结果:")
+        print(f"  字符相似度: {comparison_result['char_similarity']:.2%}")
+        print(f"  语义相似度: {comparison_result['semantic_similarity']:.2%}")
+        print(f"  原始文档长度: {comparison_result['original_length']}")
+        print(f"  合并内容长度: {comparison_result['merged_length']}")
+        print(f"  缺失内容: {comparison_result['missing_text'] or '无'}")
+        print(f"  错误数量: {comparison_result['error_count']}")
 
-            full_response = {
-                "success": True,
-                "code": 0,
-                "msg": "",
-                "data": new_data
-            }
+        # 上传比较结果（添加文件路径参数）
+        upload_comparison_to_seatable(comparison_result, original_doc_path)
 
-            full_responses.append(full_response)
-
-        # 对每个独立的完整响应进行评估
-        evaluated_results = []
-        for idx, single_response in enumerate(full_responses, 1):
-            current_item = single_response.get("data", {}).get("items", [{}])[0]
-            item_id = current_item.get("id", "unknown")
-            print(f"\n[Info] 正在评估第 {idx} 条切片 (ID={item_id}) ...")
-            results = evaluate_slices(single_response)
-            evaluated_results.extend(results)
-
-        # 导出到 seatable
-        # export_to_excel(evaluated_results, output_dir=r"D:\\project\\knowledgerestesting_v7\\output\\IIII")
-        if not all_slice_data:
-            print("[警告] 未提取到任何切片内容，请检查接口返回结果")
-        else:
-            # export_to_excel(evaluated_results, output_dir=r"D:\\project\\knowledgerestesting_v7\\output\\IIII")
-
-            # 上传到 SeaTable
-            upload_to_seatable(evaluated_results)
+    print("\n[完成] 所有评估任务已完成")

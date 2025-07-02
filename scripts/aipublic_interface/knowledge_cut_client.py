@@ -75,8 +75,8 @@ class KnowledgeCutClient:
 
 def main():
     user_name = "cuiwenjie"
-    kl_id = 120245
-    file_path = r"D:\downloads\knowledgerestesting-AIM_PL_zhenli_01\input\II\wiki\知识库评测数据集V2.0\需求文档\【海外线2月】Sourcing AI 用户体验优化+精确匹配场景深入.pdf"
+    kl_id = 405
+    file_path = r"D:\downloads\knowledgerestesting-AIM_PL_2025_07\output\url\PDF\url_long.pdf"
 
     # 获取登录会话
     session_manager = SessionManager(env="prod")

@@ -18,8 +18,8 @@ from urllib3.poolmanager import PoolManager
 # 确保路径设置正确
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from utils.get_seatable_content import SeaTableClient
-from utils.write_seatable_content import InputSeaTableClient
+from scripts.utils.get_seatable_content import SeaTableClient
+from scripts.utils.write_seatable_content import InputSeaTableClient
 
 
 class TlsAdapter(HTTPAdapter):
@@ -190,16 +190,16 @@ if __name__ == "__main__":
     config = {
         # 会话配置
         'env': "prod",  # 环境配置：prod/test
-        'user_name': "liuguolian",  # 用户名
+        'user_name': "cuiwenjie",  # 用户名
 
         # SeaTable配置
-        'table_name': "table_test2",  # 表名（读写同一张表）
+        'table_name': "链接数据",  # 表名（读写同一张表）
         'read_columns': ['问题', '标准答案'],  # 要读取的列名
         'write_column': '生成内容',  # 写入的列名
         'token': '14ae3c82ec669afd66ab20d343bf2a6ad7815441',  # SeaTable API token
 
         # 知识库配置
-        'kb_id': 120265,  # 知识库ID
+        'kb_id': 405,  # 知识库ID
 
         # 输出配置
         'output_dir': r"D:\project\knowledgerestesting_lgl\output"  # 回退输出目录
