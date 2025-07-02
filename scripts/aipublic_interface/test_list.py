@@ -6,7 +6,6 @@ import pandas as pd
 from datetime import datetime
 import requests
 import difflib
-
 import PyPDF2
 import docx
 import subprocess
@@ -16,6 +15,9 @@ from sklearn.metrics.pairwise import cosine_similarity
 import time
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+import pytesseract
+from pdf2image import convert_from_path
+import tempfile
 
 # 添加路径依赖
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
@@ -200,19 +202,31 @@ def read_reference_document(file_path: str) -> str:
         except Exception:
             return ""
 
+
 def extract_text_from_pdf(file_path: str) -> str:
-    """从PDF文件中提取文本内容，然后提取纯文本"""
-    contents = []
+    """从PDF文件中提取文本内容，支持图片型PDF"""
     try:
+        # 先尝试标准文本提取
+        contents = []
         with open(file_path, 'rb') as pdf_file:
             pdf_reader = PyPDF2.PdfReader(pdf_file)
             for page in pdf_reader.pages:
                 text = page.extract_text()
                 if text:
                     contents.append(text)
-        return extract_pure_text("".join(contents))
-    except Exception:
-        return ""
+
+        full_text = "".join(contents)
+
+        # 如果文本提取失败或内容过少，尝试OCR
+        if len(full_text) < 100:  # 假设有效文档至少100字符
+            print("[警告] 文本提取可能失败，尝试OCR...")
+            return extract_text_from_image_pdf(file_path)
+
+        return extract_pure_text(full_text)
+    except Exception as e:
+        print(f"[PDF错误] 处理失败: {str(e)}")
+        # 尝试OCR作为后备方案
+        return extract_text_from_image_pdf(file_path)
 
 def extract_text_from_docx(file_path: str) -> str:
     """从DOCX文件中提取文本内容，然后提取纯文本"""
@@ -238,6 +252,38 @@ def extract_text_from_doc(file_path: str) -> str:
         return ""
     except Exception:
         return ""
+
+
+def extract_text_from_image_pdf(file_path: str) -> str:
+    """使用OCR从图片型PDF中提取文本"""
+    try:
+        # 创建临时目录保存转换后的图片
+        with tempfile.TemporaryDirectory() as temp_dir:
+            # 将PDF转换为图片
+            images = convert_from_path(file_path, output_folder=temp_dir)
+
+            # 处理每页图片
+            full_text = ""
+            for i, image in enumerate(images):
+                # 使用OCR识别图片中的文本
+                text = pytesseract.image_to_string(image, lang='chi_sim+eng')
+                full_text += text + "\n"
+
+            return extract_pure_text(full_text)
+    except Exception as e:
+        print(f"[OCR错误] 处理图片型PDF失败: {str(e)}")
+        return ""
+
+def check_ocr_dependencies():
+    """检查OCR依赖是否安装"""
+    try:
+        # 检查Tesseract是否安装
+        pytesseract.get_tesseract_version()
+        return True
+    except pytesseract.TesseractNotFoundError:
+        print("[严重错误] Tesseract OCR未安装，无法处理图片型PDF")
+        print("请从 https://github.com/UB-Mannheim/tesseract/wiki 下载并安装Tesseract")
+        return False
 
 def upload_comparison_to_seatable(comparison_result: dict, file_path: str):
     """将原始文档与切片合并内容的比较结果上传到SeaTable"""
@@ -431,8 +477,8 @@ def upload_to_seatable(evaluated_results: list, file_path: str):
 if __name__ == "__main__":
     env = "prod"
     user_name = "cuiwenjie"
-    knowledge_base_id = 124325 # 知识ID，并非知识库ID
-    original_doc_path = r"D:\downloads\knowledgerestesting-AIM_PL_2025_07\output\url\PDF\url_long.pdf"  # 原始文档路径
+    knowledge_base_id = 3495 # 知识ID，并非知识库ID
+    original_doc_path = r"D:\downloads\knowledgerestesting-AIM_PL_2025_07\output\picture\PDF\pic_test.pdf"  # 原始文档路径
 
     # 创建支持重试和禁用SSL验证的会话
     session = requests.Session()
