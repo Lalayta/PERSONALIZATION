@@ -21,5 +21,12 @@
       "biz_type": "6",
       "default_file_type": "application/x-www-form-urlencoded"
     }
+  },
+  "formal": {
+    "base_url": "https://aipublic.vemic.com",
+    "upload": {
+      "biz_type": "6",
+      "default_file_type": "application/x-www-form-urlencoded"
+    }
   }
 }

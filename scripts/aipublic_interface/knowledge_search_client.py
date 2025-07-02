@@ -1,7 +1,7 @@
 import os
 import json
 import requests
-from get_session import SessionManager
+from .get_session import SessionManager
 from urllib3.exceptions import InsecureRequestWarning
 
 

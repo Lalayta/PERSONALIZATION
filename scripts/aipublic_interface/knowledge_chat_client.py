@@ -2,6 +2,7 @@ import os
 import json
 import requests
 from urllib3.exceptions import InsecureRequestWarning
+from .get_session import SessionManager
 
 # 忽略 SSL 警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
