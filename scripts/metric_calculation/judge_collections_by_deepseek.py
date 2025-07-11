@@ -1,6 +1,7 @@
 import json
 import datetime
 import os
+import logging
 import sys
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -9,6 +10,7 @@ from utils.get_results_response import get_results_response
 from utils.get_seatable_content import SeaTableClient
 from utils.write_seatable_content import InputSeaTableClient
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def extract_content_from_recall(recall_json):
     """
@@ -26,13 +28,13 @@ def extract_content_from_recall(recall_json):
                 if "content" in first_item:
                     return str(first_item["content"]).strip()
 
-        print(f"❌ JSON中未找到有效的content字段: {recall_json}")
+        logging.info(f"❌ JSON中未找到有效的content字段: {recall_json}")
         return ""
     except (json.JSONDecodeError, TypeError) as e:
-        print(f"❌ 解析召回内容失败: {str(e)}\n内容: {recall_json}")
+        logging.info(f"❌ 解析召回内容失败: {str(e)}\n内容: {recall_json}")
         return ""
     except Exception as e:
-        print(f"❌ 提取content失败: {str(e)}\n内容: {recall_json}")
+        logging.info(f"❌ 提取content失败: {str(e)}\n内容: {recall_json}")
         return ""
 
 
@@ -45,7 +47,7 @@ def exist_collections_by_seatable(api_token, server_url, table_name):
 
     # 获取所有行数据（包含行ID）
     rows = read_client.get_all_rows()
-    print(f"从Seatable读取到 {len(rows)} 条记录")
+    logging.info(f"从Seatable读取到 {len(rows)} 条记录")
 
     system_prompt = """
     你是一个AI助手，负责验证标准答案是否与召回内容中的文本语义相符或者与召回内容中的代码的含义相符,请严格按照json格式输出/no_think
@@ -61,7 +63,7 @@ def exist_collections_by_seatable(api_token, server_url, table_name):
     results = []  # 存储行ID和对应的结果
 
     for idx, row in enumerate(rows):
-        print(f"开始处理第{idx + 1}条记录")
+        logging.info(f"开始处理第{idx + 1}条记录")
         answer = row.get('标准答案', '')
         recall_json = row.get('召回内容', '')
 
@@ -69,7 +71,7 @@ def exist_collections_by_seatable(api_token, server_url, table_name):
         recall_content = extract_content_from_recall(recall_json) if recall_json else ""
 
         if not answer or not recall_content:
-            print(f"第{idx + 1}条记录数据不完整，跳过处理")
+            logging.info(f"第{idx + 1}条记录数据不完整，跳过处理")
             # 将错误结果转换为数值型
             results.append({
                 "row_id": row.get('_id'),
@@ -109,7 +111,7 @@ def exist_collections_by_seatable(api_token, server_url, table_name):
         if isinstance(output_data, list) and len(output_data) == 1:
             output_data = output_data[0]
 
-        print(f"原始处理结果：{output_data}")
+        logging.info(f"原始处理结果：{output_data}")
 
         # 将"是/否"转换为1/0
         processed_data = {
@@ -118,7 +120,7 @@ def exist_collections_by_seatable(api_token, server_url, table_name):
             "full_recall_match": 1 if output_data.get("full_recall_match") == "是" else 0
         }
 
-        print(f"数值化结果：{processed_data}")
+        logging.info(f"数值化结果：{processed_data}")
         results.append(processed_data)
 
     return results
@@ -141,7 +143,7 @@ def update_seatable_with_results(api_token, server_url, table_name, results):
     for result in results:
         row_id = result["row_id"]
         if not row_id:
-            print("缺少行ID，跳过更新")
+            logging.info("缺少行ID，跳过更新")
             continue
 
         update_data = {
@@ -149,10 +151,10 @@ def update_seatable_with_results(api_token, server_url, table_name, results):
             "召回内容准确性": result["full_recall_match"]
         }
 
-        print(f"更新行 {row_id}: {update_data}")
+        logging.info(f"更新行 {row_id}: {update_data}")
         write_client.update_row(row_id, update_data)
 
-    print(f"成功更新 {len(results)} 条记录")
+    logging.info(f"成功更新 {len(results)} 条记录")
 
 
 if __name__ == '__main__':

@@ -1,5 +1,6 @@
 import os
 import re
+import logging
 import json
 import pandas as pd
 from scripts.utils import get_filepath_list
@@ -16,6 +17,7 @@ from typing import List, Dict, Union
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def extract_links_from_doc(doc_content: Union[str, object]) -> List[Dict]:
     """从文档内容中提取所有链接及其上下文"""
@@ -134,7 +136,7 @@ def generate_link_qa_by_model(link_data: Dict) -> List[Dict]:
                                    user_prompt=user_prompt)
 
         if response is None:
-            print(f"[错误] 为链接生成QA时API返回None: {link_data['url']}")
+            logging.info(f"[错误] 为链接生成QA时API返回None: {link_data['url']}")
             return []
 
         # 新的响应解析逻辑 - 直接提取data.text字段
@@ -148,7 +150,7 @@ def generate_link_qa_by_model(link_data: Dict) -> List[Dict]:
             try:
                 qa_pairs = json.loads(qa_text)
                 if not isinstance(qa_pairs, list):
-                    print(f"[警告] 解析的QA对不是列表类型: {type(qa_pairs)}")
+                    logging.info(f"[警告] 解析的QA对不是列表类型: {type(qa_pairs)}")
                     return []
 
                 # 验证每个QA对象的结构并清理答案
@@ -176,16 +178,16 @@ def generate_link_qa_by_model(link_data: Dict) -> List[Dict]:
                 return valid_qa_pairs
 
             except json.JSONDecodeError as e:
-                print(f"[错误] 解析QA对JSON失败: {str(e)}")
-                print(f"[调试] 原始文本内容: {qa_text[:300]}...")
+                logging.info(f"[错误] 解析QA对JSON失败: {str(e)}")
+                logging.info(f"[调试] 原始文本内容: {qa_text[:300]}...")
                 return []
 
         else:
-            print(f"[错误] 响应中缺少data.text字段: {response}")
+            logging.info(f"[错误] 响应中缺少data.text字段: {response}")
             return []
 
     except Exception as e:
-        print(f"[错误] 生成链接QA时发生异常: {str(e)}")
+        logging.info(f"[错误] 生成链接QA时发生异常: {str(e)}")
         return []
 
 
@@ -195,29 +197,29 @@ def process_document_links(filepath: str) -> List[Dict]:
     document_content = DocumentReader().read(filepath)
 
     # 添加调试日志
-    print(f"文档内容类型: {type(document_content)}")
+    logging.info(f"文档内容类型: {type(document_content)}")
     if isinstance(document_content, list):
-        print(f"文档内容长度: {len(document_content)}")
+        logging.info(f"文档内容长度: {len(document_content)}")
         if len(document_content) > 0:
-            print(f"第一个元素类型: {type(document_content[0])}")
+            logging.info(f"第一个元素类型: {type(document_content[0])}")
 
     # 提取文档中的所有链接
     links = extract_links_from_doc(document_content)
 
     # 添加调试日志
     if links is None:
-        print("没有提取到任何链接")
+        logging.info("没有提取到任何链接")
         return []
 
-    print(f"文档 '{os.path.basename(filepath)}' 中找到 {len(links)} 个链接")
+    logging.info(f"文档 '{os.path.basename(filepath)}' 中找到 {len(links)} 个链接")
 
     # 为每个链接生成QA对
     all_qa = []
     for i, link in enumerate(links):
-        print(f"处理链接 {i + 1}/{len(links)}: {link['url']} (锚文本: '{link['anchor_text']}')")
+        logging.info(f"处理链接 {i + 1}/{len(links)}: {link['url']} (锚文本: '{link['anchor_text']}')")
         qa_pairs = generate_link_qa_by_model(link)
         all_qa.extend(qa_pairs)
-        print(f"  生成了 {len(qa_pairs)} 个QA对")
+        logging.info(f"  生成了 {len(qa_pairs)} 个QA对")
 
     return all_qa
 
@@ -250,11 +252,11 @@ def output_link_qa_to_seatable(filepath, data, seatable_config):
     if rows:
         try:
             client.append_rows(rows)
-            print(f"✅ 成功写入 {len(rows)} 条链接QA数据到SeaTable表 {seatable_config['table_name']}")
+            logging.info(f"✅ 成功写入 {len(rows)} 条链接QA数据到SeaTable表 {seatable_config['table_name']}")
         except Exception as e:
-            print(f"❌❌❌❌❌❌❌❌ 写入SeaTable失败: {str(e)}")
+            logging.info(f"❌❌❌❌❌❌❌❌ 写入SeaTable失败: {str(e)}")
     else:
-        print("⚠️ 没有需要写入的数据")
+        logging.info("⚠️ 没有需要写入的数据")
 
 
 # 主程序
@@ -270,17 +272,17 @@ if __name__ == '__main__':
     input_file = r"D:\downloads\knowledgerestesting-AIM_PL_2025_07\output\url\PDF\url_long.pdf"
 
     if os.path.isfile(input_file) and input_file.endswith((".pdf", ".docx", ".doc", ".html", ".htm")):
-        print(f"开始处理：{input_file}")
+        logging.info(f"开始处理：{input_file}")
         try:
             link_qa_data = process_document_links(input_file)
         except Exception as e:
-            print(f"处理文档时发生错误: {str(e)}")
+            logging.info(f"处理文档时发生错误: {str(e)}")
             link_qa_data = []
 
         if link_qa_data:
-            print(f"成功生成 {len(link_qa_data)} 个链接QA对")
+            logging.info(f"成功生成 {len(link_qa_data)} 个链接QA对")
             output_link_qa_to_seatable(input_file, link_qa_data, seatable_config)
         else:
-            print("未生成有效数据，终止。")
+            logging.info("未生成有效数据，终止。")
     else:
-        print("请输入正确的PDF/DOCX/DOC/HTML文件路径。")
+        logging.info("请输入正确的PDF/DOCX/DOC/HTML文件路径。")

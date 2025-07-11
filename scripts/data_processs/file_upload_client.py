@@ -1,12 +1,13 @@
 import os
 import sys
+import logging
 import json
 import requests
 import pandas as pd
 from pathlib import Path
 from urllib3.exceptions import InsecureRequestWarning
 
-
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 禁用 SSL 证书验证警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -29,10 +30,10 @@ class FileUploadClient:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except FileNotFoundError:
-            print(f"[错误] 配置文件不存在: {config_path}")
+            logging.info(f"[错误] 配置文件不存在: {config_path}")
             return {}
         except json.JSONDecodeError as e:
-            print(f"[错误] 配置文件格式错误: {e}")
+            logging.info(f"[错误] 配置文件格式错误: {e}")
             return {}
 
     def check_excel_type(self, file_path: str) -> str:
@@ -45,7 +46,7 @@ class FileUploadClient:
             else:
                 return "knowledge"
         except Exception as e:
-            print(f"[错误] Excel 读取失败: {e}")
+            logging.info(f"[错误] Excel 读取失败: {e}")
             return "knowledge"
 
     def upload_file(self, file_path: str, biz_type: str = '6') -> dict:
@@ -54,7 +55,7 @@ class FileUploadClient:
         payload = {'bizType': biz_type}
 
         if not os.path.exists(file_path):
-            print(f"[错误] 文件不存在: {file_path}")
+            logging.info(f"[错误] 文件不存在: {file_path}")
             return {}
 
         # os.path.basename 是 Python 中 os.path 模块的一个函数，它用于从完整的文件路径中提取出文件名部分。
@@ -67,7 +68,7 @@ class FileUploadClient:
             with open(file_path, 'rb') as file:
                 files = {'file': (file_name, file, 'application/octet-stream')}
                 response = self.session.post(upload_url, data=payload, files=files, verify=False)
-                print(f"{response}")
+                logging.info(f"{response}")
                 response.raise_for_status()
                 data = response.json()
                 ffs_id = data.get("data", {}).get("ffsId", "")
@@ -85,7 +86,7 @@ class FileUploadClient:
                 }
 
         except requests.RequestException as e:
-            print(f"[错误] 文件上传失败: {e}")
+            logging.info(f"[错误] 文件上传失败: {e}")
             return {}
 
 if __name__ == "__main__":
@@ -94,4 +95,4 @@ if __name__ == "__main__":
     client = FileUploadClient()
     result = client.upload_file(file_path=path, biz_type='6')
 
-    print("上传结果：", result)
+    logging.info("上传结果：", result)

@@ -1,11 +1,14 @@
 import os
 import sys
 import json
+import logging
 import requests
 import pandas as pd
 from pathlib import Path
 from urllib3.exceptions import InsecureRequestWarning
 from get_session import SessionManager
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 禁用 SSL 证书验证警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -27,7 +30,7 @@ class FileUploadClient:
         self.session.headers.update(self.config.get("headers", {}))
         self.session.proxies.update(self.config.get("proxies", {}))
         self.base_url = self.config.get("base_url", "https://aipublic.vemic.com")
-        print(self.session)
+        logging.info(self.session)
 
     @staticmethod
     def load_config(config_path) -> dict:
@@ -35,10 +38,10 @@ class FileUploadClient:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except FileNotFoundError:
-            print(f"[错误] 配置文件不存在: {config_path}")
+            logging.info(f"[错误] 配置文件不存在: {config_path}")
             return {}
         except json.JSONDecodeError as e:
-            print(f"[错误] 配置文件格式错误: {e}")
+            logging.info(f"[错误] 配置文件格式错误: {e}")
             return {}
 
     def check_excel_type(self, file_path: str) -> str:
@@ -51,7 +54,7 @@ class FileUploadClient:
             else:
                 return "knowledge"
         except Exception as e:
-            print(f"[错误] Excel 读取失败: {e}")
+            logging.info(f"[错误] Excel 读取失败: {e}")
             return "knowledge"
 
     def upload_file(self, file_path: str, biz_type: str = '6') -> dict:
@@ -60,7 +63,7 @@ class FileUploadClient:
         payload = {'bizType': biz_type}
 
         if not os.path.exists(file_path):
-            print(f"[错误] 文件不存在: {file_path}")
+            logging.info(f"[错误] 文件不存在: {file_path}")
             return {}
 
         file_name = os.path.basename(file_path)
@@ -87,7 +90,7 @@ class FileUploadClient:
                 }
 
         except requests.RequestException as e:
-            print(f"[错误] 文件上传失败: {e}")
+            logging.info(f"[错误] 文件上传失败: {e}")
             return {}
 
 def main():
@@ -99,7 +102,7 @@ def main():
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 获取 SESSION_ID 失败，无法继续上传。")
+        logging.info("[错误] 获取 SESSION_ID 失败，无法继续上传。")
         return None
 
     # 设置 Cookie
@@ -110,7 +113,7 @@ def main():
 
     # 执行上传并获取结果
     result = uploader.upload_file(file_path=file_path)
-    print(f"[上传结果]: {result}")
+    logging.info(f"[上传结果]: {result}")
 
     # 返回上传结果供其他模块使用
     return result

@@ -2,6 +2,7 @@
 import os
 import json
 import sys
+import logging
 import time
 import pandas as pd
 from typing import List, Dict, Optional
@@ -13,6 +14,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utils.get_aigc_api import AIGCClient
 from utils.get_results_response import get_results_response
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def generate_table_batch(theme: str, batch_size: int = 20) -> Optional[List[Dict]]:
     """
@@ -51,11 +53,11 @@ def generate_table_batch(theme: str, batch_size: int = 20) -> Optional[List[Dict
                                    system_prompt=system_prompt,
                                    user_prompt=user_prompt)
 
-        print("✅ 批次响应成功，尝试解析 JSON 数据...")
+        logging.info("✅ 批次响应成功，尝试解析 JSON 数据...")
         return get_results_response(response, model="chatgpt")
 
     except Exception as e:
-        print(f"[错误] 批次生成失败: {e}")
+        logging.info(f"[错误] 批次生成失败: {e}")
         return None
 
 
@@ -77,7 +79,7 @@ def save_table_to_excel(data: List[Dict], output_path: str):
 
     df = pd.DataFrame(rows, columns=["主题", "子主题", "内容要点", "示例或应用", "关键术语", "技术分类", "常见挑战"])
     df.to_excel(output_path, index=False)
-    print(f"🎉 共保存 {len(df)} 条数据至 Excel 文件：{output_path}")
+    logging.info(f"🎉 共保存 {len(df)} 条数据至 Excel 文件：{output_path}")
 
 
 def generate_large_table_data(theme: str, output_path: str, target_rows: int = 250, batch_size: int = 20):
@@ -89,7 +91,7 @@ def generate_large_table_data(theme: str, output_path: str, target_rows: int = 2
     max_attempts = 20
     attempts = 0
 
-    print(f"🚀 正在为主题【{theme}】生成约 {target_rows} 条表格数据...\n")
+    logging.info(f"🚀 正在为主题【{theme}】生成约 {target_rows} 条表格数据...\n")
 
     while len(all_data) < target_rows and attempts < max_attempts:
         batch = generate_table_batch(theme, batch_size)
@@ -102,9 +104,9 @@ def generate_large_table_data(theme: str, output_path: str, target_rows: int = 2
                     new_items.append(item)
 
             all_data.extend(new_items)
-            print(f"✅ 第 {attempts + 1} 次调用，新增 {len(new_items)} 条，当前总数：{len(all_data)}")
+            logging.info(f"✅ 第 {attempts + 1} 次调用，新增 {len(new_items)} 条，当前总数：{len(all_data)}")
         else:
-            print(f"⚠️ 第 {attempts + 1} 次调用失败，跳过...")
+            logging.info(f"⚠️ 第 {attempts + 1} 次调用失败，跳过...")
 
         attempts += 1
         time.sleep(1.5)  # 控制调用频率
@@ -112,7 +114,7 @@ def generate_large_table_data(theme: str, output_path: str, target_rows: int = 2
     if all_data:
         save_table_to_excel(all_data[:target_rows], output_path)
     else:
-        print("❌ 未能生成任何有效数据")
+        logging.info("❌ 未能生成任何有效数据")
 
 
 if __name__ == '__main__':

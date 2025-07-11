@@ -1,5 +1,6 @@
 import re
 import numpy as np
+import logging
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 from transformers import AutoTokenizer, AutoModel
@@ -10,6 +11,7 @@ from sentence_transformers import SentenceTransformer
 THRESHOLD = 0.7  # 相似度阈值
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 class SemanticChecker:
     def __init__(self):
@@ -119,6 +121,6 @@ if __name__ == "__main__":
 
     results = checker.check_content(generated_answer, recall_content)
     
-    print("搜索结果匹配情况：")
-    print(f"在search[0]中的匹配：{results['search[0]_match']}")
-    print(f"在任意位置匹配：{results['any_match']}")
+    logging.info("搜索结果匹配情况：")
+    logging.info(f"在search[0]中的匹配：{results['search[0]_match']}")
+    logging.info(f"在任意位置匹配：{results['any_match']}")

@@ -1,5 +1,8 @@
 import os
+import logging
 from fpdf import FPDF
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def py_to_pdf(py_path, pdf_path):
     pdf = FPDF()
@@ -41,6 +44,6 @@ for dirpath, _, filenames in os.walk(input_root):
 
             try:
                 py_to_pdf(py_path, pdf_path)
-                print(f"✅ 转换成功：{py_path} → {pdf_path}")
+                logging.info(f"✅ 转换成功：{py_path} → {pdf_path}")
             except Exception as e:
-                print(f"❌ 转换失败：{py_path}，错误：{e}")
+                logging.info(f"❌ 转换失败：{py_path}，错误：{e}")

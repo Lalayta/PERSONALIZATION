@@ -30,6 +30,7 @@
 import os
 import json
 import sys
+import logging
 import time
 import pandas as pd
 from typing import List, Dict, Optional
@@ -41,6 +42,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utils.get_aigc_api import AIGCClient
 from utils.get_results_response import get_results_response
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def generate_table_batch(theme: str, batch_size: int = 20) -> Optional[List[Dict]]:
     system_prompt = f"""
@@ -77,16 +79,16 @@ def generate_table_batch(theme: str, batch_size: int = 20) -> Optional[List[Dict
                                    system_prompt=system_prompt,
                                    user_prompt=user_prompt)
 
-        print(f"✅ 主题【{theme}】批次响应成功，解析中...")
+        logging.info(f"✅ 主题【{theme}】批次响应成功，解析中...")
         return get_results_response(response, model="chatgpt", task_type="table")
 
     except Exception as e:
-        print(f"[错误] 生成失败: {e}")
+        logging.info(f"[错误] 生成失败: {e}")
         return None
 
 
 def generate_data_for_theme(theme: str, target_rows: int = 50) -> List[Dict]:
-    print(f"\n🚀 正在一次性生成主题【{theme}】的表格数据（目标 {target_rows} 条）...\n")
+    logging.info(f"\n🚀 正在一次性生成主题【{theme}】的表格数据（目标 {target_rows} 条）...\n")
     data = generate_table_batch(theme, batch_size=target_rows)
     if data:
         # 去除子主题重复项
@@ -97,10 +99,10 @@ def generate_data_for_theme(theme: str, target_rows: int = 50) -> List[Dict]:
             if key and key not in seen:
                 seen.add(key)
                 filtered.append(item)
-        print(f"✅ 实际保留记录：{len(filtered)} / {target_rows}")
+        logging.info(f"✅ 实际保留记录：{len(filtered)} / {target_rows}")
         return filtered
     else:
-        print("❌ 生成失败，返回空列表")
+        logging.info("❌ 生成失败，返回空列表")
         return []
 
 
@@ -119,7 +121,7 @@ def save_all_to_excel(all_data: List[Dict], output_path: str):
 
     df = pd.DataFrame(rows, columns=["主题", "子主题", "内容要点", "示例或应用", "关键术语", "技术分类", "常见挑战"])
     df.to_excel(output_path, index=False)
-    print(f"\n🎉 全部主题已保存，共 {len(df)} 行 → {output_path}")
+    logging.info(f"\n🎉 全部主题已保存，共 {len(df)} 行 → {output_path}")
 
 
 if __name__ == '__main__':

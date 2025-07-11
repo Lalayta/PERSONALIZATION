@@ -1,8 +1,10 @@
 import json
 import re
+import logging
 import traceback
 from typing import Union, Optional, List, Dict
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 class ResponseParser:
     """
@@ -26,7 +28,7 @@ class ResponseParser:
         model = model.lower()
         try:
             if not response:
-                print("[错误] 空响应对象")
+                logging.info("[错误] 空响应对象")
                 return None
 
             if model == "chatgpt":
@@ -39,8 +41,8 @@ class ResponseParser:
                 raise ValueError(f"不支持的模型类型: {model}")
 
         except Exception as e:
-            print(f"[错误] 处理响应时发生异常: {e}")
-            print(traceback.format_exc())
+            logging.info(f"[错误] 处理响应时发生异常: {e}")
+            logging.info(traceback.format_exc())
             return None
 
     def _validate(self, data: Union[List, Dict]) -> bool:
@@ -49,11 +51,11 @@ class ResponseParser:
 
         def has_required_fields(item):
             if not all(field in item for field in required_fields):
-                print(f"[校验失败] 缺少必要字段: {item}")
+                logging.info(f"[校验失败] 缺少必要字段: {item}")
                 return False
             if self.task_type == "product_attribute":
                 if not isinstance(item.get("attribute"), dict):
-                    print(f"[校验失败] attribute 字段应为 dict 类型: {item}")
+                    logging.info(f"[校验失败] attribute 字段应为 dict 类型: {item}")
                     return False
             return True
 
@@ -69,7 +71,7 @@ class ResponseParser:
             return None
 
         raw_text = response.get("data", {}).get("text", "")
-        print(f"[调试] ChatGPT 原始响应长度: {len(raw_text)}")
+        logging.info(f"[调试] ChatGPT 原始响应长度: {len(raw_text)}")
 
         # Step 1: 清除 markdown 包裹
         cleaned_text = re.sub(r"^```json\\s*|\\s*```$", "", raw_text.strip(), flags=re.IGNORECASE | re.MULTILINE)
@@ -83,27 +85,27 @@ class ResponseParser:
             if result:
                 return result
 
-        print("[失败] 所有 ChatGPT 解析方法失败")
+        logging.info("[失败] 所有 ChatGPT 解析方法失败")
         return None
 
     def _try_standard_parse(self, text: str) -> Optional[List[Dict]]:
         try:
             data = json.loads(text)
-            print("[成功] 直接解析成功")
+            logging.info("[成功] 直接解析成功")
             if self._validate(data):
                 return data if isinstance(data, list) else [data]
         except Exception as e:
-            print(f"[失败] 标准解析失败: {e}")
+            logging.info(f"[失败] 标准解析失败: {e}")
         return None
 
     def _try_loose_parse(self, text: str) -> Optional[List[Dict]]:
         try:
             data = json.loads(text, strict=False)
-            print("[成功] 宽松解析成功")
+            logging.info("[成功] 宽松解析成功")
             if self._validate(data):
                 return data if isinstance(data, list) else [data]
         except Exception as e:
-            print(f"[失败] 宽松解析失败: {e}")
+            logging.info(f"[失败] 宽松解析失败: {e}")
         return None
 
     def _try_chunk_parse(self, text: str) -> Optional[List[Dict]]:
@@ -120,28 +122,28 @@ class ResponseParser:
                 except Exception:
                     continue
             if results:
-                print(f"[成功] 分块解析成功，提取 {len(results)} 个对象")
+                logging.info(f"[成功] 分块解析成功，提取 {len(results)} 个对象")
                 return results
         except Exception as e:
-            print(f"[失败] 分块解析异常: {e}")
+            logging.info(f"[失败] 分块解析异常: {e}")
         return None
 
     def _try_json5_parse(self, text: str) -> Optional[List[Dict]]:
         try:
             import json5
             data = json5.loads(text)
-            print("[成功] JSON5 解析成功")
+            logging.info("[成功] JSON5 解析成功")
             if self._validate(data):
                 return data if isinstance(data, list) else [data]
         except ImportError:
-            print("[提示] json5 未安装，跳过 JSON5 解析")
+            logging.info("[提示] json5 未安装，跳过 JSON5 解析")
         except Exception as e:
-            print(f"[失败] JSON5 解析失败: {e}")
+            logging.info(f"[失败] JSON5 解析失败: {e}")
         return None
 
     def _parse_deepseek(self, response: Dict) -> Optional[List[Dict]]:
         if not isinstance(response, dict) or 'choices' not in response:
-            print("[错误] Deepseek 响应格式错误")
+            logging.info("[错误] Deepseek 响应格式错误")
             return None
         try:
             content = response['choices'][0]['message']['content']
@@ -151,12 +153,12 @@ class ResponseParser:
                 data = json.loads(json_str)
                 return [data] if isinstance(data, dict) else data
         except Exception as e:
-            print(f"[错误] Deepseek 解析失败: {e}")
+            logging.info(f"[错误] Deepseek 解析失败: {e}")
         return None
 
     def _parse_qianwen(self, response: Dict) -> Optional[List[Dict]]:
         if not isinstance(response, dict):
-            print("[错误] 千问响应格式错误")
+            logging.info("[错误] 千问响应格式错误")
             return None
         try:
             content = response['choices'][0]['message']['content']
@@ -165,5 +167,5 @@ class ResponseParser:
                 data = json.loads(match.group())
                 return [data] if isinstance(data, dict) else data
         except Exception as e:
-            print(f"[错误] 千问解析失败: {e}")
+            logging.info(f"[错误] 千问解析失败: {e}")
         return None

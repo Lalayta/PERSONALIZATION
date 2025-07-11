@@ -1,8 +1,11 @@
 import os
+import logging
 from docx import Document
 from docx.shared import Pt
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def set_paragraph_spacing(paragraph, line_spacing=12, space_after=0):
     """
@@ -41,7 +44,7 @@ def py_to_docx(py_path, docx_path):
     # 确保输出目录存在
     os.makedirs(os.path.dirname(docx_path), exist_ok=True)
     document.save(docx_path)
-    print(f"✅ 转换成功：{py_path} → {docx_path}")
+    logging.info(f"✅ 转换成功：{py_path} → {docx_path}")
 
 def batch_convert_py_to_docx(input_root, output_root):
     """
@@ -58,7 +61,7 @@ def batch_convert_py_to_docx(input_root, output_root):
                 try:
                     py_to_docx(py_path, docx_path)
                 except Exception as e:
-                    print(f"❌ 转换失败：{py_path}，错误：{e}")
+                    logging.info(f"❌ 转换失败：{py_path}，错误：{e}")
 
 # === 输入输出目录 ===
 input_root = r"D:\project\data\Discop-main"

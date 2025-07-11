@@ -1,5 +1,8 @@
+import logging
 from seatable_api import Base
 import os
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 配置参数
 SERVER_URL = 'https://seatable.vemic.com/'  # 替换为你的服务器地址
@@ -14,6 +17,6 @@ base.auth()
 columns = base.list_columns(TABLE_NAME)
 
 # 打印每一列的 name 和 key
-print(f"📋 表格《{TABLE_NAME}》中的列：")
+logging.info(f"📋 表格《{TABLE_NAME}》中的列：")
 for col in columns:
-    print(f"- 名称: {col['name']} → Key: {col['key']}")
+    logging.info(f"- 名称: {col['name']} → Key: {col['key']}")

@@ -1,6 +1,7 @@
 import os
 import sys
 import re
+import logging
 import requests
 import pandas as pd
 import argparse
@@ -10,6 +11,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from utils.get_seatable_content import SeaTableClient
 from utils.write_seatable_content import InputSeaTableClient
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def verify_generated_answers():
     """
@@ -20,10 +22,10 @@ def verify_generated_answers():
     table_name = "table_test2"
     server_url = 'https://seatable.vemic.com/'
 
-    print(f"使用SeaTable配置:")
-    print(f"  API Token: {api_token[:10]}...{api_token[-5:]}")
-    print(f"  表名: {table_name}")
-    print(f"  服务器: {server_url}")
+    logging.info(f"使用SeaTable配置:")
+    logging.info(f"  API Token: {api_token[:10]}...{api_token[-5:]}")
+    logging.info(f"  表名: {table_name}")
+    logging.info(f"  服务器: {server_url}")
 
     # ================ 公共函数 ================
     def split_content(text, max_length=2000):
@@ -94,7 +96,7 @@ def verify_generated_answers():
                 result = response.json().get("data", {}).get("text", "").strip()
                 return 1 if result == "1" else 0
         except Exception as e:
-            print(f"API验证异常：{str(e)}")
+            logging.info(f"API验证异常：{str(e)}")
 
         return 0
 
@@ -114,7 +116,7 @@ def verify_generated_answers():
     headers = api_config["headers"]
 
     # ================ SeaTable模式 ================
-    print("\n[SeaTable模式]")
+    logging.info("\n[SeaTable模式]")
 
     # 初始化SeaTable客户端
     client = SeaTableClient(api_token, table_name, server_url)
@@ -129,7 +131,7 @@ def verify_generated_answers():
 
     # 获取所有行数据
     rows = client.get_all_rows()
-    print(f"从SeaTable获取到 {len(rows)} 条记录")
+    logging.info(f"从SeaTable获取到 {len(rows)} 条记录")
 
     # 处理每行数据
     for row in rows:
@@ -147,18 +149,18 @@ def verify_generated_answers():
             generated = str(generated_json.get('data', {}).get('result', '')).strip()
 
             # 打印提取状态
-            print(f"行 {row_id}: 成功提取 data.result 字段")
+            logging.info(f"行 {row_id}: 成功提取 data.result 字段")
 
         except (TypeError, json.JSONDecodeError):
             # 如果无法解析JSON，直接使用原始值
             generated = str(raw_generated).strip()
-            print(f"行 {row_id}: 无法解析JSON，使用原始值")
+            logging.info(f"行 {row_id}: 无法解析JSON，使用原始值")
 
         final_result = 0  # 默认不通过
 
-        print(f"\n处理行 {row_id}")
-        print(f"标准答案: {standard[:50]}{'...' if len(standard) > 50 else ''}")
-        print(f"生成内容: {generated[:50]}{'...' if len(generated) > 50 else ''}")
+        logging.info(f"\n处理行 {row_id}")
+        logging.info(f"标准答案: {standard[:50]}{'...' if len(standard) > 50 else ''}")
+        logging.info(f"生成内容: {generated[:50]}{'...' if len(generated) > 50 else ''}")
 
         # 分割生成内容并逐段验证
         segments = split_content(generated, 3800)
@@ -169,15 +171,15 @@ def verify_generated_answers():
 
         # 更新SeaTable中的结果
         input_client.update_row(row_id, {"生成正确": final_result})
-        print(f"更新结果: 生成正确 = {final_result}")
+        logging.info(f"更新结果: 生成正确 = {final_result}")
 
-    print(f"\nSeaTable处理完成！表名: {table_name}")
+    logging.info(f"\nSeaTable处理完成！表名: {table_name}")
 
 
 if __name__ == '__main__':
-    print("=" * 60)
-    print("生成内容验证系统 - SeaTable模式")
-    print("=" * 60)
+    logging.info("=" * 60)
+    logging.info("生成内容验证系统 - SeaTable模式")
+    logging.info("=" * 60)
 
     # 直接运行SeaTable验证
     verify_generated_answers()

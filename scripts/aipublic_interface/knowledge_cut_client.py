@@ -2,6 +2,7 @@
 
 import os
 import sys
+import logging
 import json
 
 import requests
@@ -11,6 +12,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"
 # 导入 SessionManager 和 FileUploadClient
 from scripts.aipublic_interface.get_session import SessionManager
 from scripts.aipublic_interface.file_upload_client import FileUploadClient
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 禁用 SSL 证书验证警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -40,7 +43,7 @@ class KnowledgeCutClient:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except Exception as e:
-            print(f"[错误] 加载配置文件失败: {e}")
+            logging.info(f"[错误] 加载配置文件失败: {e}")
             return {}
 
     def knowledge_cut(self, upload_result: dict, knowledge_base_id: int = 415, max_slice_length: int = 10) -> dict:
@@ -48,7 +51,7 @@ class KnowledgeCutClient:
         cut_url = f"{self.base_url}/knowledge-base/knowledge-cut"
 
         if not upload_result or 'ffs_id' not in upload_result:
-            print("[错误] 上传信息无效，无法进行知识切割")
+            logging.info("[错误] 上传信息无效，无法进行知识切割")
             return {}
 
         payload = {
@@ -67,10 +70,10 @@ class KnowledgeCutClient:
             response = self.session.post(cut_url, json=payload, verify=False)
             response.raise_for_status()
             data = response.json()
-            print(f"[成功] 知识切割成功: {upload_result['file_name']} -> {data}")
+            logging.info(f"[成功] 知识切割成功: {upload_result['file_name']} -> {data}")
             return data
         except requests.RequestException as e:
-            print(f"[错误] 知识切割失败: {e}")
+            logging.info(f"[错误] 知识切割失败: {e}")
             return {}
 
 def main():
@@ -83,7 +86,7 @@ def main():
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 获取 SESSION_ID 失败，无法继续上传。")
+        logging.info("[错误] 获取 SESSION_ID 失败，无法继续上传。")
         return
 
     # 设置 Cookie
@@ -94,10 +97,10 @@ def main():
 
     # 执行上传并获取结果
     upload_result = uploader.upload_file(file_path=file_path)
-    print(f"[上传结果]: {upload_result}")
+    logging.info(f"[上传结果]: {upload_result}")
 
     if not upload_result or not upload_result.get("ffs_id"):
-        print("[错误] 上传失败，终止切割流程。")
+        logging.info("[错误] 上传失败，终止切割流程。")
         return
 
     # 初始化知识切片客户端，并使用相同的 session
