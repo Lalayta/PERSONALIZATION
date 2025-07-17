@@ -1,8 +1,11 @@
 import os
 import json
+import logging
 import requests
 from get_session import SessionManager
 from urllib3.exceptions import InsecureRequestWarning
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 忽略 SSL 警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -34,7 +37,7 @@ class KnowledgeListClient:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except Exception as e:
-            print(f"[错误] 加载配置文件失败: {e}")
+            logging.info(f"[错误] 加载配置文件失败: {e}")
             return {}
 
     def list_knowledge(self, knowledge_base_id: int, page_no: int = 1, page_size: int = 20) -> dict:
@@ -55,13 +58,13 @@ class KnowledgeListClient:
             result = response.json()
 
             if result.get("code") == 404:
-                print(f"[提示] knowledgeId={knowledge_base_id} 不存在或无权限")
+                logging.info(f"[提示] knowledgeId={knowledge_base_id} 不存在或无权限")
             else:
-                print(f"[成功] 查询成功，返回 {len(result.get('data', []))} 条结果")
+                logging.info(f"[成功] 查询成功，返回 {len(result.get('data', []))} 条结果")
 
             return result
         except requests.RequestException as e:
-            print(f"[错误] 查询失败: {e}")
+            logging.info(f"[错误] 查询失败: {e}")
             return {}
 
 if __name__ == "__main__":
@@ -74,7 +77,7 @@ if __name__ == "__main__":
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 无法获取 SESSION_ID，终止测试")
+        logging.info("[错误] 无法获取 SESSION_ID，终止测试")
         exit(1)
 
     session.headers["Cookie"] = f"SESSION_ID={session_id}"
@@ -82,4 +85,4 @@ if __name__ == "__main__":
     list_client = KnowledgeListClient(env=env, session=session)
     result = list_client.list_knowledge(knowledge_base_id=kb_id)
 
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    logging.info(json.dumps(result, indent=2, ensure_ascii=False))

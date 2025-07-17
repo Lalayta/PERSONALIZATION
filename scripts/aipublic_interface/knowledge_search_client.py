@@ -1,9 +1,11 @@
 import os
 import json
+import logging
 import requests
 from .get_session import SessionManager
 from urllib3.exceptions import InsecureRequestWarning
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 忽略 SSL 警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -50,7 +52,7 @@ class KnowledgeSearchClient:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except Exception as e:
-            print(f"[错误] 加载配置文件失败: {e}")
+            logging.info(f"[错误] 加载配置文件失败: {e}")
             return {}
 
     def search_knowledge(self, query: str, knowledge_base_id: int, recall_count: int = 5,
@@ -70,22 +72,22 @@ class KnowledgeSearchClient:
         request_headers["Content-Type"] = "application/json"
 
         try:
-            print(f"{params}, {request_headers}")
+            logging.info(f"{params}, {request_headers}")
             response = self.session.post(search_url, data=params, headers= request_headers, verify=False)
             result = response.json()
             if result["success"] == True:
                 count = sum(1 for item in result["data"]["items"] if "knowledgeName" in item)
                 if count > 0:
-                    print(f"[成功] 查询成功: {query} -> 返回 {count} 条结果")
+                    logging.info(f"[成功] 查询成功: {query} -> 返回 {count} 条结果")
                     return result
                 else:
-                    print(f"召回内容为空")
+                    logging.info(f"召回内容为空")
                     return result
             else:
-                print(f"[失败] 查询失败，响应结果为{result}")
+                logging.info(f"[失败] 查询失败，响应结果为{result}")
                 return None
         except requests.RequestException as e:
-            print(f"[错误] 查询失败: {e}")
+            logging.info(f"[错误] 查询失败: {e}")
             return {}
 
 
@@ -105,7 +107,7 @@ if __name__ == "__main__":
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 获取 SESSION_ID 失败，无法继续上传。")
+        logging.info("[错误] 获取 SESSION_ID 失败，无法继续上传。")
 
     # ✅ 设置 Cookie
     session_manager.session.cookies.set("SESSION_ID", session_id)
@@ -113,4 +115,4 @@ if __name__ == "__main__":
     search_client = KnowledgeSearchClient(env="prod",session=session_manager.session)
     result = search_client.search_knowledge(query, knowledge_base_id=kb_id)
 
-    print(result)
+    logging.info(result)

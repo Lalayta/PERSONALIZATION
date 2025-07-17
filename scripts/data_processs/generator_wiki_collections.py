@@ -1,5 +1,6 @@
 import os
 import re
+import logging
 import json
 from scripts.utils import get_filepath_list
 from scripts.utils.get_file_content import DocumentReader
@@ -17,6 +18,8 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # 从文档2中导入完整的InputSeaTableClient类
 from scripts.utils.write_seatable_content import InputSeaTableClient  # 修改这里
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def generate_wiki_collections_by_model(filepath):
     system_prompt = """
@@ -84,22 +87,22 @@ def generate_wiki_collections_by_model(filepath):
                                    user_prompt=user_prompt)
 
         # 添加调试日志
-        print("\n=== API响应原始数据 ===")
-        print(f"响应类型: {type(response)}")
+        logging.info("\n=== API响应原始数据 ===")
+        logging.info(f"响应类型: {type(response)}")
         if response is not None:
-            print(f"响应内容: {json.dumps(response, indent=2, ensure_ascii=False)[:500]}...")
+            logging.info(f"响应内容: {json.dumps(response, indent=2, ensure_ascii=False)[:500]}...")
         else:
-            print("响应为None")
-        print("=====================\n")
+            logging.info("响应为None")
+        logging.info("=====================\n")
 
         if response is None:
-            print("[错误] API调用返回了None响应")
+            logging.info("[错误] API调用返回了None响应")
             return None
 
         return get_results_response(response, "chatgpt")
 
     except Exception as e:
-        print(f"[错误] 生成wiki集合时发生异常: {str(e)}")
+        logging.info(f"[错误] 生成wiki集合时发生异常: {str(e)}")
         return None
 
 
@@ -135,7 +138,7 @@ def output_wiki_collections(filepath, output_filepath, data):
         pass
 
     df.to_excel(output_filepath, index=False)
-    print(f"生成内容已保存到文件：{output_filepath}")
+    logging.info(f"生成内容已保存到文件：{output_filepath}")
 
 
 # 修改此函数以使用新的SeaTable客户端
@@ -173,11 +176,11 @@ def output_wiki_collections_to_seatable(filepath, data, seatable_config):
     if rows:
         try:
             client.append_rows(rows)  # 使用文档2中的批量写入方法
-            print(f"✅ 成功写入 {len(rows)} 条数据到SeaTable表 {seatable_config['table_name']}")
+            logging.info(f"✅ 成功写入 {len(rows)} 条数据到SeaTable表 {seatable_config['table_name']}")
         except Exception as e:
-            print(f"❌ 写入SeaTable失败: {str(e)}")
+            logging.info(f"❌ 写入SeaTable失败: {str(e)}")
     else:
-        print("⚠️ 没有需要写入的数据")
+        logging.info("⚠️ 没有需要写入的数据")
 
 # 示例使用方式
 # 主程序保持不变
@@ -190,11 +193,11 @@ if __name__ == '__main__':
     }
 
     if os.path.isfile(input_file) and input_file.endswith((".pdf", ".docx", ".doc")):
-        print(f"开始处理：{input_file}")
+        logging.info(f"开始处理：{input_file}")
         data = generate_wiki_collections_by_model(input_file)
         if data:
             output_wiki_collections_to_seatable(input_file, data, seatable_config)
         else:
-            print("未生成有效数据，终止。")
+            logging.info("未生成有效数据，终止。")
     else:
-        print("请输入正确的PDF/DOCX/DOC文件路径。")
+        logging.info("请输入正确的PDF/DOCX/DOC文件路径。")

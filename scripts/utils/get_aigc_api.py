@@ -5,8 +5,10 @@ AIGC API 客户端模块
 
 import requests
 import json
+import logging
 from typing import Optional, Dict, Any, List
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 class AIGCClient:
     """
@@ -107,34 +109,34 @@ class AIGCClient:
         data["messages"] = messages
 
         try:
-            print(f"[调试] 正在调用 {model_type} API...")
+            logging.info(f"[调试] 正在调用 {model_type} API...")
             response = requests.post(url, headers=headers, json=data, timeout=300)
 
             # 添加原始响应日志
-            print("\n=== 原始API响应 ===")
-            print(f"HTTP状态码: {response.status_code}")
-            print(f"响应内容: {response.text[:500]}...")
-            print("=================\n")
+            logging.info("\n=== 原始API响应 ===")
+            logging.info(f"HTTP状态码: {response.status_code}")
+            logging.info(f"响应内容: {response.text[:500]}...")
+            logging.info("=================\n")
 
             response.raise_for_status()
 
             try:
                 result = response.json()
                 # 添加解析后的响应日志
-                print("\n=== 解析后的API响应 ===")
-                print(json.dumps(result, indent=2, ensure_ascii=False)[:500] + "...")
-                print("=====================\n")
+                logging.info("\n=== 解析后的API响应 ===")
+                logging.info(json.dumps(result, indent=2, ensure_ascii=False)[:500] + "...")
+                logging.info("=====================\n")
 
                 return result
             except json.JSONDecodeError:
-                print("[错误] 无法解析API响应为JSON")
-                print("原始响应:", response.text[:500])
+                logging.info("[错误] 无法解析API响应为JSON")
+                logging.info("原始响应:", response.text[:500])
                 return None
 
         except requests.RequestException as e:
-            print(f"[错误] 调用 {model_type} API 失败: {str(e)}")
+            logging.info(f"[错误] 调用 {model_type} API 失败: {str(e)}")
             if hasattr(e, 'response') and e.response is not None:
-                print(f"错误响应内容: {e.response.text[:500]}")
+                logging.info(f"错误响应内容: {e.response.text[:500]}")
             return None
 
 
@@ -147,7 +149,7 @@ if __name__ == '__main__':
         system_prompt="你是一个聊天机器人",
         user_prompt="你好，请返回JSON格式的测试响应"
     )
-    print("ChatGPT Response:", chatgpt_response)
+    logging.info("ChatGPT Response:", chatgpt_response)
 
     # 测试Deepseek模型
     deepseek_response = client.call_api(
@@ -157,7 +159,7 @@ if __name__ == '__main__':
         temperature=0.8,
         top_p=0.9
     )
-    print("Deepseek Response:", deepseek_response)
+    logging.info("Deepseek Response:", deepseek_response)
 
     # 测试Qianwen模型
     qianwen_response = client.call_api(
@@ -165,4 +167,4 @@ if __name__ == '__main__':
         system_prompt="你是一个聊天机器人",
         user_prompt="你好"
     )
-    print("Qianwen Response:", qianwen_response)
+    logging.info("Qianwen Response:", qianwen_response)

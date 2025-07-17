@@ -1,4 +1,7 @@
+import logging
 from seatable_api import Base
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 class SeaTableClient:
     def __init__(self, api_token: str, table_name: str, server_url: str = 'https://seatable.vemic.com/'):
@@ -71,7 +74,7 @@ class SeaTableClient:
         """
         rows = self.get_all_rows()
         for row in rows:
-            print(row)
+            logging.info(row)
 
 # 示例用法
 if __name__ == '__main__':
@@ -88,5 +91,5 @@ if __name__ == '__main__':
 
     # 获取多列
     multi_col_data = client.get_column_values(['问题', '相似问题'])
-    print("多列 column9 和 column3 内容：")
-    print(multi_col_data)
+    logging.info("多列 column9 和 column3 内容：")
+    logging.info(multi_col_data)

@@ -1,4 +1,7 @@
+import logging
 import pandas as pd
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def calculate_recall(df, column_names):
     """计算指定列的召回率"""
@@ -33,6 +36,6 @@ if __name__=="__main__":
     results = calculate_recall(df, target_columns)
 
     # 输出结果
-    print("召回率统计结果：")
+    logging.info("召回率统计结果：")
     for col, rate in results.items():
-        print(f"- {col}: {rate}")
+        logging.info(f"- {col}: {rate}")

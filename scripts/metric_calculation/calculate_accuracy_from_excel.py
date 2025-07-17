@@ -1,5 +1,6 @@
 import re
 import json
+import logging
 import jieba
 # import spacy
 import sys
@@ -17,6 +18,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts.utils.get_seatable_content import SeaTableClient  # 读取客户端
 from scripts.utils.write_seatable_content import InputSeaTableClient  # 写入客户端
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 #========== ✅ 获取文本 ==========
 def get_results_response(response, model="deepseek"):
@@ -29,7 +31,7 @@ def get_results_response(response, model="deepseek"):
             text = response['data']['result']
             json_match = re.search(r'```json\n(.*?)\n```', text, re.DOTALL)
             if not json_match:
-                print("未找到 JSON 格式内容。")
+                logging.info("未找到 JSON 格式内容。")
                 return []
             json_str = json_match.group(1)
             json_str = re.sub(r",\s*([\]}])", r"\1", json_str)  # 移除尾逗号
@@ -41,7 +43,7 @@ def get_results_response(response, model="deepseek"):
             # ✅ 第一步：提取 JSON 块（最稳妥）
             json_match = re.search(r'```json\s*(.*?)\s*```', content, re.DOTALL)
             if not json_match:
-                print("❌ 未找到 JSON 代码块")
+                logging.info("❌ 未找到 JSON 代码块")
                 return []
 
             json_str = json_match.group(1).strip()
@@ -62,7 +64,7 @@ def get_results_response(response, model="deepseek"):
             raise ValueError(f"未知的模型类型: {model}")
 
     except Exception as e:
-        print(f"[错误] 提取 JSON 时出错: {e}")
+        logging.info(f"[错误] 提取 JSON 时出错: {e}")
         return None
 
 
@@ -88,7 +90,7 @@ def get_model_accuracy(
 
         bleu = sentence_bleu([ref_tokens], gen_tokens)
     except Exception as e:
-        print(f"[BLEU计算失败] ref={reference}, gen={generated}, error: {e}")
+        logging.info(f"[BLEU计算失败] ref={reference}, gen={generated}, error: {e}")
         bleu = 0.0
 
     try:
@@ -96,7 +98,7 @@ def get_model_accuracy(
         emb_gen = model.encode(generated)
         cos_sim = float(np.dot(emb_ref, emb_gen) / (np.linalg.norm(emb_ref) * np.linalg.norm(emb_gen)))
     except Exception as e:
-        print(f"[相似度计算失败] ref={reference}, gen={generated}, error: {e}")
+        logging.info(f"[相似度计算失败] ref={reference}, gen={generated}, error: {e}")
         cos_sim = 0.0
 
     return {
@@ -216,15 +218,15 @@ def evaluate_seatable(
     # 创建写入客户端（使用同一张表）
     write_client = InputSeaTableClient(api_token=api_token, table_name=table_name, server_url=server_url)
 
-    print(f"✅ 从SeaTable表 {table_name} 读取数据...")
+    logging.info(f"✅ 从SeaTable表 {table_name} 读取数据...")
     # 获取所有行数据（包含行ID）
     all_rows = read_client.get_all_rows()
 
     if not all_rows:
-        print(f"⚠️ 表 {table_name} 中没有找到数据")
+        logging.info(f"⚠️ 表 {table_name} 中没有找到数据")
         return
 
-    print(f"📊 共读取到 {len(all_rows)} 条记录")
+    logging.info(f"📊 共读取到 {len(all_rows)} 条记录")
 
     # 确保评估结果列存在
     if mode == "similarity":
@@ -251,7 +253,7 @@ def evaluate_seatable(
         if not query or not generated or not reference:
             continue
 
-        print(f"\n📌 正在处理第 {index + 1}/{len(all_rows)} 行，查询问题是：{query}")
+        logging.info(f"\n📌 正在处理第 {index + 1}/{len(all_rows)} 行，查询问题是：{query}")
 
         update_data = {}  # 要更新的字段
 
@@ -290,11 +292,11 @@ def evaluate_seatable(
         # 更新行数据
         try:
             write_client.update_row(row_id, update_data)
-            print(f"✅ 成功更新行 {index + 1}: {update_data}")
+            logging.info(f"✅ 成功更新行 {index + 1}: {update_data}")
         except Exception as e:
-            print(f"❌ 更新行 {index + 1} 失败: {str(e)}")
+            logging.info(f"❌ 更新行 {index + 1} 失败: {str(e)}")
 
-    print(f"\n✅ 评估完成，所有结果已更新至原表 {table_name}")
+    logging.info(f"\n✅ 评估完成，所有结果已更新至原表 {table_name}")
 
 
 # ========== ✅ 脚本入口 ==========

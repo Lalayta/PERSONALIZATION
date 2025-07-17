@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 import os
 import json
+import logging
 import sys
 import random
 import pandas as pd
@@ -16,6 +17,8 @@ from utils.get_results_response import get_results_response
 from utils.write_seatable_content import InputSeaTableClient
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # ✅ 固定标签池
 candidate_tags = [
@@ -74,20 +77,20 @@ def generate_table_data_QA_by_model(filepath):
                 user_prompt=user_prompt
             )
 
-            print(f"\n=== 第 {idx+1} 行 API 响应 ===")
+            logging.info(f"\n=== 第 {idx+1} 行 API 响应 ===")
             if response:
-                print(json.dumps(response, ensure_ascii=False)[:300])
+                logging.info(json.dumps(response, ensure_ascii=False)[:300])
             else:
-                print("响应为空")
-            print("================================\n")
+                logging.info("响应为空")
+            logging.info("================================\n")
 
             result = get_results_response(response, "chatgpt")
             if result:
                 all_results.extend(result)
         except Exception as e:
-            print(f"[⚠️警告] 第 {idx+1} 行处理失败: {str(e)}")
+            logging.info(f"[⚠️警告] 第 {idx+1} 行处理失败: {str(e)}")
 
-    print(f"✅ 共生成 QA 对数：{len(all_results)}")
+    logging.info(f"✅ 共生成 QA 对数：{len(all_results)}")
     return all_results
 
 def output_table_data_QA(filepath, output_filepath, data):
@@ -108,7 +111,7 @@ def output_table_data_QA(filepath, output_filepath, data):
         pass
 
     df.to_excel(output_filepath, index=False)
-    print(f"📄 生成内容已保存到文件：{output_filepath}")
+    logging.info(f"📄 生成内容已保存到文件：{output_filepath}")
 
 def output_table_data_QA_to_seatable(filepath, data, seatable_config):
     client = InputSeaTableClient(
@@ -129,11 +132,11 @@ def output_table_data_QA_to_seatable(filepath, data, seatable_config):
     if rows:
         try:
             client.append_rows(rows)
-            print(f"✅ 成功写入 {len(rows)} 条数据到 SeaTable 表 {seatable_config['table_name']}")
+            logging.info(f"✅ 成功写入 {len(rows)} 条数据到 SeaTable 表 {seatable_config['table_name']}")
         except Exception as e:
-            print(f"❌ 写入 SeaTable 失败: {str(e)}")
+            logging.info(f"❌ 写入 SeaTable 失败: {str(e)}")
     else:
-        print("⚠️ 没有需要写入的数据")
+        logging.info("⚠️ 没有需要写入的数据")
 
 if __name__ == '__main__':
     input_file = r"D:\project\knowledgerestesting_lgl\output\表格\小数据测试.xlsx"
@@ -144,11 +147,11 @@ if __name__ == '__main__':
     }
 
     if os.path.isfile(input_file) and input_file.endswith((".pdf", ".docx", ".doc", ".xlsx")):
-        print(f"🚀 开始处理文件：{input_file}")
+        logging.info(f"🚀 开始处理文件：{input_file}")
         data = generate_table_data_QA_by_model(input_file)
         if data:
             output_table_data_QA_to_seatable(input_file, data, seatable_config)
         else:
-            print("❌ 未生成有效数据，终止。")
+            logging.info("❌ 未生成有效数据，终止。")
     else:
-        print("❗请输入正确的 PDF/DOCX/DOC/XLSX 文件路径。")
+        logging.info("❗请输入正确的 PDF/DOCX/DOC/XLSX 文件路径。")

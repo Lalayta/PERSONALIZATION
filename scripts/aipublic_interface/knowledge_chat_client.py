@@ -1,8 +1,11 @@
 import os
 import json
+import logging
 import requests
 from urllib3.exceptions import InsecureRequestWarning
 from .get_session import SessionManager
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 忽略 SSL 警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -39,7 +42,7 @@ class KnowledgeChatClient:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except Exception as e:
-            print(f"[错误] 加载配置失败: {e}")
+            logging.info(f"[错误] 加载配置失败: {e}")
             return {}
 
     def chat(self, query: str, prompt: str, knowledge_base_id: int, model: int = 1, recall_count: int = 5) -> dict:
@@ -70,18 +73,18 @@ class KnowledgeChatClient:
 
             result = response.json()
             if result.get("success"):
-                print(f"[成功] {result.get('data', {}).get('result', '')}")
+                logging.info(f"[成功] {result.get('data', {}).get('result', '')}")
                 return result
             else:
                 error_msg = result.get("message", "Unknown API error")
-                print(f"[API错误] {error_msg}")
+                logging.info(f"[API错误] {error_msg}")
                 return {}
 
         except requests.RequestException as e:
-            print(f"[请求错误] 调用问答接口失败: {str(e)}")
+            logging.info(f"[请求错误] 调用问答接口失败: {str(e)}")
             return {}
         except json.JSONDecodeError:
-            print(f"[响应错误] 无效的JSON响应: {response.text[:200]}")
+            logging.info(f"[响应错误] 无效的JSON响应: {response.text[:200]}")
             return {}
 
 
@@ -99,4 +102,4 @@ if __name__ == "__main__":
     )
     result = client.chat(query=query, prompt=PROMPT, knowledge_base_id=80125)
 
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    logging.info(json.dumps(result, indent=2, ensure_ascii=False))
