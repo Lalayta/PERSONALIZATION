@@ -1,7 +1,10 @@
 import os
 import json
+import logging
 import requests
 from urllib3.exceptions import InsecureRequestWarning
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 忽略 SSL 证书警告（仅用于测试环境）
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -56,13 +59,13 @@ class SessionManager:
             with open(config_path, 'r', encoding='utf-8') as f:
                 return json.load(f)
         except Exception as e:
-            print(f"[错误] 加载配置文件失败: {e}")
+            logging.info(f"[错误] 加载配置文件失败: {e}")
             return {}
 
     def get_session_id(self, user_name: str) -> str:
         """获取 SESSION_ID 用于后续认证"""
         login_url = f"{self.base_url}/auth/login"
-        print(f"{login_url}")
+        logging.info(f"{login_url}")
         params = {"userName": user_name}
 
         # 设置Content-Type
@@ -77,14 +80,14 @@ class SessionManager:
             session_id = res_data.get("data")
 
             if session_id:
-                print(f"[成功] 登录用户 {user_name} 成功，SESSION_ID: {session_id}")
+                logging.info(f"[成功] 登录用户 {user_name} 成功，SESSION_ID: {session_id}")
                 return session_id
             else:
-                print(f"[警告] 登录成功但未获取到 SESSION_ID：{res_data}")
+                logging.info(f"[警告] 登录成功但未获取到 SESSION_ID：{res_data}")
                 return ""
 
         except requests.RequestException as e:
-            print(f"[错误] 登录失败: {e}")
+            logging.info(f"[错误] 登录失败: {e}")
             return ""
 
 
@@ -92,4 +95,4 @@ if __name__ == "__main__":
     user_name = "zhuli1001"
     session_manager = SessionManager()
     session_id = session_manager.get_session_id(user_name)
-    print(session_id)
+    logging.info(session_id)

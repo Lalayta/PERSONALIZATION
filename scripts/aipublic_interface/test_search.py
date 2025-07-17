@@ -1,5 +1,6 @@
 import sys
 import json
+import logging
 import datetime
 import pandas as pd
 import argparse
@@ -17,6 +18,8 @@ from urllib3.exceptions import InsecureRequestWarning
 from utils.write_seatable_content import InputSeaTableClient
 from utils.get_seatable_content import SeaTableClient
 import time
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 禁用SSL警告
 requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
@@ -70,7 +73,7 @@ def main(config):
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 无法获取 SESSION_ID，程序终止")
+        logging.info("[错误] 无法获取 SESSION_ID，程序终止")
         return
 
     # 设置会话
@@ -110,7 +113,7 @@ def main(config):
     column_names = [col['name'] for col in columns]
 
     if recall_column not in column_names:
-        print(f"添加新列: {recall_column}")
+        logging.info(f"添加新列: {recall_column}")
         write_client.add_column(recall_column, "long-text")
 
     # 准备写入的数据
@@ -122,7 +125,7 @@ def main(config):
         # 使用第一个列作为问题（可以根据需要调整）
         original_question = row[source_columns[0]] if source_columns and len(source_columns) > 0 else ""
 
-        print(f"正在处理行[{idx + 1}/{len(querys)}]: {original_question[:30]}...")
+        logging.info(f"正在处理行[{idx + 1}/{len(querys)}]: {original_question[:30]}...")
 
         max_retries = 3
         for attempt in range(max_retries):
@@ -139,16 +142,16 @@ def main(config):
             except requests.exceptions.SSLError as e:
                 if attempt < max_retries - 1:
                     retry_delay = 2 ** attempt
-                    print(f"[SSL错误] 重试 {attempt + 1}/{max_retries} ({retry_delay}秒后): {str(e)}")
+                    logging.info(f"[SSL错误] 重试 {attempt + 1}/{max_retries} ({retry_delay}秒后): {str(e)}")
                     time.sleep(retry_delay)
                 else:
-                    print(f"[严重错误] SSL重试失败: {str(e)}")
+                    logging.info(f"[严重错误] SSL重试失败: {str(e)}")
                     output_records.append({
                         "_id": row_id,
                         recall_column: f"SSL_ERROR: {str(e)}",
                     })
             except Exception as e:
-                print(f"[请求错误] 查询失败: {str(e)}")
+                logging.info(f"[请求错误] 查询失败: {str(e)}")
                 output_records.append({
                     "_id": row_id,
                     recall_column: f"ERROR: {str(e)}",
@@ -163,15 +166,15 @@ def main(config):
                 update_data={recall_column: record[recall_column]}
             )
 
-        print(f"[完成] 已更新 {len(output_records)} 条记录到表: {table_name}")
+        logging.info(f"[完成] 已更新 {len(output_records)} 条记录到表: {table_name}")
 
     except Exception as e:
-        print(f"[严重错误] 更新SeaTable失败: {str(e)}")
+        logging.info(f"[严重错误] 更新SeaTable失败: {str(e)}")
         output_df = pd.DataFrame(output_records)
         timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
         output_file = Path.cwd() / f"{table_name}_召回_{timestamp}.xlsx"
         output_df.to_excel(output_file, index=False)
-        print(f"[回退] 查询结果已写入Excel文件: {output_file}")
+        logging.info(f"[回退] 查询结果已写入Excel文件: {output_file}")
 
 
 if __name__ == "__main__":

@@ -5,16 +5,19 @@
 
 import os
 import re
+import logging
 from pathlib import Path
 from typing import Dict, List, Union
 from dataclasses import dataclass
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 try:
     from docx import Document
     from docx.opc.constants import RELATIONSHIP_TYPE as RT
     import pdfplumber
 except ImportError:
-    print("请先安装依赖：pip install python-docx pdfplumber")
+    logging.info("请先安装依赖：pip install python-docx pdfplumber")
     exit()
 
 @dataclass
@@ -50,7 +53,7 @@ class DocumentReader:
         except Exception as e:
             if self.raise_errors:
                 raise
-            print(f"解析失败：{str(e)}")
+            logging.info(f"解析失败：{str(e)}")
             return DocumentContent([], [], [], [])
 
     def _read_docx(self, path: Path) -> DocumentContent:
@@ -156,12 +159,12 @@ if __name__ == "__main__":
     
     # 读取Word文档
     docx_content = reader.read("example.docx")
-    print(f"Word文档解析结果：{len(docx_content.text)}段文本，{len(docx_content.tables)}个表格")
+    logging.info(f"Word文档解析结果：{len(docx_content.text)}段文本，{len(docx_content.tables)}个表格")
     
     # 读取PDF文档
     pdf_content = reader.read("sample.pdf")
-    print(f"PDF文档包含链接：{[link['url'] for link in pdf_content.links[:2]]}")
+    logging.info(f"PDF文档包含链接：{[link['url'] for link in pdf_content.links[:2]]}")
     
     # 读取Markdown
     md_content = reader.read("README.md")
-    print(f"Markdown文档图片：{[img['alt'] for img in md_content.images]}")
+    logging.info(f"Markdown文档图片：{[img['alt'] for img in md_content.images]}")

@@ -1,4 +1,5 @@
 import os
+import logging
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -10,6 +11,7 @@ import matplotlib.font_manager as fm
 from scripts.utils.get_seatable_content import SeaTableClient
 from scripts.utils.write_seatable_content import InputSeaTableClient
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 设置支持中文的字体
 def set_chinese_font():
@@ -43,21 +45,21 @@ def analyze_seatable_data(
     # 创建写入客户端
     write_client = InputSeaTableClient(api_token=api_token, table_name=table_name, server_url=server_url)
 
-    print(f"✅ 从SeaTable表 {table_name} 读取数据...")
+    logging.info(f"✅ 从SeaTable表 {table_name} 读取数据...")
     # 获取所有行数据
     all_rows = read_client.get_all_rows()
 
     if not all_rows:
-        print(f"⚠️ 表 {table_name} 中没有找到数据")
+        logging.info(f"⚠️ 表 {table_name} 中没有找到数据")
         return
 
-    print(f"📊 共读取到 {len(all_rows)} 条记录")
+    logging.info(f"📊 共读取到 {len(all_rows)} 条记录")
 
     # 打印实际列名
     if all_rows:
-        print("表中实际存在的列名:")
+        logging.info("表中实际存在的列名:")
         for col_name in all_rows[0].keys():
-            print(f"- {col_name}")
+            logging.info(f"- {col_name}")
 
     # 转换为DataFrame便于分析
     df = pd.DataFrame(all_rows)
@@ -72,12 +74,12 @@ def analyze_seatable_data(
     cosine_col = next((col for col in df.columns if "余弦" in col and "相似度" in col), None)
     bleu_col = next((col for col in df.columns if "BLEU" in col and "分数" in col), None)
 
-    print("\n🔍 列名匹配结果:")
-    print(f"生成正确列: {gen_correct_col or '未找到'}")
-    print(f"top1准确性列: {top1_col or '未找到'}")
-    print(f"召回内容准确性列: {recall_col or '未找到'}")
-    print(f"余弦相似度列: {cosine_col or '未找到'}")
-    print(f"BLEU分数列: {bleu_col or '未找到'}")
+    logging.info("\n🔍 列名匹配结果:")
+    logging.info(f"生成正确列: {gen_correct_col or '未找到'}")
+    logging.info(f"top1准确性列: {top1_col or '未找到'}")
+    logging.info(f"召回内容准确性列: {recall_col or '未找到'}")
+    logging.info(f"余弦相似度列: {cosine_col or '未找到'}")
+    logging.info(f"BLEU分数列: {bleu_col or '未找到'}")
 
     # 定义要处理的列
     accuracy_columns = [
@@ -94,11 +96,11 @@ def analyze_seatable_data(
             # 计算1的比率
             accuracy = df[col].mean()
             summary_results[metric] = round(accuracy, 4)
-            print(f"📈 {metric}: {summary_results[metric]}")
+            logging.info(f"📈 {metric}: {summary_results[metric]}")
         elif col:
-            print(f"⚠️ 列 '{col}' 不存在于数据表中")
+            logging.info(f"⚠️ 列 '{col}' 不存在于数据表中")
         else:
-            print(f"⚠️ 未找到匹配列，无法计算 {metric}")
+            logging.info(f"⚠️ 未找到匹配列，无法计算 {metric}")
 
     # 2. 绘制分布图
     dist_images = {}
@@ -118,9 +120,9 @@ def analyze_seatable_data(
         buf.seek(0)
         dist_images["余弦相似度分布图"] = buf
         plt.close()
-        print("✅ 成功创建余弦相似度分布图")
+        logging.info("✅ 成功创建余弦相似度分布图")
     else:
-        print("⚠️ 余弦相似度相关列不存在，无法绘制分布图")
+        logging.info("⚠️ 余弦相似度相关列不存在，无法绘制分布图")
 
     # BLEU分数分布
     if bleu_col and bleu_col in df.columns:
@@ -137,12 +139,12 @@ def analyze_seatable_data(
         buf.seek(0)
         dist_images["BLEU分布图"] = buf
         plt.close()
-        print("✅ 成功创建BLEU分布图")
+        logging.info("✅ 成功创建BLEU分布图")
     else:
-        print("⚠️ BLEU分数相关列不存在，无法绘制分布图")
+        logging.info("⚠️ BLEU分数相关列不存在，无法绘制分布图")
 
     # 3. 创建新的行存储分析结果
-    print("\n🔄 创建新的行存储分析结果...")
+    logging.info("\n🔄 创建新的行存储分析结果...")
 
     # 确保数值列存在
     columns_to_ensure = {}
@@ -162,21 +164,21 @@ def analyze_seatable_data(
 
             # 添加到新行数据
             summary_results[col_name] = [data_uri]
-            print(f"✅ 成功创建图片数据URI: {col_name}")
+            logging.info(f"✅ 成功创建图片数据URI: {col_name}")
         except Exception as e:
-            print(f"❌ 处理图片失败: {str(e)}")
+            logging.info(f"❌ 处理图片失败: {str(e)}")
 
     # 添加新行到SeaTable
     if summary_results:
         try:
             write_client.append_row(summary_results)
-            print(f"✅ 成功添加统计结果行: {summary_results}")
+            logging.info(f"✅ 成功添加统计结果行: {summary_results}")
         except Exception as e:
-            print(f"❌ 添加统计结果行失败: {str(e)}")
+            logging.info(f"❌ 添加统计结果行失败: {str(e)}")
     else:
-        print("⚠️ 无有效分析结果，跳过添加新行")
+        logging.info("⚠️ 无有效分析结果，跳过添加新行")
 
-    print(f"\n✅ 分析完成，统计结果已添加到表 {table_name}")
+    logging.info(f"\n✅ 分析完成，统计结果已添加到表 {table_name}")
 
 
 if __name__ == "__main__":

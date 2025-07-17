@@ -1,4 +1,5 @@
 import requests
+import logging
 from seatable_api import Base
 from seatable_api.constants import ColumnTypes
 from typing import List, Dict, Union
@@ -6,6 +7,7 @@ import urllib3
 import time
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 class InputSeaTableClient:
     def __init__(self, api_token: str, table_name: str, server_url: str = 'https://seatable.vemic.com/'):
@@ -33,7 +35,7 @@ class InputSeaTableClient:
 
         # 如果表不存在则创建
         if self.table_name not in table_names:
-            print(f"表格 [{self.table_name}] 不存在，正在创建...")
+            logging.info(f"表格 [{self.table_name}] 不存在，正在创建...")
             self.base.add_table(self.table_name)
             return True
         return False
@@ -56,7 +58,7 @@ class InputSeaTableClient:
         # 创建缺失列
         for col_name, col_type in columns.items():
             if col_name not in existing_column_names:
-                print(f"列 [{col_name}] 不存在，正在添加({col_type})...")
+                logging.info(f"列 [{col_name}] 不存在，正在添加({col_type})...")
                 self.add_column(col_name, col_type)
 
     def add_column(self, col_name: str, col_type: str):
@@ -96,10 +98,10 @@ class InputSeaTableClient:
                 self.base.insert_column(self.table_name, col_name, ColumnTypes.IMAGE)
             else:  # 默认为文本类型
                 self.base.insert_column(self.table_name, col_name, ColumnTypes.TEXT)
-            print(f"✅ 列 [{col_name}]({col_type}) 创建成功")
+            logging.info(f"✅ 列 [{col_name}]({col_type}) 创建成功")
             return True
         except Exception as e:
-            print(f"❌ SeaTable API创建列失败: {str(e)}，尝试直接API创建...")
+            logging.info(f"❌ SeaTable API创建列失败: {str(e)}，尝试直接API创建...")
             return self.add_column_via_api(col_name, api_col_type)
 
     def add_column_via_api(self, col_name: str, col_type: str, max_retries=3):
@@ -118,27 +120,27 @@ class InputSeaTableClient:
                     "column_type": col_type
                 }
 
-                print(f"尝试 #{attempt + 1}: 创建列 {col_name} ({col_type})")
+                logging.info(f"尝试 #{attempt + 1}: 创建列 {col_name} ({col_type})")
                 response = requests.post(url, headers=headers, json=json_data, verify=False)
 
                 if response.status_code == 201:
-                    print(f"✅ 使用API成功创建列 [{col_name}]({col_type})")
+                    logging.info(f"✅ 使用API成功创建列 [{col_name}]({col_type})")
                     return True
                 elif response.status_code == 404:
                     # 尝试备用API路径
                     return self.try_alternative_api(col_name, col_type)
                 else:
                     error_msg = f"API返回错误: {response.status_code}, {response.text[:200]}"
-                    print(f"❌ {error_msg}")
+                    logging.info(f"❌ {error_msg}")
                     raise Exception(error_msg)
             except Exception as e:
-                print(f"❌ API创建列失败: {str(e)}")
+                logging.info(f"❌ API创建列失败: {str(e)}")
                 if attempt < max_retries - 1:
                     wait_time = 2 ** attempt  # 指数退避
-                    print(f"等待 {wait_time} 秒后重试...")
+                    logging.info(f"等待 {wait_time} 秒后重试...")
                     time.sleep(wait_time)
                 else:
-                    print(f"❌ 创建列失败，已达最大重试次数")
+                    logging.info(f"❌ 创建列失败，已达最大重试次数")
                     return False
         return False
     def append_row(self, row_data: Dict[str, str]):
@@ -167,18 +169,18 @@ class InputSeaTableClient:
                 "column_type": col_type
             }
 
-            print(f"尝试备用API路径: {url}")
+            logging.info(f"尝试备用API路径: {url}")
             response = requests.post(url, headers=headers, json=json_data, verify=False)
 
             if response.status_code == 201:
-                print(f"✅ 使用备用API成功创建列 [{col_name}]({col_type})")
+                logging.info(f"✅ 使用备用API成功创建列 [{col_name}]({col_type})")
                 return True
             else:
                 error_msg = f"备用API返回错误: {response.status_code}, {response.text[:200]}"
-                print(f"❌ {error_msg}")
+                logging.info(f"❌ {error_msg}")
                 raise Exception(error_msg)
         except Exception as e:
-            print(f"❌ 备用API创建列失败: {str(e)}")
+            logging.info(f"❌ 备用API创建列失败: {str(e)}")
             return False
 
     def append_rows(self, rows_data: List[Dict[str, str]]):
@@ -252,7 +254,7 @@ class InputSeaTableClient:
         """打印所有行数据"""
         rows = self.get_all_rows()
         for idx, row in enumerate(rows):
-            print(f"行 {idx + 1}: {row}")
+            logging.info(f"行 {idx + 1}: {row}")
 
 
     def get_column_names(self):
@@ -288,17 +290,17 @@ if __name__ == '__main__':
     ]
 
     # 添加单行数据（自动创建缺失列）
-    print("\n添加单行数据:")
+    logging.info("\n添加单行数据:")
     client.append_row(test_data[0])
 
     # 批量添加行数据（自动创建缺失列）
-    print("\n批量添加行数据:")
+    logging.info("\n批量添加行数据:")
     client.append_rows(test_data)
 
     # 更新行数据（自动创建缺失列）
-    print("\n更新行数据:")
+    logging.info("\n更新行数据:")
     rows = client.get_all_rows()
 
     # 显示结果
-    print("\n当前表格内容:")
+    logging.info("\n当前表格内容:")
     client.print_rows()

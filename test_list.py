@@ -1,6 +1,7 @@
 import os
 import sys
 import re
+import logging
 import json
 import pandas as pd
 from datetime import datetime
@@ -9,6 +10,8 @@ from scripts.utils.write_seatable_content import InputSeaTableClient
 from scripts.utils.get_aigc_api import AIGCClient
 from scripts.aipublic_interface.knowledge_list_client import KnowledgeListClient
 from scripts.aipublic_interface.get_session import SessionManager
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 系统提示词（用于 AI 评估）
 system_prompt = """
@@ -70,7 +73,7 @@ def evaluate_slices(full_data: dict) -> list:
         )
 
         if not response or "choices" not in response:
-            print(f"[警告] 第 {idx} 条切片评估失败，接口无有效返回")
+            logging.info(f"[警告] 第 {idx} 条切片评估失败，接口无有效返回")
             result = {
                 "raw_slice_item": raw_item_str,
                 "content": content,
@@ -81,7 +84,7 @@ def evaluate_slices(full_data: dict) -> list:
         else:
             try:
                 answer_text = response['choices'][0]['message']['content']
-                print(f"\n[Debug] 原始返回内容第 {idx} 条:\n{answer_text}\n")
+                logging.info(f"\n[Debug] 原始返回内容第 {idx} 条:\n{answer_text}\n")
 
                 # 清理特殊字符并提取 JSON
                 answer_text = answer_text.replace("“", '"').replace("”", '"').replace("：", ':')
@@ -99,7 +102,7 @@ def evaluate_slices(full_data: dict) -> list:
                     raise ValueError("无法提取有效JSON")
 
             except Exception as e:
-                print(f"[错误] 第 {idx} 条切片JSON解析失败: {e}")
+                logging.info(f"[错误] 第 {idx} 条切片JSON解析失败: {e}")
                 result_dict = {
                     "语义连贯": None,
                     "语义完整": None,
@@ -131,7 +134,7 @@ def export_to_excel(evaluated_results: list, output_dir: str):
     df = df[["raw_slice_item", "content", "语义连贯", "语义完整", "重叠度合适"]]  # 修改列顺序
 
     df.to_excel(output_path, index=False)
-    print(f"[完成] 评估结果已保存到 {output_path}")
+    logging.info(f"[完成] 评估结果已保存到 {output_path}")
 
 
 def upload_to_seatable(evaluated_results: list):
@@ -172,7 +175,7 @@ def upload_to_seatable(evaluated_results: list):
     client.ensure_columns_exist(expected_columns)
     client.append_rows(rows_data)
 
-    print(f"[完成] 成功上传 {len(rows_data)} 条评估结果到 SeaTable 表 [{table_name}]")
+    logging.info(f"[完成] 成功上传 {len(rows_data)} 条评估结果到 SeaTable 表 [{table_name}]")
 
 
 if __name__ == "__main__":
@@ -185,7 +188,7 @@ if __name__ == "__main__":
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 无法获取 SESSION_ID，终止测试")
+        logging.info("[错误] 无法获取 SESSION_ID，终止测试")
         exit(1)
 
     session.headers["Cookie"] = f"SESSION_ID={session_id}"
@@ -199,23 +202,23 @@ if __name__ == "__main__":
     while True:
         result = client.list_knowledge(knowledge_base_id=knowledge_base_id, page_no=page_no, page_size=page_size)
         if not result:
-            print(f"[警告] 第 {page_no} 页查询失败或无数据，停止获取")
+            logging.info(f"[警告] 第 {page_no} 页查询失败或无数据，停止获取")
             break
 
         items = result.get("data", {}).get("items", [])
         total_item = result.get("data", {}).get("totalItem", 0)
-        print(f"[Info] 第 {page_no} 页获取到 {len(items)} 条数据，共 {total_item} 条")
+        logging.info(f"[Info] 第 {page_no} 页获取到 {len(items)} 条数据，共 {total_item} 条")
 
         all_slice_data.extend(items)
 
         if len(all_slice_data) >= total_item:
-            print(f"[完成] 已获取全部 {total_item} 条数据")
+            logging.info(f"[完成] 已获取全部 {total_item} 条数据")
             break
 
         page_no += 1
 
     if not all_slice_data:
-        print("[警告] 未提取到任何切片内容，请检查接口返回结果")
+        logging.info("[警告] 未提取到任何切片内容，请检查接口返回结果")
     else:
         # 构造每条切片对应的完整响应
         full_responses = []
@@ -241,14 +244,14 @@ if __name__ == "__main__":
         for idx, single_response in enumerate(full_responses, 1):
             current_item = single_response.get("data", {}).get("items", [{}])[0]
             item_id = current_item.get("id", "unknown")
-            print(f"\n[Info] 正在评估第 {idx} 条切片 (ID={item_id}) ...")
+            logging.info(f"\n[Info] 正在评估第 {idx} 条切片 (ID={item_id}) ...")
             results = evaluate_slices(single_response)
             evaluated_results.extend(results)
 
         # 导出到 seatable
         # export_to_excel(evaluated_results, output_dir=r"D:\\project\\knowledgerestesting_v7\\output\\IIII")
         if not all_slice_data:
-            print("[警告] 未提取到任何切片内容，请检查接口返回结果")
+            logging.info("[警告] 未提取到任何切片内容，请检查接口返回结果")
         else:
             # export_to_excel(evaluated_results, output_dir=r"D:\\project\\knowledgerestesting_v7\\output\\IIII")
 

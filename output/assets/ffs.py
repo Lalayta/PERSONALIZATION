@@ -1,9 +1,11 @@
 import httpx
+import logging
 import pickle
 import numpy as np
 import cv2
 import os
 
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 def formatSize(bytes):
     try:
@@ -11,7 +13,7 @@ def formatSize(bytes):
         kb = float(bytes / 1024)
         return"%.2f" % (kb)
     except:
-        print("传入的字节格式不对")
+        logging.info("传入的字节格式不对")
         return 0
 
 def getimageSize(path):
@@ -19,7 +21,7 @@ def getimageSize(path):
         size = os.path.getsize(path)
         return formatSize(size)
     except Exception as err:
-        print(err)
+        logging.info(err)
 
 def array_2_bytes(im):
     """numpy array转bytes
@@ -102,16 +104,16 @@ class FfsClient(object):
      
                     res=self.client.post("", data=data, timeout=30,files={"file": value})
                     if res.status_code!=200:
-                        print(f"Key:{key} data retry error,post failed-"+str(res.status_code))
+                        logging.info(f"Key:{key} data retry error,post failed-"+str(res.status_code))
                     else:
-                        print(f"Key:{key} data retry write success")
+                        logging.info(f"Key:{key} data retry write success")
                 else:
-                    print(f"Key:{key} data write success")
+                    logging.info(f"Key:{key} data write success")
             else:
-                print(f"Key:{key} data write success")
+                logging.info(f"Key:{key} data write success")
         except Exception as e:
-            print(e)
-            print(f"Key:{key} data write error,msg:"+str(e))
+            logging.info(e)
+            logging.info(f"Key:{key} data write error,msg:"+str(e))
 
     def write_prompt(self,key,value):
         """_summary_
@@ -130,17 +132,17 @@ class FfsClient(object):
             res=self.client.post("", data=data, timeout=30,files={"file": pickle.dumps(value)})
             if res.status_code!=200:
                 # print(f"Key:{key} data write error,post failed-"+str(res.status_code))
-                print(f"Key:{key} data write error,post failed-"+str(res.status_code))
+                logging.info(f"Key:{key} data write error,post failed-"+str(res.status_code))
                 res=self.client.post("", data=data, timeout=30,files={"file": pickle.dumps(value)})
                 if res.status_code!=200:
-                    print(f"Key:{key} data retry error,post failed-"+str(res.status_code))
+                    logging.info(f"Key:{key} data retry error,post failed-"+str(res.status_code))
                 else:
-                    print(f"Key:{key} data retry write success")
+                    logging.info(f"Key:{key} data retry write success")
             else:
-                print(f"Key:{key} data write success")
+                logging.info(f"Key:{key} data write success")
         except Exception as e:
-            print(e)
-            print(f"Key:{key} data write error,msg:"+str(e))
+            logging.info(e)
+            logging.info(f"Key:{key} data write error,msg:"+str(e))
         
     def write_base64(self,key,value):
         data = {
@@ -154,17 +156,17 @@ class FfsClient(object):
             res=self.client.post("", data=data, timeout=30,files={"file": value})
             if res.status_code!=200:
                 # print(f"Key:{key} data write error,post failed-"+str(res.status_code))
-                print(f"Key:{key} data write error,post failed-"+str(res.status_code))
+                logging.info(f"Key:{key} data write error,post failed-"+str(res.status_code))
                 res=self.client.post("", data=data, timeout=30,files={"file": value})
                 if res.status_code!=200:
-                    print(f"Key:{key} data retry error,post failed-"+str(res.status_code))
+                    logging.info(f"Key:{key} data retry error,post failed-"+str(res.status_code))
                 else:
-                    print(f"Key:{key} data retry write success")
+                    logging.info(f"Key:{key} data retry write success")
             else:
-                print(f"Key:{key} data write success")
+                logging.info(f"Key:{key} data write success")
         except Exception as e:
-            print(e)
-            print(f"Key:{key} data write error,msg:"+str(e))
+            logging.info(e)
+            logging.info(f"Key:{key} data write error,msg:"+str(e))
 
     def update(self,key,value):
         """_summary_

@@ -1,6 +1,7 @@
 import os
 import sys
 import re
+import logging
 import json
 import pandas as pd
 from datetime import datetime
@@ -24,6 +25,8 @@ from scripts.utils.write_seatable_content import InputSeaTableClient
 from scripts.utils.get_aigc_api import AIGCClient
 from scripts.aipublic_interface.knowledge_list_client import KnowledgeListClient
 from scripts.aipublic_interface.get_session import SessionManager
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 # 系统提示词（用于 AI 评估）
 system_prompt = """
@@ -94,7 +97,7 @@ def calculate_semantic_similarity(original_text, merged_text):
         similarity = cosine_similarity([orig_embedding], [merged_embedding])[0][0]
         return float(similarity)  # 转换为Python float
     except Exception as e:
-        print(f"[错误] 计算语义相似度失败: {str(e)}")
+        logging.info(f"[错误] 计算语义相似度失败: {str(e)}")
         return 0.0  # 返回默认值
 
 
@@ -180,7 +183,7 @@ def extract_pure_text(text: str) -> str:
 def read_reference_document(file_path: str) -> str:
     """读取原始文档内容并提取纯文本"""
     if not os.path.exists(file_path):
-        print(f"[错误] 文件不存在: {file_path}")
+        logging.info(f"[错误] 文件不存在: {file_path}")
         return ""
 
     file_ext = os.path.splitext(file_path)[1].lower()
@@ -284,7 +287,7 @@ def upload_comparison_to_seatable(comparison_result: dict, file_path: str):
 
     # 插入行
     client.append_rows([row_data])
-    print(f"[完成] 成功上传文档完整性评估结果到 SeaTable 表 [{table_name}]")
+    logging.info(f"[完成] 成功上传文档完整性评估结果到 SeaTable 表 [{table_name}]")
 
 # ======================= 原有函数保持不变 =======================
 
@@ -320,7 +323,7 @@ def evaluate_slices(full_data: dict) -> list:
         )
 
         if not response or "choices" not in response:
-            print(f"[警告] 第 {idx} 条切片评估失败，接口无有效返回")
+            logging.info(f"[警告] 第 {idx} 条切片评估失败，接口无有效返回")
             result = {
                 "raw_slice_item": raw_item_str,
                 "content": content,
@@ -331,7 +334,7 @@ def evaluate_slices(full_data: dict) -> list:
         else:
             try:
                 answer_text = response['choices'][0]['message']['content']
-                print(f"\n[Debug] 原始返回内容第 {idx} 条:\n{answer_text}\n")
+                logging.info(f"\n[Debug] 原始返回内容第 {idx} 条:\n{answer_text}\n")
 
                 # 清理特殊字符并提取 JSON
                 answer_text = answer_text.replace("“", '"').replace("”", '"').replace("：", ':')
@@ -349,7 +352,7 @@ def evaluate_slices(full_data: dict) -> list:
                     raise ValueError("无法提取有效JSON")
 
             except Exception as e:
-                print(f"[错误] 第 {idx} 条切片JSON解析失败: {e}")
+                logging.info(f"[错误] 第 {idx} 条切片JSON解析失败: {e}")
                 result_dict = {
                     "语义连贯": None,
                     "语义完整": None,
@@ -381,7 +384,7 @@ def export_to_excel(evaluated_results: list, output_dir: str):
     df = df[["raw_slice_item", "content", "语义连贯", "语义完整", "重叠度合适"]]  # 修改列顺序
 
     df.to_excel(output_path, index=False)
-    print(f"[完成] 评估结果已保存到 {output_path}")
+    logging.info(f"[完成] 评估结果已保存到 {output_path}")
 
 
 def upload_to_seatable(evaluated_results: list, file_path: str):
@@ -425,7 +428,7 @@ def upload_to_seatable(evaluated_results: list, file_path: str):
     client.ensure_columns_exist(expected_columns)
     client.append_rows(rows_data)
 
-    print(f"[完成] 成功上传 {len(rows_data)} 条评估结果到 SeaTable 表 [{table_name}]")
+    logging.info(f"[完成] 成功上传 {len(rows_data)} 条评估结果到 SeaTable 表 [{table_name}]")
 
 
 if __name__ == "__main__":
@@ -456,7 +459,7 @@ if __name__ == "__main__":
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 无法获取 SESSION_ID，终止测试")
+        logging.info("[错误] 无法获取 SESSION_ID，终止测试")
         exit(1)
 
     session.headers["Cookie"] = f"SESSION_ID={session_id}"
@@ -473,51 +476,51 @@ if __name__ == "__main__":
         result = None
         for attempt in range(max_retries):
             try:
-                print(f"[Info] 正在获取第 {page_no} 页数据 (尝试 {attempt + 1}/{max_retries})...")
+                logging.info(f"[Info] 正在获取第 {page_no} 页数据 (尝试 {attempt + 1}/{max_retries})...")
                 result = client.list_knowledge(knowledge_base_id=knowledge_base_id, page_no=page_no,
                                                page_size=page_size)
                 if result:
                     break  # 成功获取数据，跳出重试循环
             except requests.exceptions.SSLError as e:
-                print(f"[SSL错误] 第 {page_no} 页请求失败: {e}")
+                logging.info(f"[SSL错误] 第 {page_no} 页请求失败: {e}")
                 if attempt < max_retries - 1:
-                    print(f"[Info] {retry_delay}秒后重试...")
+                    logging.info(f"[Info] {retry_delay}秒后重试...")
                     time.sleep(retry_delay)
             except Exception as e:
-                print(f"[请求错误] 第 {page_no} 页请求失败: {e}")
+                logging.info(f"[请求错误] 第 {page_no} 页请求失败: {e}")
                 if attempt < max_retries - 1:
-                    print(f"[Info] {retry_delay}秒后重试...")
+                    logging.info(f"[Info] {retry_delay}秒后重试...")
                     time.sleep(retry_delay)
 
         if not result:
-            print(f"[错误] 第 {page_no} 页请求失败，已达到最大重试次数")
+            logging.info(f"[错误] 第 {page_no} 页请求失败，已达到最大重试次数")
             # 尝试降级处理 - 如果之前已获取部分数据，则继续处理
             if all_slice_data:
-                print(f"[警告] 使用已获取的 {len(all_slice_data)} 条数据继续处理")
+                logging.info(f"[警告] 使用已获取的 {len(all_slice_data)} 条数据继续处理")
                 break
             else:
-                print("[错误] 未获取到任何切片内容，终止测试")
+                logging.info("[错误] 未获取到任何切片内容，终止测试")
                 exit(1)
 
         items = result.get("data", {}).get("items", [])
         total_item = result.get("data", {}).get("totalItem", 0)
-        print(f"[Info] 第 {page_no} 页获取到 {len(items)} 条数据，共 {total_item} 条")
+        logging.info(f"[Info] 第 {page_no} 页获取到 {len(items)} 条数据，共 {total_item} 条")
 
         if not items:
-            print(f"[警告] 第 {page_no} 页无数据，停止获取")
+            logging.info(f"[警告] 第 {page_no} 页无数据，停止获取")
             break
 
         all_slice_data.extend(items)
 
         # 如果已获取全部数据或达到总条目数
         if len(all_slice_data) >= total_item or total_item == 0:
-            print(f"[完成] 已获取全部 {len(all_slice_data)} 条数据")
+            logging.info(f"[完成] 已获取全部 {len(all_slice_data)} 条数据")
             break
 
         page_no += 1
 
     if not all_slice_data:
-        print("[警告] 未提取到任何切片内容，请检查接口返回结果")
+        logging.info("[警告] 未提取到任何切片内容，请检查接口返回结果")
         exit(1)
 
     # 1. 切片质量评估
@@ -534,7 +537,7 @@ if __name__ == "__main__":
             }
         }
 
-        print(f"\n[Info] 正在评估第 {idx} 条切片 (ID={item.get('id', 'unknown')}) ...")
+        logging.info(f"\n[Info] 正在评估第 {idx} 条切片 (ID={item.get('id', 'unknown')}) ...")
         results = evaluate_slices(single_response)
         evaluated_results.extend(results)
 
@@ -542,27 +545,27 @@ if __name__ == "__main__":
     upload_to_seatable(evaluated_results, original_doc_path)
 
     # 2. 文档完整性比较
-    print("\n[Info] 开始文档完整性比较...")
+    logging.info("\n[Info] 开始文档完整性比较...")
 
     # 读取原始文档
-    print(f"[Info] 正在读取原始文档: {original_doc_path}")
+    logging.info(f"[Info] 正在读取原始文档: {original_doc_path}")
     original_text = read_reference_document(original_doc_path)
     if not original_text:
-        print("[错误] 无法读取原始文档内容")
+        logging.info("[错误] 无法读取原始文档内容")
     else:
-        print(f"[Info] 原始文档内容长度: {len(original_text)} 字符")
+        logging.info(f"[Info] 原始文档内容长度: {len(original_text)} 字符")
 
         # 比较原始文档与合并切片
         comparison_result = compare_original_with_slices(original_text, all_slice_data)
-        print(f"[Info] 文档完整性比较结果:")
-        print(f"  字符相似度: {comparison_result['char_similarity']:.2%}")
-        print(f"  语义相似度: {comparison_result['semantic_similarity']:.2%}")
-        print(f"  原始文档长度: {comparison_result['original_length']}")
-        print(f"  合并内容长度: {comparison_result['merged_length']}")
-        print(f"  缺失内容: {comparison_result['missing_text'] or '无'}")
-        print(f"  错误数量: {comparison_result['error_count']}")
+        logging.info(f"[Info] 文档完整性比较结果:")
+        logging.info(f"  字符相似度: {comparison_result['char_similarity']:.2%}")
+        logging.info(f"  语义相似度: {comparison_result['semantic_similarity']:.2%}")
+        logging.info(f"  原始文档长度: {comparison_result['original_length']}")
+        logging.info(f"  合并内容长度: {comparison_result['merged_length']}")
+        logging.info(f"  缺失内容: {comparison_result['missing_text'] or '无'}")
+        logging.info(f"  错误数量: {comparison_result['error_count']}")
 
         # 上传比较结果（添加文件路径参数）
         upload_comparison_to_seatable(comparison_result, original_doc_path)
 
-    print("\n[完成] 所有评估任务已完成")
+    logging.info("\n[完成] 所有评估任务已完成")

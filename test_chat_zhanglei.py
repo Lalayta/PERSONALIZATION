@@ -45,7 +45,7 @@ def main(config):
     session_id = session_manager.get_session_id(user_name)
 
     if not session_id:
-        print("[错误] 无法获取 SESSION_ID，程序终止")
+        logging.info("[错误] 无法获取 SESSION_ID，程序终止")
         return
 
     # 创建自定义会话

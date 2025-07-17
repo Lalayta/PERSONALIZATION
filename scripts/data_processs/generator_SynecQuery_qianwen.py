@@ -1,5 +1,6 @@
 import json
 import requests
+import logging
 import os
 import sys
 
@@ -11,6 +12,8 @@ from scripts.utils.get_seatable_content import SeaTableClient
 from scripts.utils.write_seatable_content import InputSeaTableClient
 from scripts.utils.get_aigc_api import AIGCClient
 from scripts.utils.get_results_response import get_results_response
+
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
 class SimilarQuestionGenerator:
     def __init__(self, api_token: str, server_url: str = 'https://seatable.vemic.com/',source_table: str="Table1", target_table: str="Table1_sim"):
@@ -32,7 +35,7 @@ class SimilarQuestionGenerator:
     
     def get_source_questions(self):
         """从智能客服表获取问题列表"""
-        print(f"从表格 {self.source_table} 获取问题数据...")
+        logging.info(f"从表格 {self.source_table} 获取问题数据...")
         rows = self.source_client.get_all_rows()
         return [row for row in rows if '问题' in row and row['问题']]
     
@@ -69,12 +72,12 @@ class SimilarQuestionGenerator:
     
     def prepare_target_table(self):
         """准备目标表格"""
-        print(f"准备目标表格 {self.target_table}...")
+        logging.info(f"准备目标表格 {self.target_table}...")
         
         # 删除已存在的目标表（如果存在）
         try:
             self.target_client.base.delete_table(self.target_table)
-            print(f"已删除已存在的表格 {self.target_table}")
+            logging.info(f"已删除已存在的表格 {self.target_table}")
         except:
             pass
         
@@ -92,7 +95,7 @@ class SimilarQuestionGenerator:
     
     def transfer_data(self, results):
         """将数据转移到新表"""
-        print(f"正在将数据写入 {self.target_table}...")
+        logging.info(f"正在将数据写入 {self.target_table}...")
         
         rows_to_add = []
         for result in results:
@@ -107,34 +110,34 @@ class SimilarQuestionGenerator:
         
         if rows_to_add:
             self.target_client.append_rows(rows_to_add)
-            print(f"成功写入 {len(rows_to_add)} 条记录")
+            logging.info(f"成功写入 {len(rows_to_add)} 条记录")
     
     def run(self):
         """执行完整流程"""
         # 1. 获取源数据
         questions = self.get_source_questions()
         if not questions:
-            print("源表中没有找到问题数据")
+            logging.info("源表中没有找到问题数据")
             return
         
         # 2. 生成相似问题
         processed_data = []
         total = len(questions)
         for i, row in enumerate(questions):
-            print(f"\n处理进度: {i+1}/{total}")
-            print(f"原始问题: {row['问题']}")
+            logging.info(f"\n处理进度: {i+1}/{total}")
+            logging.info(f"原始问题: {row['问题']}")
             
             try:
                 result = self.generate_similar_question(row['问题'])
                 similar_q = result.get('相似问题', '生成失败')
-                print(f"生成结果: {similar_q}")
+                logging.info(f"生成结果: {similar_q}")
                 
                 processed_data.append({
                     'original_data': row,
                     'similar_question': similar_q
                 })
             except Exception as e:
-                print(f"处理失败: {str(e)}")
+                logging.info(f"处理失败: {str(e)}")
                 processed_data.append({
                     'original_data': row,
                     'similar_question': ''
@@ -144,9 +147,9 @@ class SimilarQuestionGenerator:
         self.prepare_target_table()
         self.transfer_data(processed_data)
         
-        print("\n处理完成！")
-        print(f"源表: {self.source_table}")
-        print(f"结果表: {self.target_table}")
+        logging.info("\n处理完成！")
+        logging.info(f"源表: {self.source_table}")
+        logging.info(f"结果表: {self.target_table}")
 
 if __name__ == '__main__':
     # 配置你的SeaTable API Token
