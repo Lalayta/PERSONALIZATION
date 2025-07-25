@@ -18,8 +18,8 @@ def verify_generated_answers():
     验证生成内容的正确性（默认使用SeaTable）
     """
     # ================ SeaTable配置 ================
-    api_token = '14ae3c82ec669afd66ab20d343bf2a6ad7815441'
-    table_name = "table_test2"
+    api_token = 'abf6181cdc30967b96033ccad7bcaac0f63af997'
+    table_name = "知识管理平台"
     server_url = 'https://seatable.vemic.com/'
 
     logging.info(f"使用SeaTable配置:")
@@ -126,13 +126,14 @@ def verify_generated_answers():
     input_client.ensure_table_exists()
 
     # 确保必要的列存在
-    required_columns = {"标准答案": "text", "生成内容": "long-text", "生成正确": "number"}
+    required_columns = {"标准答案": "text", "生成内容": "long-text", "生成正确2": "number"}
     input_client.ensure_columns_exist(required_columns)
 
     # 获取所有行数据
     rows = client.get_all_rows()
     logging.info(f"从SeaTable获取到 {len(rows)} 条记录")
 
+    rows_to_update = []  # 收集所有待更新行
     # 处理每行数据
     for row in rows:
         row_id = row.get('_id')
@@ -170,9 +171,13 @@ def verify_generated_answers():
                 break  # 发现有效段落即终止
 
         # 更新SeaTable中的结果
-        input_client.update_row(row_id, {"生成正确": final_result})
-        logging.info(f"更新结果: 生成正确 = {final_result}")
-
+        # input_client.update_row(row_id, {"生成正确": final_result})
+        rows_to_update.append({
+            "row_id": row["_id"],
+            "row": {"生成正确2": final_result}
+        })
+        logging.info(f"更新结果: 生成正确2 = {final_result}")
+    input_client.batch_update_rows(rows_to_update)
     logging.info(f"\nSeaTable处理完成！表名: {table_name}")
 
 
