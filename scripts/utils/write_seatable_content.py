@@ -2,7 +2,7 @@ import requests
 import logging
 from seatable_api import Base
 from seatable_api.constants import ColumnTypes
-from typing import List, Dict, Union
+from typing import List, Dict, Union, Any
 import urllib3
 import time
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -267,6 +267,35 @@ class InputSeaTableClient:
 
         # 提取列名
         return [col['name'] for col in columns]
+
+    def batch_update_rows(
+            self,
+            rows_data: List[Dict[str, Any]],
+            chunk_size: int = 100     
+        ):
+
+        if not self.base:
+            self.authenticate()
+
+        all_columns = set()
+        normalized_updates = []      
+
+        for item in rows_data:
+            row_dict = item.get("row")
+            if row_dict is None:
+                raise ValueError("每项必须含 'row' 键")
+
+            all_columns.update(row_dict.keys())
+            normalized_updates.append({"row_id": item["row_id"], "row": row_dict})
+
+        # 自动添加
+        self.ensure_columns_exist({c: self.guess_column_type("") for c in all_columns})
+
+        # 分块批量提交 
+        for i in range(0, len(normalized_updates), chunk_size):
+            chunk = normalized_updates[i:i + chunk_size]
+            self.base.batch_update_rows(self.table_name, chunk)
+            
 
 if __name__ == '__main__':
     token = '14ae3c82ec669afd66ab20d343bf2a6ad7815441'
