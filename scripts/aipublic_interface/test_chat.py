@@ -5,10 +5,10 @@ import logging
 import datetime
 import pandas as pd
 from pathlib import Path
-from get_session import SessionManager
-from knowledge_chat_client import KnowledgeChatClient
+from scripts.aipublic_interface.get_session import SessionManager
+from scripts.aipublic_interface.knowledge_chat_client import KnowledgeChatClient
 import requests
-from urllib3.util.retry import Retry
+from urllib3.util.retry import Retry   
 import time
 import ssl
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
@@ -100,13 +100,16 @@ def main(config):
     query_client = KnowledgeChatClient(env=env, session=custom_session)
 
     PROMPT = (
-        "我需要你扮演一个专业的客服，请以正式的风格回答用户的问题\n"
-        "在你的回答中，不要出现\"上下文信息\"等字段。\n"
-        "请按照下面的步骤顺序，一步一步来给出的答案\n"
-        "1. **信息抽取**：这一步要求从用户问题中抽取出实体和意图信息\n"
-        "2. **知识ID内容选择**：从参考知识信息中找到能够回答用户问题的一个或多个知识片段。\n"
-        "3. **实体概念确认**：确认步骤1抽取的实体是否出现在步骤2选择的知识内容中，如不一致则返回'否'并给出原因\n"
-        "4. **答案总结生成**：如果实体一致，根据知识内容和用户意图生成最终回答"
+        """
+        请按照下面的步骤顺序，一步一步来给出的答案
+        1. 信息抽取：这一步要求从用户问题中抽取出实体和意图信息
+        2. 知识ID内容选择：在这一步，需要从提供的参考知识信息中找到能够回答用户问题的一个或者多个知识片段。
+        3. 实体概念确认：这一步需要确认步骤1抽取的实体信息是否出现在步骤2选择的知识ID内容中，如果字面值不一样，则代表实体信息不一致，不要根据参考知识信息来判断问题实体与知识ID实体是否一致，返回'是'或者'否', 并给出原因
+        4. 答案总结生成：如果步骤3中实体概念不一致，告诉用户你无法回答他的问题；如果步骤3实体概念一致，则需要根据步骤2选择的知识ID内容，结合步骤1抽取的实体和意图信息，生成最终的答案，如果步骤2中选择了多个与用户问题相关知识ID内容，请综合多个知识ID内容来回答用户的问题
+        步骤1-3是你的思考过程，不需要输出到回答中,你只需要输出步骤4中答案总结后面的内容
+        参考知识信息如下：{knowledge_str}
+        用户问题: {query}
+        你的回答:/no_think"""
     )
 
     # 从SeaTable读取数据
@@ -165,15 +168,17 @@ def main(config):
         )
 
         # 批量更新行
-        for record in output_records:
-            output_client.update_row(
-                row_id=record["_id"],
-                update_data={
-                    write_column: record[write_column],
-                }
-            )
+        rows_to_update = [
+            {
+                "row_id": rec["_id"],
+                "row": {write_column: rec[write_column]}  
+            }
+            for rec in output_records
+        ]
+        
+        output_client.batch_update_rows(rows_to_update, chunk_size=100)  
+        logging.info(f"[完成] 已批量更新 {len(output_records)} 条记录到 SeaTable 表：{table_name}")
 
-        logging.info(f"[完成] 已更新 {len(output_records)} 条记录到SeaTable表：{table_name}")
     except Exception as e:
         logging.info(f"[严重错误] 更新SeaTable失败: {str(e)}")
 
@@ -192,16 +197,16 @@ if __name__ == "__main__":
     config = {
         # 会话配置
         'env': "prod",  # 环境配置：prod/test
-        'user_name': "cuiwenjie",  # 用户名
+        'user_name': "gexinyi0212",  # 用户名
 
         # SeaTable配置
-        'table_name': "链接数据",  # 表名（读写同一张表）
+        'table_name': "知识管理平台",  # 表名（读写同一张表）
         'read_columns': ['问题', '标准答案'],  # 要读取的列名
-        'write_column': '生成内容',  # 写入的列名
-        'token': '14ae3c82ec669afd66ab20d343bf2a6ad7815441',  # SeaTable API token
+        'write_column': '生成内容2',  # 写入的列名
+        'token': 'abf6181cdc30967b96033ccad7bcaac0f63af997',  # SeaTable API token
 
         # 知识库配置
-        'kb_id': 405,  # 知识库ID
+        'kb_id': 61074,  # 知识库ID
 
         # 输出配置
         'output_dir': r"D:\project\knowledgerestesting_lgl\output"  # 回退输出目录
