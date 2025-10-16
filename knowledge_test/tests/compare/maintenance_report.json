@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-09-10T19:36:29.706971",
+  "issues": {
+    "file_structure": [],
+    "dependencies": [
+      "缺少依赖: Flask==2.3.3",
+      "缺少依赖: python-docx==0.8.11",
+      "缺少依赖: PyMuPDF==1.23.5",
+      "缺少依赖: Pillow==10.0.0",
+      "缺少依赖: python-dotenv==1.0.0"
+    ],
+    "environment": [
+      "PYTHONPATH 环境变量配置有问题"
+    ],
+    "total_issues": 6
+  },
+  "fixes_applied": [],
+  "status": "needs_attention"
+}

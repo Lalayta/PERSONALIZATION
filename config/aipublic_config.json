@@ -1,10 +1,9 @@
 {
   "test": {
     "base_url": "https://aipublic.vemic.com",
-
+    "analysis_base_url": "http://fosp-gateway.vemic.com",
     "proxies": {
-        "http": "http://192.168.53.199:24099",
-        "https": "http://192.168.53.199:24099" 
+        "http": "http://192.168.53.199:24099"
     },
     "upload": {
       "biz_type": "6",
@@ -13,9 +12,9 @@
   },
   "prod": {
     "base_url": "https://aipublic.vemic.com",
+    "analysis_base_url": "http://fosp-gateway.vemic.com",
     "proxies": {
-        "http":"http://192.168.16.110:9090",
-        "https":"http://192.168.16.110:9090"
+        "http":"http://192.168.16.110:9090"
     },
     "upload": {
       "biz_type": "6",
@@ -24,6 +23,7 @@
   },
   "formal": {
     "base_url": "https://aipublic.vemic.com",
+    "analysis_base_url": "http://fosp-gateway.vemic.com",
     "upload": {
       "biz_type": "6",
       "default_file_type": "application/x-www-form-urlencoded"

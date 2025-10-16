@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}文档复杂度评估工具{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .file-content {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            height: 80vh;
+            overflow-y: auto;
+        }
+        .evaluation-panel {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            height: 80vh;
+            overflow-y: auto;
+        }
+        .complexity-card {
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .complexity-card:hover {
+            border-color: #007bff;
+            background-color: #f8f9ff;
+        }
+        .complexity-card.selected {
+            border-color: #007bff;
+            background-color: #e7f3ff;
+        }
+        .complexity-level {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #007bff;
+            margin-bottom: 8px;
+        }
+        .complexity-desc {
+            font-size: 0.9em;
+            color: #6c757d;
+            line-height: 1.4;
+        }
+        .file-info {
+            background: #e9ecef;
+            border-radius: 5px;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-family: monospace;
+            font-size: 0.9em;
+            word-break: break-all;
+        }
+        .progress-info {
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #d4edda;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .excel-table {
+            max-width: 100%;
+            overflow-x: auto;
+        }
+        .excel-table table {
+            font-size: 0.8em;
+        }
+        .pdf-image {
+            max-width: 100%;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .word-table {
+            margin: 15px 0;
+        }
+        .word-table table {
+            font-size: 0.9em;
+        }
+        .sheet-tab {
+            display: inline-block;
+            padding: 8px 15px;
+            margin: 5px;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9em;
+        }
+        .sheet-tab.active {
+            background: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+        .sheet-content {
+            display: none;
+        }
+        .sheet-content.active {
+            display: block;
+        }
+        .btn-submit {
+            min-width: 120px;
+        }
+    </style>
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <div class="main-container">
+        <div class="row mb-4">
+            <div class="col-12">
+                <h1 class="text-center text-primary">文档复杂度评估工具</h1>
+            </div>
+        </div>
+        
+        {% block content %}{% endblock %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

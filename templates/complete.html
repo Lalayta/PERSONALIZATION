@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}评估完成 - 文档复杂度评估工具{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card text-center">
+            <div class="card-body">
+                <div class="mb-4">
+                    <i class="fas fa-check-circle text-success" style="font-size: 4rem;"></i>
+                </div>
+                
+                <h2 class="card-title text-success">评估完成！</h2>
+                <p class="card-text">
+                    您已成功完成了 <strong>{{ total }}</strong> 个文件的复杂度评估。
+                </p>
+                
+                <div class="mt-4">
+                    <a href="/export" class="btn btn-success btn-lg me-3">
+                        <i class="fas fa-download"></i> 下载评估结果
+                    </a>
+                    <a href="/reset" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-redo"></i> 开始新的评估
+                    </a>
+                </div>
+                
+                <div class="mt-4">
+                    <div class="alert alert-info">
+                        <h6>评估结果包含：</h6>
+                        <ul class="list-unstyled mb-0">
+                            <li>✓ 文件路径</li>
+                            <li>✓ 复杂度等级 (C0-C4)</li>
+                            <li>✓ 评估人员</li>
+                            <li>✓ 人工判断依据</li>
+                            <li>✓ 评估时间</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+$(document).ready(function() {
+    // 自动下载结果（可选）
+    setTimeout(function() {
+        var shouldDownload = confirm('是否立即下载评估结果？');
+        if (shouldDownload) {
+            window.location.href = '/export';
+        }
+    }, 1000);
+});
+</script>
+{% endblock %}

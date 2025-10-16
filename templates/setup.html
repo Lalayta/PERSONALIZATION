@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block title %}设置 - 文档复杂度评估工具{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h3 class="card-title mb-0">设置评估文件路径</h3>
+            </div>
+            <div class="card-body">
+                <form id="setupForm">
+                    <div class="mb-3">
+                        <label for="input_path" class="form-label">文件或文件夹路径：</label>
+                        <input type="text" class="form-control" id="input_path" name="input_path" 
+                               placeholder="请输入包含PDF、Word、Excel文件的路径" required>
+                        <div class="form-text">
+                            支持的文件格式：.pdf, .docx, .xlsx<br>
+                            可以输入单个文件路径或包含多个文件的文件夹路径
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-search"></i> 开始评估
+                        </button>
+                    </div>
+                </form>
+                
+                <div id="loading" class="text-center mt-3" style="display: none;">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">加载中...</span>
+                    </div>
+                    <p class="mt-2">正在扫描文件...</p>
+                </div>
+                
+                <div id="error-message" class="alert alert-danger mt-3" style="display: none;"></div>
+                <div id="success-message" class="alert alert-success mt-3" style="display: none;"></div>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5>复杂度等级说明</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6 class="text-primary">C0 - 基础级</h6>
+                        <p class="small">结构简单，语言直白，概念单一。如通知、简单说明。</p>
+                        
+                        <h6 class="text-primary">C1 - 标准级</h6>
+                        <p class="small">结构清晰，语言规范，涉及有限的专业概念。如SOP、基础手册。</p>
+                        
+                        <h6 class="text-primary">C2 - 专业级</h6>
+                        <p class="small">结构明确但内容深入，包含大量专业术语和概念，需要领域知识。</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h6 class="text-primary">C3 - 复杂级</h6>
+                        <p class="small">结构可能嵌套或非标准，语言高度精炼或抽象，包含多重逻辑关系和推理。</p>
+                        
+                        <h6 class="text-primary">C4 - 专家级</h6>
+                        <p class="small">结构极其复杂或特异，语言充满歧义和隐喻，需要极高的背景知识和逻辑推理能力。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+$(document).ready(function() {
+    $('#setupForm').submit(function(e) {
+        e.preventDefault();
+        
+        var formData = new FormData(this);
+        
+        $('#loading').show();
+        $('#error-message').hide();
+        $('#success-message').hide();
+        
+        $.ajax({
+            url: '/setup',
+            type: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: function(response) {
+                $('#loading').hide();
+                $('#success-message').text('找到 ' + response.total_files + ' 个文件，开始评估...').show();
+                
+                setTimeout(function() {
+                    window.location.href = '/';
+                }, 1500);
+            },
+            error: function(xhr) {
+                $('#loading').hide();
+                var errorMsg = '设置失败';
+                if (xhr.responseJSON && xhr.responseJSON.error) {
+                    errorMsg = xhr.responseJSON.error;
+                }
+                $('#error-message').text(errorMsg).show();
+            }
+        });
+    });
+});
+</script>
+{% endblock %}
