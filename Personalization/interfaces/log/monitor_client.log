@@ -1,0 +1,3 @@
+2025-12-02 11:25:19 [INFO] \u2714 ���񽡿�: /monitor success! ��Ӧʱ��: 0.0887 s
+2025-12-02 13:20:24 [INFO] ✔ 服务健康: /monitor success! 响应时间: 0.1409 s
+2025-12-02 13:20:24 [INFO] 响应 body: {"msg": "success!"}
