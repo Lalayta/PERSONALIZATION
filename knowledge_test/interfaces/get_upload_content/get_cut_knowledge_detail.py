@@ -99,7 +99,7 @@ class KnowledgeListDetailBaseClient:
 # ========== 3. 使用示例 ==========
 if __name__ == "__main__":
     ENV = "prod"
-    USER_NAME = "zhuli1001"
+    USER_NAME = "chenjialing"
 
     # 登录获取 Session
     session_manager = SessionManager(env=ENV)
@@ -113,7 +113,8 @@ if __name__ == "__main__":
     client = KnowledgeListDetailBaseClient(env=ENV, session=session_manager.session)
 
     # 知识库 ID 示例
-    KNOWLEDGE_ID = 113744
+    KNOWLEDGE_ID = 62304
+    
     result = client.get_slice_list(knowledge_id=KNOWLEDGE_ID, page_no=1, page_size=5)
 
     # 解析结果

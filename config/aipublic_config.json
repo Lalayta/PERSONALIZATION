@@ -28,5 +28,17 @@
       "biz_type": "6",
       "default_file_type": "application/x-www-form-urlencoded"
     }
+  },
+  "P1": {
+    "base_url": "https://aipublic.vemic.com",
+    "analysis_base_url": "http://fosp-gateway.vemic.com",
+    "proxies": {
+        "http":"http://192.168.16.67:9090"
+    },
+    "upload": {
+      "biz_type": "6",
+      "default_file_type": "application/x-www-form-urlencoded"
+    }
   }
+  
 }

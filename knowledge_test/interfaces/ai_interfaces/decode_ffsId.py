@@ -91,7 +91,7 @@ if __name__ == "__main__":
     
     env = "prod"
 
-    user_name = "zhuli1001"
+    user_name = "chenjialing"
     session_manager = SessionManager(env= env)
     session_id = session_manager.get_session_id(user_name)
 
@@ -100,7 +100,7 @@ if __name__ == "__main__":
     session_manager.session.cookies.set("SESSION_ID", session_id)# 设置 Cookie
 
 
-    idStr = "YmxEGdnjTQlX"
+    idStr = "zEQmqSPbRnHu"
     decode_clent = DecodeFfsID(env = "prod", session= session_manager.session)
     ffskey = decode_clent.decode_ffsid(ffs_id= idStr)
     print(ffskey)

@@ -1,7 +1,7 @@
 import requests
 import json
 
-url = "http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/c0ef19d2"
+url = "http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e"
 
 payload = {}
 headers = {

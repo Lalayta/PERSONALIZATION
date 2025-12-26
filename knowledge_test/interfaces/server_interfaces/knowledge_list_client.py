@@ -2,7 +2,7 @@ import os
 import json
 import logging
 import requests
-from get_session import SessionManager
+from ..get_session import SessionManager
 from urllib3.exceptions import InsecureRequestWarning
 
 logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
@@ -12,11 +12,12 @@ requests.packages.urllib3.disable_warnings(InsecureRequestWarning)
 
 class KnowledgeListClient:
     def __init__(self, env: str = "prod", config_path: str = None, session=None):
-        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"))
+        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../"))
         if config_path is None:
             config_path = os.path.join(root_dir, "config", "aipublic_config.json")
 
         all_config = self.load_config(config_path)
+        print(all_config)
         if env not in all_config:
             raise ValueError(f"[错误] 配置文件中不存在环境标识 '{env}'，请检查 config 文件")
 
@@ -69,8 +70,8 @@ class KnowledgeListClient:
 
 if __name__ == "__main__":
     env = "prod"
-    kb_id = 120245
-    user_name = "cuiwenjie"
+    kb_id = 232704 # 对应页面上的知识ID
+    user_name = "chenjialing"
 
     session = requests.Session()
     session_manager = SessionManager(env=env)

@@ -6,10 +6,11 @@ from urllib3.exceptions import InsecureRequestWarning
 from dotenv import load_dotenv
 # 加载环境变量
 load_dotenv()
-python_path = os.getenv("PYTHONPATH")
-if python_path and python_path not in sys.path:
-    sys.path.insert(0, python_path)
+#python_path = os.getenv("PYTHONPATH")
+#if python_path and python_path not in sys.path:
+#    sys.path.insert(0, python_path)
 from knowledge_test.utils.logger import Logger
+
 
 # 初始化日志
 logger = Logger.get_logger("SessionManager")
@@ -26,7 +27,7 @@ class SessionManager:
         //"Cookie": "f_x=7e60cc74c89c41018f31eb107a66752b; SESSION_ID=cb674952-5bdc-42a8-9390-cb9394daf7bc"
     },
     """
-    def __init__(self,env: str = "prod", config_path: str = None, session = None):
+    def __init__(self,env: str = "formal", config_path: str = None, session = None):
         """
         __file__：表示当前脚本文件的路径
         os.path.dirname(__file__)：获取当前脚本的目录路径
@@ -106,7 +107,7 @@ class SessionManager:
 
 
 if __name__ == "__main__":
-    user_name = "zhuli1001"
+    user_name = "chenjialing"
     session_manager = SessionManager()
     session_id = session_manager.get_session_id(user_name)
     logger.info(session_id)

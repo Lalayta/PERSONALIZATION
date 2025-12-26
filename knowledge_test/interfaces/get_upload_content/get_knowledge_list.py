@@ -96,7 +96,7 @@ class KnowledgeListBaseClient:
 # ========== 3. 使用示例 ==========
 if __name__ == "__main__":
     ENV = "prod"
-    USER_NAME = "zhuli1001"
+    USER_NAME = "chenjialing"
 
     session_manager = SessionManager(env= ENV)
     session_id = session_manager.get_session_id(USER_NAME)
@@ -107,7 +107,7 @@ if __name__ == "__main__":
 
     client = KnowledgeListBaseClient(env= ENV, session= session_manager.session)
 
-    KB_ID = 1704
+    KB_ID = 62304
     result = client.get_knowledge_list(KB_ID= KB_ID, page_no= 1, page_size= 5)
     # print(json.dumps(result, indent=2, ensure_ascii=False))
 

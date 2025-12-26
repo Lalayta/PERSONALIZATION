@@ -62,18 +62,26 @@ def parse_deepseek(response: Dict) -> Optional[List[Dict]]:
     return None
 
 @register_model_parser("qianwen")
-def parse_qianwen(response: Dict) -> Optional[List[Dict]]:
+def parse_qianwen(response: dict) -> Optional[list[dict]]:
     try:
-        logging.info(f"正在调用 qianwen 模型结果提取器")
+        logging.info("正在调用 qianwen 模型结果提取器")
         content = response['choices'][0]['message']['content']
-        match = re.search(r'\{.*?\}', content, re.DOTALL)
-        if match:
-            data = json.loads(match.group())
-            logging.info(f"这个是提取后的内容: {data}")
-            return data if isinstance(data, list) else [data]
-    except Exception:
-        pass
-    return None
+        
+        # 去掉 <think> 标签
+        clean_content = content.replace("<think>", "").replace("</think>", "").strip()
+        
+        # 解析 JSON
+        data = json.loads(clean_content)
+        
+        # 确保返回的是列表
+        if isinstance(data, dict):
+            data = [data]
+        logging.info(f"这个是提取后的内容: {data}")
+        return data
+    except Exception as e:
+        logging.error(f"解析失败: {e}")
+        return None
+
 
 # === 通用解析策略函数 ===
 

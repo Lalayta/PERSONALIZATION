@@ -1,0 +1,2630 @@
+﻿knowledge_id,file_name,query,standard_answer,answer_text,recall_text,response_time,content_json,Unnamed: 8,recall,precision,mrr,nDCG,场景,truth_slice_id,truth_slice_content,related_slice_id,related_slice_content,生成答案,召回内容,响应时间,接口JSON
+233514,url_long,多功能联合收割机的名称是什么?,多功能联合收割机的名称是Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler,多功能联合收割机的名称是 Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler。,"[
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5758952,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933724"",
+    ""type"": 1,
+    ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.50059724,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",3.543,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""多功能联合收割机的名称是 Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler。"",
+    ""refer"": [
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5758952,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933724"",
+        ""type"": 1,
+        ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.50059724,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": true,
+    ""score"": [],
+    ""quoteKnowledge"": [
+      ""10933724""
+    ],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 3.543
+}",,1,0.5,0.5,,简单,,,10933874,"文件名称: url_long.pdf 文件总结: ""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。""",,,,
+233514,url,多功能联合收割机的文档链接是什么?,https://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html,很抱歉，我无法提供多功能联合收割机的具体文档链接。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.6555113,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12682194"",
+    ""type"": 1,
+    ""content"": ""文件名称: dishuiji-73467294-170425-1710-26.pdf 文件总结: \""这篇文章主要介绍了Charles工具的功能和使用方法，以及MySQL主从复制架构和《数学之美》一书的简介。文章分为多个部分，首先详细介绍了Charles工具的各个功能，包括清除请求、编辑请求、重复发送请求、验证响应等，每个功能都有对应的图标和状态说明。接着，文章展示了MySQL主从复制的架构图，描述了Master和Slave之间的数据传输过程，包括Binary log、Relay log以及I/O thread和SQL thread的作用。此外，文章还推荐了《数学之美》一书，介绍了其内容和作者吴军，强调了数学理论与实际应用的结合，并分享了个人阅读感悟。最后，文章提到了文本检测方法的探究，面向深度学习爱好者。整体内容涵盖了测试工具使用、数据库架构、书籍推荐和文本检测方法，适合测试人员、开发人员和深度学习爱好者阅读。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.53334516,
+    ""knowledgeName"": ""dishuiji-73467294-170425-1710-26.pdf""
+  },
+  {
+    ""id"": ""10869614"",
+    ""type"": 1,
+    ""content"": ""文件名称: 7000_1.docx 文件总结: \""本文主要介绍了在总部安装两种类型打印机的方法及使用指南。第一部分讲解了如何安装黑白打印机，通过访问共享目录（IP地址为192.168.17.110）并选择最近的打印机进行安装。第二部分则介绍了如何安装富士施乐品牌的彩色多功能打印机（支持打印、复印、扫描至邮件等功能），访问路径为\\\\fx-siyin，并选择对应打印机进行安装。安装完成后，用户可将打印任务发送至指定打印机，并前往多个楼层的文印室（如西塔1F、东塔2F、4F、11F等）刷工牌取文件，具体位置可参考OA座位图。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.53643584,
+    ""knowledgeName"": ""7000_1.docx""
+  },
+  {
+    ""id"": ""12515574"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5730319,
+    ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+  },
+  {
+    ""id"": ""10868234"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.com冲goto/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.57306224,
+    ""knowledgeName"": ""【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf""
+  }
+]",4.655,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法提供多功能联合收割机的具体文档链接。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.6555113,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12682194"",
+        ""type"": 1,
+        ""content"": ""文件名称: dishuiji-73467294-170425-1710-26.pdf 文件总结: \""这篇文章主要介绍了Charles工具的功能和使用方法，以及MySQL主从复制架构和《数学之美》一书的简介。文章分为多个部分，首先详细介绍了Charles工具的各个功能，包括清除请求、编辑请求、重复发送请求、验证响应等，每个功能都有对应的图标和状态说明。接着，文章展示了MySQL主从复制的架构图，描述了Master和Slave之间的数据传输过程，包括Binary log、Relay log以及I/O thread和SQL thread的作用。此外，文章还推荐了《数学之美》一书，介绍了其内容和作者吴军，强调了数学理论与实际应用的结合，并分享了个人阅读感悟。最后，文章提到了文本检测方法的探究，面向深度学习爱好者。整体内容涵盖了测试工具使用、数据库架构、书籍推荐和文本检测方法，适合测试人员、开发人员和深度学习爱好者阅读。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.53334516,
+        ""knowledgeName"": ""dishuiji-73467294-170425-1710-26.pdf""
+      },
+      {
+        ""id"": ""10869614"",
+        ""type"": 1,
+        ""content"": ""文件名称: 7000_1.docx 文件总结: \""本文主要介绍了在总部安装两种类型打印机的方法及使用指南。第一部分讲解了如何安装黑白打印机，通过访问共享目录（IP地址为192.168.17.110）并选择最近的打印机进行安装。第二部分则介绍了如何安装富士施乐品牌的彩色多功能打印机（支持打印、复印、扫描至邮件等功能），访问路径为\\\\fx-siyin，并选择对应打印机进行安装。安装完成后，用户可将打印任务发送至指定打印机，并前往多个楼层的文印室（如西塔1F、东塔2F、4F、11F等）刷工牌取文件，具体位置可参考OA座位图。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.53643584,
+        ""knowledgeName"": ""7000_1.docx""
+      },
+      {
+        ""id"": ""12515574"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5730319,
+        ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+      },
+      {
+        ""id"": ""10868234"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.com冲goto/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.57306224,
+        ""knowledgeName"": ""【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 4.655
+}",,,,,,,10933724,"Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler
+https://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price
+世界银行开放数据平台
+https://data.worldbank.org/indicator?",10933874,"文件名称: url_long.pdf 文件总结: ""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。""",,,,
+233514,url,定制化香水产品的名称是什么?,定制化香水产品的名称是Woman Perfume Vendor,很抱歉，我无法回答您关于定制化香水产品名称的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933724"",
+    ""type"": 1,
+    ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.51204085,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",9.083,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于定制化香水产品名称的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933724"",
+        ""type"": 1,
+        ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.51204085,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 9.083
+}",,,,,,,,,10933724,"Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler
+https://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price
+世界银行开放数据平台
+https://data.worldbank.org/indicator?",,,,
+233514,url,定制化香水产品的价格信息是什么?,Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price,很抱歉，我无法回答您关于定制化香水产品价格信息的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""12847764"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.50636226,
+    ""knowledgeName"": ""国际线25-01需求方案.pdf""
+  },
+  {
+    ""id"": ""12842724"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5061187,
+    ""knowledgeName"": ""国际线25-01需求方案.pdf""
+  },
+  {
+    ""id"": ""10933724"",
+    ""type"": 1,
+    ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5028066,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",7.154,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于定制化香水产品价格信息的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""12847764"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.50636226,
+        ""knowledgeName"": ""国际线25-01需求方案.pdf""
+      },
+      {
+        ""id"": ""12842724"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5061187,
+        ""knowledgeName"": ""国际线25-01需求方案.pdf""
+      },
+      {
+        ""id"": ""10933724"",
+        ""type"": 1,
+        ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5028066,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 7.154
+}",,,,,,,10933724,"Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler
+https://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price
+世界银行开放数据平台
+https://data.worldbank.org/indicator?",,,,,,
+233514,url,专业美发工具的名称是什么?,"专业美发工具的名称是Professional Curling Iron, Electric Styling Ceramic Straightener, 3 Barrel Perm Rollers, Blow Dryer, Hair Curler",很抱歉，我无法回答您关于专业美发工具名称的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933724"",
+    ""type"": 1,
+    ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.56913483,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4958282,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10874624"",
+    ""type"": 4,
+    ""content"": ""# 《新人百问》――AI麦可\n\n<table><thead><tr><td>序号</td><td>分类</td><td>问题</td><td>分析</td><td>参考话术</td></tr></thead><tbody><tr><td>4</td><td>意识</td><td>我们的运营团队比较专业，这些 AI工具对我们来说没什么用</td><td><strong>第一步：通过客户的话判断信息</strong>①客户的外贸团队人员充足、专业②客户还不了解AI麦可的具体功能<strong>第二步：结合判断的信息明确跟进思路</strong>①肯定客户外贸团队的专业性②介绍并演示AI麦可的优势</td><td><strong>一、肯定客户外贸团队的专业性</strong>王总，我相信贵司的运营专业性，但我也深知他们时间和精力的有限性，很难完成覆盖所有的推广工作。<strong>二、介绍并演示AI麦可的优势</strong>①简单的说，AI麦可不仅是做了基础运营工作，还能身兼多职，干一个外贸团队的活。AI麦可除了基础运营功能，还有结合不同社媒要性输出文案的撰写功能，提供美工服务，还能协助也业务员跟进询盘、多语翻译、分析买家画像等功能。②Alm麦可更高效。AI可以通过自动分析新来访买家的公司背景、行为路径和采购偏好，帮助企业快速准确地识别高价值的目标客户群体。此外，AI还能通过自动接待功能，及时响应潜在客户的咨询，提高响应速度和服务质量，从而提升客户满意度和转化率。所以AI不仅在运营端，在销售端也是可以帮你们降本增效。</td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4378696,
+    ""knowledgeName"": ""2024.6.pdf""
+  }
+]",5.301,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于专业美发工具名称的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933724"",
+        ""type"": 1,
+        ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.56913483,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4958282,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10874624"",
+        ""type"": 4,
+        ""content"": ""# 《新人百问》――AI麦可\n\n<table><thead><tr><td>序号</td><td>分类</td><td>问题</td><td>分析</td><td>参考话术</td></tr></thead><tbody><tr><td>4</td><td>意识</td><td>我们的运营团队比较专业，这些 AI工具对我们来说没什么用</td><td><strong>第一步：通过客户的话判断信息</strong>①客户的外贸团队人员充足、专业②客户还不了解AI麦可的具体功能<strong>第二步：结合判断的信息明确跟进思路</strong>①肯定客户外贸团队的专业性②介绍并演示AI麦可的优势</td><td><strong>一、肯定客户外贸团队的专业性</strong>王总，我相信贵司的运营专业性，但我也深知他们时间和精力的有限性，很难完成覆盖所有的推广工作。<strong>二、介绍并演示AI麦可的优势</strong>①简单的说，AI麦可不仅是做了基础运营工作，还能身兼多职，干一个外贸团队的活。AI麦可除了基础运营功能，还有结合不同社媒要性输出文案的撰写功能，提供美工服务，还能协助也业务员跟进询盘、多语翻译、分析买家画像等功能。②Alm麦可更高效。AI可以通过自动分析新来访买家的公司背景、行为路径和采购偏好，帮助企业快速准确地识别高价值的目标客户群体。此外，AI还能通过自动接待功能，及时响应潜在客户的咨询，提高响应速度和服务质量，从而提升客户满意度和转化率。所以AI不仅在运营端，在销售端也是可以帮你们降本增效。</td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4378696,
+        ""knowledgeName"": ""2024.6.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.301
+}",,,,,,,,,10933724,"Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler
+https://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price
+世界银行开放数据平台
+https://data.worldbank.org/indicator?",,,,
+233514,url,专业美发工具的价格信息是什么?,Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price,很抱歉，我无法回答您关于专业美发工具价格信息的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""12847764"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49568054,
+    ""knowledgeName"": ""国际线25-01需求方案.pdf""
+  },
+  {
+    ""id"": ""12842724"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49564052,
+    ""knowledgeName"": ""国际线25-01需求方案.pdf""
+  },
+  {
+    ""id"": ""10933724"",
+    ""type"": 1,
+    ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5585279,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10874714"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><thead><tr><td>序号</td><td>分类</td><td>问题</td><td>分析</td><td>参考话术</td></tr></thead><tbody><tr><td>7</td><td>意识</td><td>我们的业务员工作量不饱和，你们的功能暂时不需要</td><td><strong>第一步：通过客户的话判断信息</strong>①有外贸人员②AI能做的事情外贸业务员完全可以去做<strong>第二步：结合判断的信息明确跟进思路</strong>①业务员工作量不饱和，可能业务员不知道每天要干什么，AI麦可给到业务员新思路，进行订单的开发和转化。②业务员使用AI麦可，可以更高效的完成现有的工作，激发更多的工作热情。</td><td><strong>1、宏观介绍我们的AI麦可：</strong>AI麦可数字人是高科技发展的产物，焦点科技中国制造网的AI麦可，依托中国制造网20余年的数字化外贸推广经验，一款非常贴合外贸人使用的工具，已经升级30多次了，目前功能非常丰富！<strong>2、AI麦可功能优势：</strong>从AI功能入手，焦点科技的AI麦可可以帮助客户处理图片，制作数字人的视频，润色产品，智能发品，高效发开发性，等等，功能齐全，应有尽有！大大的降本增效！<strong>3、使用AI可以带给业务员的改变：</strong>业务员工作量不饱和，也有可能是没有被激发工作的激情。使用了AI，一些基础工作量完成的更高效，他们一定也会想着再做些什么能提升订单的转化。</td></tr><tr><td>8</td><td>价格</td><td>价格有点高了，可以先试用一段时间吗？</td><td><strong>第一步：通过客户的话判断信息</strong>①价格觉得贵了，客户觉得不值这个价格②客户对AI麦可还是感兴趣的<strong>第二步：结合判断的信息明确跟进思路</strong>①跟客户算笔账，我们性价比很高。②没有试用，不过可以腾讯会议演示下功能！</td><td><strong>1、明确回答客户的问题：</strong>老板，我们没有试用，不过我可以腾讯会议演示下我们的具体功能哦。<strong>2、演示中给客户算账：</strong>从成本方向给客户一些建议，AI麦可限时优惠，才9980一年，一个月才几百块钱，也就是你招聘一个人2个月的工资了，图片处理，做视频现在市面上价格也不便宜的。这些还只是AI麦可一些基本的功能，还有产品润色，发开发性，买家背景调查，社媒推广，方方面面都有涵盖，功能非常全了哦！你就说性价比高不高的！</td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.50298166,
+    ""knowledgeName"": ""2024.6.pdf""
+  }
+]",8.595,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于专业美发工具价格信息的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""12847764"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49568054,
+        ""knowledgeName"": ""国际线25-01需求方案.pdf""
+      },
+      {
+        ""id"": ""12842724"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><tr><td>价格</td><td></td><td>US$12.00-25.00<br/>100 PAGES (MKS)</td><td></td></tr><tr><td>最小起订量</td><td></td><td></td><td></td></tr><tr><td>发送询盘</td><td>Send Inquiry</td><td>按钮</td><td>进入询盘发送页面</td></tr><tr><td>收藏产品</td><td>Add Favorite</td><td>按钮</td><td>点击后变成已收藏状态<br/>In Favorites</td></tr><tr><td>产品属性</td><td>Product attributes</td><td></td><td>取Product Details内容以及<br/>产品详情中的Basic Info.内容</td></tr><tr><td>供应商信息</td><td>Supplier Information</td><td></td><td>取供应商名称、Business Type、主营产品、注册资金、<br/>工厂面积, Import & Export Mode, OEM/ODM<br/>Availability, Company Profile图片</td></tr></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49564052,
+        ""knowledgeName"": ""国际线25-01需求方案.pdf""
+      },
+      {
+        ""id"": ""10933724"",
+        ""type"": 1,
+        ""content"": ""Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler\nhttps://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  \nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist\nWoman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  \nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler\nProfessional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price\n世界银行开放数据平台\nhttps://data.worldbank.org/indicator?"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5585279,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10874714"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><thead><tr><td>序号</td><td>分类</td><td>问题</td><td>分析</td><td>参考话术</td></tr></thead><tbody><tr><td>7</td><td>意识</td><td>我们的业务员工作量不饱和，你们的功能暂时不需要</td><td><strong>第一步：通过客户的话判断信息</strong>①有外贸人员②AI能做的事情外贸业务员完全可以去做<strong>第二步：结合判断的信息明确跟进思路</strong>①业务员工作量不饱和，可能业务员不知道每天要干什么，AI麦可给到业务员新思路，进行订单的开发和转化。②业务员使用AI麦可，可以更高效的完成现有的工作，激发更多的工作热情。</td><td><strong>1、宏观介绍我们的AI麦可：</strong>AI麦可数字人是高科技发展的产物，焦点科技中国制造网的AI麦可，依托中国制造网20余年的数字化外贸推广经验，一款非常贴合外贸人使用的工具，已经升级30多次了，目前功能非常丰富！<strong>2、AI麦可功能优势：</strong>从AI功能入手，焦点科技的AI麦可可以帮助客户处理图片，制作数字人的视频，润色产品，智能发品，高效发开发性，等等，功能齐全，应有尽有！大大的降本增效！<strong>3、使用AI可以带给业务员的改变：</strong>业务员工作量不饱和，也有可能是没有被激发工作的激情。使用了AI，一些基础工作量完成的更高效，他们一定也会想着再做些什么能提升订单的转化。</td></tr><tr><td>8</td><td>价格</td><td>价格有点高了，可以先试用一段时间吗？</td><td><strong>第一步：通过客户的话判断信息</strong>①价格觉得贵了，客户觉得不值这个价格②客户对AI麦可还是感兴趣的<strong>第二步：结合判断的信息明确跟进思路</strong>①跟客户算笔账，我们性价比很高。②没有试用，不过可以腾讯会议演示下功能！</td><td><strong>1、明确回答客户的问题：</strong>老板，我们没有试用，不过我可以腾讯会议演示下我们的具体功能哦。<strong>2、演示中给客户算账：</strong>从成本方向给客户一些建议，AI麦可限时优惠，才9980一年，一个月才几百块钱，也就是你招聘一个人2个月的工资了，图片处理，做视频现在市面上价格也不便宜的。这些还只是AI麦可一些基本的功能，还有产品润色，发开发性，买家背景调查，社媒推广，方方面面都有涵盖，功能非常全了哦！你就说性价比高不高的！</td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.50298166,
+        ""knowledgeName"": ""2024.6.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 8.595
+}",,,,,,,10933724,"Multi Crops Rice Paddy Wheat Grain Combine Harvester Machine with Straw Baler
+https://harvester.en.made-in-china.com/product/vwWfiFtMruhH/China-Multi-Crops-Rice-Paddy-Wheat-Grain-Combine-Harvester-Machine-with-Straw-Baler.html  
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist
+Woman Perfume Vendor Custom Body Fragrance Mist Long Lasting Deodorant Spray Woman Perfume Mist - Custom Body Fragrance Mist and Woman Perfume Mist price  
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler
+Professional Curling Iron Electric Styling Ceramic Straightener 3 Barrel Perm Rollers Blow Dryer Hair Curler - Hair Curler and Salon Hair Curler price
+世界银行开放数据平台
+https://data.worldbank.org/indicator?",,,,,,
+233514,url,世界银行开放数据平台是什么?,世界银行开放数据平台是一个提供全球数据的平台,没有查询到相关内容,,4.497,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""没有查询到相关内容"",
+    ""refer"": null,
+    ""recommend"": null,
+    ""canAnswer"": null,
+    ""score"": null,
+    ""quoteKnowledge"": null,
+    ""structuredClass"": null
+  },
+  ""_response_time"": 4.497
+}",,,,,,,,,,,,,,
+233514,url,世界银行开放数据平台的文档链接是什么?,https://data.worldbank.org/indicator?end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS,世界银行开放数据平台的文档链接是：https://data.worldbank.org/indicator?end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS,"[
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.51321465,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5255438,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",5.702,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""世界银行开放数据平台的文档链接是：https://data.worldbank.org/indicator?end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS"",
+    ""refer"": [
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.51321465,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5255438,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.702
+}",,,,,,,10933754,"end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS
+arXiv 论文搜索 (数学方向)
+https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y
+欧盟统计局多维数据集
+https://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b
+b6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  
+",10933874,"文件名称: url_long.pdf 文件总结: ""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。""",,,,
+233514,url,数学方向的论文搜索平台是什么?,数学方向的论文搜索平台是arXiv,很抱歉，我无法回答您关于数学方向的论文搜索平台的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.6081809,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12682014"",
+    ""type"": 1,
+    ""content"": ""简介：作者将数学冷冰冰的理论和大量谷歌实践工作结合起来阐述，让我们了解谷歌的发展进程，同时也让我们领略到科学的意义，数学的意义。全书还比较考虑读者的知识基础，很多篇章后面都有延伸部分。基础部分相信大学有数三基础的都能读懂，概率论与数理统计为主。  \n个人感悟：一直想要主动了解一些基础的搜索理论，从开始的百度搜名词解释，什么叫“索引”，什么叫“排序”，什么叫“相关性”等等，非常零散。到后面找到一些论坛，看到比较高频的推荐，就是吴军的“数学之美”和“浪潮之巅”。也符合搜索的基础理论，词频高的相关性也高，很多人都提到这两本书，证明要入门“搜索基础”的话，这两本书是相对“准确的结果”。  \n想继续阅读请点这里"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.56262225,
+    ""knowledgeName"": ""dishuiji-73467294-170425-1710-26.pdf""
+  },
+  {
+    ""id"": ""10933784"",
+    ""type"": 1,
+    ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.54400927,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5322964,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12684954"",
+    ""type"": 1,
+    ""content"": ""## 3. 列表中的链接测试\n- 资源中心:\n- [GitHub](https://github.com)\n- [GitLab](https://gitlab.com)\n- 学习平台:\n- [中国大学 MOOC](https://www.icourse163.org)\n- [学堂在线](https://www.xuetangx.com)"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5582254,
+    ""knowledgeName"": ""url_test.pdf""
+  }
+]",6.419,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于数学方向的论文搜索平台的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.6081809,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12682014"",
+        ""type"": 1,
+        ""content"": ""简介：作者将数学冷冰冰的理论和大量谷歌实践工作结合起来阐述，让我们了解谷歌的发展进程，同时也让我们领略到科学的意义，数学的意义。全书还比较考虑读者的知识基础，很多篇章后面都有延伸部分。基础部分相信大学有数三基础的都能读懂，概率论与数理统计为主。  \n个人感悟：一直想要主动了解一些基础的搜索理论，从开始的百度搜名词解释，什么叫“索引”，什么叫“排序”，什么叫“相关性”等等，非常零散。到后面找到一些论坛，看到比较高频的推荐，就是吴军的“数学之美”和“浪潮之巅”。也符合搜索的基础理论，词频高的相关性也高，很多人都提到这两本书，证明要入门“搜索基础”的话，这两本书是相对“准确的结果”。  \n想继续阅读请点这里"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.56262225,
+        ""knowledgeName"": ""dishuiji-73467294-170425-1710-26.pdf""
+      },
+      {
+        ""id"": ""10933784"",
+        ""type"": 1,
+        ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.54400927,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5322964,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12684954"",
+        ""type"": 1,
+        ""content"": ""## 3. 列表中的链接测试\n- 资源中心:\n- [GitHub](https://github.com)\n- [GitLab](https://gitlab.com)\n- 学习平台:\n- [中国大学 MOOC](https://www.icourse163.org)\n- [学堂在线](https://www.xuetangx.com)"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5582254,
+        ""knowledgeName"": ""url_test.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.419
+}",,,,,,,,,10933754,"end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS
+arXiv 论文搜索 (数学方向)
+https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y
+欧盟统计局多维数据集
+https://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b
+b6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  
+",,,,
+233514,url,数学方向的论文搜索文档链接是什么?,https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-optimization-and-control=y&classification-probability=y&classification-dynamical-systems=y,数学方向的论文搜索平台是 arXiv，您可以通过以下链接访问其文档和搜索功能：https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-optimization-and-control=y&classification-probability=y&classification-dynamical-systems=y,"[
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5987315,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12515574"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5765021,
+    ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+  },
+  {
+    ""id"": ""10868234"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.com冲goto/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5785052,
+    ""knowledgeName"": ""【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf""
+  }
+]",4.081,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""数学方向的论文搜索平台是 arXiv，您可以通过以下链接访问其文档和搜索功能：https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-optimization-and-control=y&classification-probability=y&classification-dynamical-systems=y"",
+    ""refer"": [
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5987315,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12515574"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5765021,
+        ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+      },
+      {
+        ""id"": ""10868234"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.com冲goto/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5785052,
+        ""knowledgeName"": ""【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 4.081
+}",,,,,,,,,10933754,"end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS
+arXiv 论文搜索 (数学方向)
+https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y
+欧盟统计局多维数据集
+https://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b
+b6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  
+",,,,
+233514,url,欧盟统计局多维数据集是什么?,欧盟统计局多维数据集是提供多维统计数据的平台,"欧盟统计局多维数据集是一个数据浏览器工具，您可以通过以下链接访问其内容：https://ec.europa.eu/eurostat/databrowser/bookmark/7e4d5f1c-34c8-4e7e-8d17-bb6f1f3e7d96?lang=en&page=time:2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&dimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br","[
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5297137,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933784"",
+    ""type"": 1,
+    ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.541728,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",10.919,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""欧盟统计局多维数据集是一个数据浏览器工具，您可以通过以下链接访问其内容：https://ec.europa.eu/eurostat/databrowser/bookmark/7e4d5f1c-34c8-4e7e-8d17-bb6f1f3e7d96?lang=en&page=time:2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&dimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br"",
+    ""refer"": [
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5297137,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933784"",
+        ""type"": 1,
+        ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.541728,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 10.919
+}",,,,,,,,,10933754,"end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS
+arXiv 论文搜索 (数学方向)
+https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y
+欧盟统计局多维数据集
+https://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b
+b6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  
+",,,,
+233514,url,欧盟统计局多维数据集的文档链接是什么?,"https://ec.europa.eu/eurostat/databrowser/bookmark/7e4d5f1c-34c8-4e7e-8d17-bb6f1f3e7d96?lang=en&page=time:2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020&geo:EU27_2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace_r2&indicators:ind_br&dimensions:geo,time,nace_r2&filters:sex_T_total,sizeclas_total,indicators_br","欧盟统计局多维数据集的文档链接是：https://ec.europa.eu/eurostat/databrowser/bookmark/7e4d5f1c-34c8-4e7e-8d17-bb6f1f3e7d96?lang=en&page=time:2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&dimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br","[
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.57604015,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933784"",
+    ""type"": 1,
+    ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5697139,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",5.95,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""欧盟统计局多维数据集的文档链接是：https://ec.europa.eu/eurostat/databrowser/bookmark/7e4d5f1c-34c8-4e7e-8d17-bb6f1f3e7d96?lang=en&page=time:2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&dimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br"",
+    ""refer"": [
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.57604015,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933784"",
+        ""type"": 1,
+        ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5697139,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.95
+}",,,,,,,,,10933754,"end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS
+arXiv 论文搜索 (数学方向)
+https://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y
+欧盟统计局多维数据集
+https://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b
+b6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  
+",,,,
+233514,url,医学文献检索平台是什么?,医学文献检索平台是PubMed,很抱歉，我无法回答您关于医学文献检索平台的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.48770857,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10911554"",
+    ""type"": 1,
+    ""content"": ""文件名称: 小数据测试.xlsx 文件总结: \""本文主要围绕数据标注方法、图像识别技术、语义分割方法以及模型压缩策略展开讨论。在数据标注方面，重点介绍了生物医学数据的标注方法，用于支持医学研究和临床应用，如构建医疗知识库，但面临术语繁多和标准不统一的挑战。在图像识别领域，面部识别技术通过分析人脸特征实现身份验证，如智能手机的面部解锁功能，但受光照和角度变化影响较大。语义分割部分介绍了U-Net架构在医学图像中的应用，用于细胞图像分析，但需要大量标注数据并面临过拟合问题。最后，模型压缩策略中讨论了通道剪枝技术，用于减少卷积网络的参数和计算量，以提升实时检测速度，但需谨慎选择剪枝策略以避免性能下降。文章整体聚焦于人工智能技术在医学和图像处理中的应用及其面临的挑战。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.50714904,
+    ""knowledgeName"": ""小数据测试.xlsx""
+  }
+]",4.924,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于医学文献检索平台的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.48770857,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10911554"",
+        ""type"": 1,
+        ""content"": ""文件名称: 小数据测试.xlsx 文件总结: \""本文主要围绕数据标注方法、图像识别技术、语义分割方法以及模型压缩策略展开讨论。在数据标注方面，重点介绍了生物医学数据的标注方法，用于支持医学研究和临床应用，如构建医疗知识库，但面临术语繁多和标准不统一的挑战。在图像识别领域，面部识别技术通过分析人脸特征实现身份验证，如智能手机的面部解锁功能，但受光照和角度变化影响较大。语义分割部分介绍了U-Net架构在医学图像中的应用，用于细胞图像分析，但需要大量标注数据并面临过拟合问题。最后，模型压缩策略中讨论了通道剪枝技术，用于减少卷积网络的参数和计算量，以提升实时检测速度，但需谨慎选择剪枝策略以避免性能下降。文章整体聚焦于人工智能技术在医学和图像处理中的应用及其面临的挑战。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.50714904,
+        ""knowledgeName"": ""小数据测试.xlsx""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 4.924
+}",,,,,,,,,10933874,"文件名称: url_long.pdf 文件总结: ""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。""",,,,
+233514,url,医学文献检索的文档链接是什么?,https://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+OR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.clinicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter=lang.english&size=100&sort=pubdate&format=abstract,医学文献检索平台的一个常用工具是 PubMed。根据提供的参考信息，您可以通过以下链接访问相关文档和搜索功能：https://pubmed.ncbi.nlm.nih.gov/,"[
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.54114497,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12684774"",
+    ""type"": 1,
+    ""content"": ""## 1. 基本链接类型测试  \n### 1.1 外部网页链接\n- 百度搜索: [https://www.baidu.com](https://www.baidu.com)\n- 维基百科: [维基百科中文](https://zh.wikipedia.org)\n- 中国政府网: [中国政府网](http://www.gov.cn)\n- 清华大学: [清华大学官网](https://www.tsinghua.edu.cn)"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5688141,
+    ""knowledgeName"": ""url_test.pdf""
+  }
+]",6.335,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""医学文献检索平台的一个常用工具是 PubMed。根据提供的参考信息，您可以通过以下链接访问相关文档和搜索功能：https://pubmed.ncbi.nlm.nih.gov/"",
+    ""refer"": [
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.54114497,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12684774"",
+        ""type"": 1,
+        ""content"": ""## 1. 基本链接类型测试  \n### 1.1 外部网页链接\n- 百度搜索: [https://www.baidu.com](https://www.baidu.com)\n- 维基百科: [维基百科中文](https://zh.wikipedia.org)\n- 中国政府网: [中国政府网](http://www.gov.cn)\n- 清华大学: [清华大学官网](https://www.tsinghua.edu.cn)"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5688141,
+        ""knowledgeName"": ""url_test.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.335
+}",,,,,,,,,10933874,"文件名称: url_long.pdf 文件总结: ""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。""",,,,
+233514,url,学术高级搜索平台是什么?,学术高级搜索平台是Google,很抱歉，我无法回答您关于学术高级搜索平台的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5033369,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5148262,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10929704"",
+    ""type"": 1,
+    ""content"": ""*   **红线知识库:** 对于用户 query 涉及国家领导人、制度、政策评价等诸多敏感的内容, 基于红线知识库参与第三方大模型的精调与推理, 保障内容客观、准确、全面以及政治中立。\n*   **AIGC 多模态内容审核:** 为大模型生成内容提供包含违法违规内容审核、违反价值观、存在偏见歧视、内容侵权等风险内容过滤服务; 整体业务流转如下图所示"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.52016085,
+    ""knowledgeName"": ""大模型安全解决方案白皮书.pdf""
+  },
+  {
+    ""id"": ""12682014"",
+    ""type"": 1,
+    ""content"": ""简介：作者将数学冷冰冰的理论和大量谷歌实践工作结合起来阐述，让我们了解谷歌的发展进程，同时也让我们领略到科学的意义，数学的意义。全书还比较考虑读者的知识基础，很多篇章后面都有延伸部分。基础部分相信大学有数三基础的都能读懂，概率论与数理统计为主。  \n个人感悟：一直想要主动了解一些基础的搜索理论，从开始的百度搜名词解释，什么叫“索引”，什么叫“排序”，什么叫“相关性”等等，非常零散。到后面找到一些论坛，看到比较高频的推荐，就是吴军的“数学之美”和“浪潮之巅”。也符合搜索的基础理论，词频高的相关性也高，很多人都提到这两本书，证明要入门“搜索基础”的话，这两本书是相对“准确的结果”。  \n想继续阅读请点这里"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.52801037,
+    ""knowledgeName"": ""dishuiji-73467294-170425-1710-26.pdf""
+  }
+]",5.137,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于学术高级搜索平台的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5033369,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5148262,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10929704"",
+        ""type"": 1,
+        ""content"": ""*   **红线知识库:** 对于用户 query 涉及国家领导人、制度、政策评价等诸多敏感的内容, 基于红线知识库参与第三方大模型的精调与推理, 保障内容客观、准确、全面以及政治中立。\n*   **AIGC 多模态内容审核:** 为大模型生成内容提供包含违法违规内容审核、违反价值观、存在偏见歧视、内容侵权等风险内容过滤服务; 整体业务流转如下图所示"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.52016085,
+        ""knowledgeName"": ""大模型安全解决方案白皮书.pdf""
+      },
+      {
+        ""id"": ""12682014"",
+        ""type"": 1,
+        ""content"": ""简介：作者将数学冷冰冰的理论和大量谷歌实践工作结合起来阐述，让我们了解谷歌的发展进程，同时也让我们领略到科学的意义，数学的意义。全书还比较考虑读者的知识基础，很多篇章后面都有延伸部分。基础部分相信大学有数三基础的都能读懂，概率论与数理统计为主。  \n个人感悟：一直想要主动了解一些基础的搜索理论，从开始的百度搜名词解释，什么叫“索引”，什么叫“排序”，什么叫“相关性”等等，非常零散。到后面找到一些论坛，看到比较高频的推荐，就是吴军的“数学之美”和“浪潮之巅”。也符合搜索的基础理论，词频高的相关性也高，很多人都提到这两本书，证明要入门“搜索基础”的话，这两本书是相对“准确的结果”。  \n想继续阅读请点这里"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.52801037,
+        ""knowledgeName"": ""dishuiji-73467294-170425-1710-26.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.137
+}",,,,,,,,,10933874,"文件名称: url_long.pdf 文件总结: ""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。""",,,,
+233514,url,学术高级搜索的文档链接是什么?,https://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&as_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq=&as_occt=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=&hl=en&as_sdt=0%2C5,学术高级搜索平台的文档链接是：https://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&as_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=&hl=en&as_sdt=0%2C5,"[
+  {
+    ""id"": ""12515574"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.55967706,
+    ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+  },
+  {
+    ""id"": ""10933754"",
+    ""type"": 1,
+    ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5456449,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10868234"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.com冲goto/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5661319,
+    ""knowledgeName"": ""【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.55101895,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12684954"",
+    ""type"": 1,
+    ""content"": ""## 3. 列表中的链接测试\n- 资源中心:\n- [GitHub](https://github.com)\n- [GitLab](https://gitlab.com)\n- 学习平台:\n- [中国大学 MOOC](https://www.icourse163.org)\n- [学堂在线](https://www.xuetangx.com)"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5641514,
+    ""knowledgeName"": ""url_test.pdf""
+  }
+]",5.858,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""学术高级搜索平台的文档链接是：https://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&as_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=&hl=en&as_sdt=0%2C5"",
+    ""refer"": [
+      {
+        ""id"": ""12515574"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.55967706,
+        ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+      },
+      {
+        ""id"": ""10933754"",
+        ""type"": 1,
+        ""content"": ""end=2021&locations=US-CN-IN-JP-DE-GB-FR-BR-RU-IT&name_desc=false&sort=desc&start=1960&tab=all&type=shaded&view=chart&width=800&height=600&indicator=NY.GDP.MKTP.CD&indicator=SP.POP.TOTL&indicator=EG.USE.PCAP.KG.OE&indicator=AG.LND.AGRI.ZS&indicator=EN.ATM.CO2E.KT&indicator=IT.NET.USER.ZS&indicator=SE.PRM.TENR&indicator=SH.XPD.CHEX.GD.ZS&indicator=NY.GDP.PCAP.CD&indicator=SL.UEM.TOTL.ZS\narXiv 论文搜索 (数学方向)\nhttps://arxiv.org/search/?query=%22machine+learning%22+AND+%22differential+equations%22&searchtype=all&source=header&order=-announced_date_first&size=100&abstracts=show&classification-mathematics=y&classification-statistics=y&classification-mathematical-physics=y&classification-numerical-analysis=y&classification-op timization-and-control=y&classification-probability=y&classification-dynamical-syste ms=y\n欧盟统计局多维数据集\nhttps://ec.europa.eu/eurostat/datab browser/bookmark/7e4d5f1c-34c8-4e7e-8d17-b\nb6f1f3e7d96?lang=en&page= time:2010,2011,2012,2013,2014,2015,2016,2017,2018  \n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5456449,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10868234"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.com冲goto/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5661319,
+        ""knowledgeName"": ""【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.55101895,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12684954"",
+        ""type"": 1,
+        ""content"": ""## 3. 列表中的链接测试\n- 资源中心:\n- [GitHub](https://github.com)\n- [GitLab](https://gitlab.com)\n- 学习平台:\n- [中国大学 MOOC](https://www.icourse163.org)\n- [学堂在线](https://www.xuetangx.com)"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5641514,
+        ""knowledgeName"": ""url_test.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.858
+}",,,,,,,,,,,,,,
+233514,url,地球观测数据目录是什么?,地球观测数据目录是NASA提供的数据目录,很抱歉，我无法回答您关于地球观测数据目录的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933784"",
+    ""type"": 1,
+    ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49002373,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49651006,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",5.472,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于地球观测数据目录的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933784"",
+        ""type"": 1,
+        ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49002373,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49651006,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.472
+}",,,,,,,,,10933784,"2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L
+V,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d
+imensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br
+PubMed 医学文献检索
+https://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+
+%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O
+R+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli
+nicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter
+=lang.english&size=100&sort=pubdate&format=abstract
+Google 学术高级搜索
+https://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a
+s_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq
+=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=
+&hl=en&as_sdt=0%2C5
+NASA 地球观测数据目录
+https://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&
+",,,,
+233514,url,地球观测数据目录的文档链接是什么?,https://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.6503&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&endTime=2022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2Bversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=Polygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&pg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start_date,地球观测数据目录的文档链接是：https://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.6503&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2Bversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=Polygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&pg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-startdate,"[
+  {
+    ""id"": ""10933784"",
+    ""type"": 1,
+    ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5196192,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5207586,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12515574"",
+    ""type"": 1,
+    ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.52415764,
+    ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+  }
+]",6.255,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""地球观测数据目录的文档链接是：https://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.6503&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2Bversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=Polygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&pg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-startdate"",
+    ""refer"": [
+      {
+        ""id"": ""10933784"",
+        ""type"": 1,
+        ""content"": ""2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L\nV,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d\nimensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br\nPubMed 医学文献检索\nhttps://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+\n%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O\nR+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli\nnicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter\n=lang.english&size=100&sort=pubdate&format=abstract\nGoogle 学术高级搜索\nhttps://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a\ns_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq\n=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=\n&hl=en&as_sdt=0%2C5\nNASA 地球观测数据目录\nhttps://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5196192,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5207586,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12515574"",
+        ""type"": 1,
+        ""content"": ""## 2.2 设计稿地址  \nhttps://mastergo.comSCOPE/GGnfe7if?page_id=1:7&file=139449742592241 邀请您进入《新文件》，点击链接开始协作"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.52415764,
+        ""knowledgeName"": ""【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.255
+}",,,,,,,10933814,"platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65
+03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2
+022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2
+Bversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=
+Polygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&
+pg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat
+e
+量子力学薛定谔方程推导公式
+i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r}, t) =
+\left\langle -\frac{\hbar^2}{2m} \left( \mathbf{nabla} \right)^2 + V(\mathbf{r}, t) \right\rangle \Psi(\mathbf{r}, t)
+= \hat{H}\Psi(\mathbf{r}, t)
+\quad
+\begin{aligned}[t]
+& \text{quad } \text{text{其中}} \\
+& \text{quad } \Psi(\mathbf{r}, t) =
+\end{aligned}
+\frac{1}{2}(\mathbf{r} \cdot \hat{\mathbf{r}})^2
+\quad
+\begin{aligned}[t]
+& \text{iint}_{\{-\infty, \infty\}^3} \hat{\Psi}^{\dagger}(\mathbf{r}_1) \hat{\Psi}(\mathbf{r}_2) \hat{\Psi}^{\dagger}(\mathbf{r}_3) \\
+",10933784,"2019,2020&geo:EU27 2020,AT,BE,BG,CY,CZ,DE,DK,EE,EL,ES,FI,FR,HR,HU,IE,IT,LT,LU,L
+V,MT,NL,PL,PT,RO,SE,SI,SK&category:inds&breakdown:nace r2&indicators:ind br&d
+imensions:geo,time,nace r2&filters:sex T total,sizeclas total,indicators br
+PubMed 医学文献检索
+https://pubmed.ncbi.nlm.nih.gov/?term=%28%22COVID-19%22%5BMesh%5D+OR+
+%22SARS-CoV-2%22%5BMesh%5D%29+AND+%28%22Vaccines%22%5BMesh%5D+O
+R+%22Antiviral+Agents%22%5BMesh%5D%29&filter=simsearch1.fha&filter=pubt.cli
+nicaltrial&filter=pubt.randomizedcontrolledtrial&filter=pubt.systematicreview&filter
+=lang.english&size=100&sort=pubdate&format=abstract
+Google 学术高级搜索
+https://scholar.google.com/scholar?as_q=&as_epq=%22quantum+computing%22&a
+s_oq=%22quantum+error+correction%22+OR+%22quantum+algorithms%22&as_eq
+=&as_oct=any&as_sauthors=&as_publication=&as_ylo=2020&as_yhi=2023&btnG=
+&hl=en&as_sdt=0%2C5
+NASA 地球观测数据目录
+https://search.earthdata.nasa.gov/search?q=%22air+quality%22&instrument=OMI&
+",,,,
+233514,url,薛定谔方程的推导公式是什么?,"薛定谔方程的推导公式是i\hbar\frac{\partial}{\partial t}\Psi(\vec{r},t) = \left[ -\frac{\hbar^2}{2m}\nabla^2 + V(\vec{r},t) \right]\Psi(\vec{r},t) = \hat{H}\Psi(\vec{r},t) \quad \text{其中} \quad \Psi(\vec{r},t) = \frac{1}{(2\pi\hbar)^{3/2}} \iiint_{-\infty}^{\infty} \tilde{\Psi}(\vec{p},t) e^{i\vec{p}\cdot\vec{r}/\hbar} d^3p",很抱歉，我无法回答您关于薛定谔方程推导公式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933814"",
+    ""type"": 1,
+    ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5475142,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.43756264,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12849144"",
+    ""type"": 1,
+    ""content"": ""### ② 标准方差匹配  \n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') - I(x + x', y + y'))^2}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.43971077,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  },
+  {
+    ""id"": ""10927604"",
+    ""type"": 1,
+    ""content"": ""### 3. 大模型精调/推理环节："",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.46572948,
+    ""knowledgeName"": ""大模型安全解决方案白皮书.pdf""
+  }
+]",8.401,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于薛定谔方程推导公式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933814"",
+        ""type"": 1,
+        ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5475142,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.43756264,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12849144"",
+        ""type"": 1,
+        ""content"": ""### ② 标准方差匹配  \n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') - I(x + x', y + y'))^2}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.43971077,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      },
+      {
+        ""id"": ""10927604"",
+        ""type"": 1,
+        ""content"": ""### 3. 大模型精调/推理环节："",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.46572948,
+        ""knowledgeName"": ""大模型安全解决方案白皮书.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 8.401
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933814,"platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65
+03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2
+022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2
+Bversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=
+Polygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&
+pg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat
+e
+量子力学薛定谔方程推导公式
+i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r}, t) =
+\left\langle -\frac{\hbar^2}{2m} \left( \mathbf{nabla} \right)^2 + V(\mathbf{r}, t) \right\rangle \Psi(\mathbf{r}, t)
+= \hat{H}\Psi(\mathbf{r}, t)
+\quad
+\begin{aligned}[t]
+& \text{quad } \text{text{其中}} \\
+& \text{quad } \Psi(\mathbf{r}, t) =
+\end{aligned}
+\frac{1}{2}(\mathbf{r} \cdot \hat{\mathbf{r}})^2
+\quad
+\begin{aligned}[t]
+& \text{iint}_{\{-\infty, \infty\}^3} \hat{\Psi}^{\dagger}(\mathbf{r}_1) \hat{\Psi}(\mathbf{r}_2) \hat{\Psi}^{\dagger}(\mathbf{r}_3) \\
+",,,,
+233514,url,薛定谔方程的解形式是什么?,"薛定谔方程的解形式是\Psi(\vec{r},t) = \frac{1}{(2\pi\hbar)^{3/2}} \iiint_{-\infty}^{\infty} \tilde{\Psi}(\vec{p},t) e^{i\vec{p}\cdot\vec{r}/\hbar} d^3p","薛定谔方程的解形式涉及到波函数 \(\Psi(\mathbf{r}, t)\)，其具体形式取决于系统的哈密顿量 \(\hat{H}\) 和初始条件。一般来说，薛定谔方程的解可以表示为：
+
+\[ \Psi(\mathbf{r}, t) = \sum_n c_n \psi_n(\mathbf{r}) e^{-iE_nt/\hbar} \]
+
+其中，\(\psi_n(\mathbf{r})\) 是系统的本征态，\(E_n\) 是对应的能量本征值，\(c_n\) 是由初始条件决定的系数。这个解形式表明波函数是各个能量本征态的线性组合，每个本征态随时间以其对应的能量本征值进行相位演化。","[
+  {
+    ""id"": ""10933814"",
+    ""type"": 1,
+    ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5346568,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12849234"",
+    ""type"": 1,
+    ""content"": ""### ⑤ 相关系数匹配\n这类方法将模版对其均值的相对值与图像对其均值的相关值进行匹配,1表示完美匹配,-1表示匹配很差,0表示没有任何相关性(随机序列)。\n$$R(x, y) = \\sum_{x', y'} (T'(x', y') \\cdot I(x + x', y + y'))$$\n在这里\n$$ \\begin{aligned} T'(x', y') &= T(x', y') - 1/(w \\cdot h) \\cdot \\sum_{x'', y''} T(x'', y'') \\\\ I'(x + x', y + y') &= I(x + x', y + y') - 1/(w \\cdot h) \\cdot \\sum_{x'', y''} I(x + x'', y + y'') \\end{aligned} $$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4358637,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  },
+  {
+    ""id"": ""12849144"",
+    ""type"": 1,
+    ""content"": ""### ② 标准方差匹配  \n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') - I(x + x', y + y'))^2}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4472931,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  },
+  {
+    ""id"": ""12672924"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><thead><tr><th>□ A= 需求名称</th><th>A= 提出原因</th><th>产品目标</th><th>A= 验收标准</th></tr></thead><tbody><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr></tbody></table>\n\n## 2.2 设计稿地址"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4395747,
+    ""knowledgeName"": ""【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf""
+  },
+  {
+    ""id"": ""10876574"",
+    ""type"": 1,
+    ""content"": ""上述应该是就可以了"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.48941574,
+    ""knowledgeName"": ""dishuiji-84714526-170425-1711-30.pdf""
+  }
+]",8.964,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""薛定谔方程的解形式涉及到波函数 \\(\\Psi(\\mathbf{r}, t)\\)，其具体形式取决于系统的哈密顿量 \\(\\hat{H}\\) 和初始条件。一般来说，薛定谔方程的解可以表示为：\n\n\\[ \\Psi(\\mathbf{r}, t) = \\sum_n c_n \\psi_n(\\mathbf{r}) e^{-iE_nt/\\hbar} \\]\n\n其中，\\(\\psi_n(\\mathbf{r})\\) 是系统的本征态，\\(E_n\\) 是对应的能量本征值，\\(c_n\\) 是由初始条件决定的系数。这个解形式表明波函数是各个能量本征态的线性组合，每个本征态随时间以其对应的能量本征值进行相位演化。"",
+    ""refer"": [
+      {
+        ""id"": ""10933814"",
+        ""type"": 1,
+        ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5346568,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12849234"",
+        ""type"": 1,
+        ""content"": ""### ⑤ 相关系数匹配\n这类方法将模版对其均值的相对值与图像对其均值的相关值进行匹配,1表示完美匹配,-1表示匹配很差,0表示没有任何相关性(随机序列)。\n$$R(x, y) = \\sum_{x', y'} (T'(x', y') \\cdot I(x + x', y + y'))$$\n在这里\n$$ \\begin{aligned} T'(x', y') &= T(x', y') - 1/(w \\cdot h) \\cdot \\sum_{x'', y''} T(x'', y'') \\\\ I'(x + x', y + y') &= I(x + x', y + y') - 1/(w \\cdot h) \\cdot \\sum_{x'', y''} I(x + x'', y + y'') \\end{aligned} $$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4358637,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      },
+      {
+        ""id"": ""12849144"",
+        ""type"": 1,
+        ""content"": ""### ② 标准方差匹配  \n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') - I(x + x', y + y'))^2}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4472931,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      },
+      {
+        ""id"": ""12672924"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><thead><tr><th>□ A= 需求名称</th><th>A= 提出原因</th><th>产品目标</th><th>A= 验收标准</th></tr></thead><tbody><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr></tbody></table>\n\n## 2.2 设计稿地址"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4395747,
+        ""knowledgeName"": ""【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf""
+      },
+      {
+        ""id"": ""10876574"",
+        ""type"": 1,
+        ""content"": ""上述应该是就可以了"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.48941574,
+        ""knowledgeName"": ""dishuiji-84714526-170425-1711-30.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 8.964
+}",,,,,,,,,10933814,"platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65
+03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2
+022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2
+Bversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=
+Polygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&
+pg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat
+e
+量子力学薛定谔方程推导公式
+i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r}, t) =
+\left\langle -\frac{\hbar^2}{2m} \left( \mathbf{nabla} \right)^2 + V(\mathbf{r}, t) \right\rangle \Psi(\mathbf{r}, t)
+= \hat{H}\Psi(\mathbf{r}, t)
+\quad
+\begin{aligned}[t]
+& \text{quad } \text{text{其中}} \\
+& \text{quad } \Psi(\mathbf{r}, t) =
+\end{aligned}
+\frac{1}{2}(\mathbf{r} \cdot \hat{\mathbf{r}})^2
+\quad
+\begin{aligned}[t]
+& \text{iint}_{\{-\infty, \infty\}^3} \hat{\Psi}^{\dagger}(\mathbf{r}_1) \hat{\Psi}(\mathbf{r}_2) \hat{\Psi}^{\dagger}(\mathbf{r}_3) \\
+",,,,
+233514,url,联合概率密度函数的表达式是什么?,"联合概率密度函数的表达式是f_{X,Y}(x,y) = \frac{1}{2\pi\sigma_X\sigma_Y\sqrt{1-\rho^2}} \exp\left[ -\frac{1}{2(1-\rho^2)} \left( \frac{(x-\mu_X)^2}{\sigma_X^2} - 2\rho\frac{(x-\mu_X)(y-\mu_Y)}{\sigma_X\sigma_Y} + \frac{(y-\mu_Y)^2}{\sigma_Y^2} \right) \right] \quad \text{其中} \quad |\rho| < 1",很抱歉，我无法回答您关于联合概率密度函数表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.72739065,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.46717048,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12849204"",
+    ""type"": 1,
+    ""content"": ""### ④ 标准相关性匹配\n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') \\cdot I'(x + x', y + y'))}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4505448,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  }
+]",5.644,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于联合概率密度函数表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.72739065,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.46717048,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12849204"",
+        ""type"": 1,
+        ""content"": ""### ④ 标准相关性匹配\n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') \\cdot I'(x + x', y + y'))}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4505448,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.644
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,联合概率密度函数的参数范围是什么?,联合概率密度函数的参数范围是|\rho| < 1,很抱歉，我无法回答您关于联合概率密度函数参数范围的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.6692266,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""10933874"",
+    ""type"": 1,
+    ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49512905,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",6.281,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于联合概率密度函数参数范围的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.6692266,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""10933874"",
+        ""type"": 1,
+        ""content"": ""文件名称: url_long.pdf 文件总结: \""文章内容涉及多个领域，包括农业机械（如多功能谷物联合收割机和稻草捆扎机）、个人护理产品（如定制香水喷雾和专业卷发器）、国际组织数据平台（如世界银行开放数据）、科研文献检索（如PubMed、Google学术、NASA地球观测数据）以及复杂的数学和物理公式（如概率密度函数、广义相对论中的度量张量等）。整体来看，文章可能是一份技术性较强的资料汇总，涵盖产品介绍、数据资源和科学理论，用于农业、医学、物理研究或相关领域的参考。\"""",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49512905,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.281
+}",,,,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,高阶微分方程的通解表达式是什么?,高阶微分方程的通解表达式是y(x) = e^{ax} \left[ C_1 \cos(bx) + C_2 \sin(bx) \right] + \frac{e^{\lambda x}}{\Delta(\lambda)} \int_0^x e^{-\lambda \tau} f(\tau) d\tau + \sum_{k=0}^{n} \frac{x^k}{k!} \frac{d^k}{d\lambda^k} \left. \frac{P(\lambda)e^{\lambda x}}{Q'(\lambda)} \right|_{\lambda=\lambda_j} \quad \text{其中} \quad \Delta(\lambda) = \prod_{j=1}^m (\lambda - \lambda_j)^{k_j},很抱歉，我无法回答您关于高阶微分方程通解表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5001182,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",8.092,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于高阶微分方程通解表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5001182,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 8.092
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,高阶微分方程通解的参数形式是什么?,高阶微分方程通解的参数形式是\Delta(\lambda) = \prod_{j=1}^m (\lambda - \lambda_j)^{k_j},很抱歉，我无法回答您关于高阶微分方程通解参数形式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""12706194"",
+    ""type"": 1,
+    ""content"": ""主题 模型压缩策略\n子主题 模型重参数化\n内容要点 通过改变模型的参数表示形式来减少模型复杂度。\n示例或应用 将卷积层重参数化为深度可分离卷积以减少计算量。\n关键术语 重参数化, 深度可分离卷积, 计算优化\n技术分类 计算机视觉\n常见挑战 重参数化后的模型可能需要重新调整训练过程。"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5176222,
+    ""knowledgeName"": ""多主题表格数据.xlsx""
+  }
+]",5.805,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于高阶微分方程通解参数形式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""12706194"",
+        ""type"": 1,
+        ""content"": ""主题 模型压缩策略\n子主题 模型重参数化\n内容要点 通过改变模型的参数表示形式来减少模型复杂度。\n示例或应用 将卷积层重参数化为深度可分离卷积以减少计算量。\n关键术语 重参数化, 深度可分离卷积, 计算优化\n技术分类 计算机视觉\n常见挑战 重参数化后的模型可能需要重新调整训练过程。"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5176222,
+        ""knowledgeName"": ""多主题表格数据.xlsx""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.805
+}",,,,,,,,,,,,,,
+233514,url,费曼图振幅计算的表达式是什么?,费曼图振幅计算的表达式是\mathcal{M} = \bar{u}(p_1') (-ie\gamma^\mu) u(p_1) \frac{-ig_{\mu\nu}}{q^2} \bar{u}(p_2') (-ie\gamma^\nu) u(p_2) + \left( e^4 \int \frac{d^4 k}{(2\pi)^4} \frac{\bar{u}(p')\gamma^\alpha (\not{k} + m) \gamma^\beta u(p) \epsilon_\beta^{\lambda' *} \epsilon_\alpha^\lambda}{(k^2 - m^2 + i\epsilon)((p' - k)^2 - \mu^2 + i\epsilon)((p + k)^2 - \mu^2 + i\epsilon)} \right),很抱歉，我无法回答您关于费曼图振幅计算表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.47659698,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12845994"",
+    ""type"": 4,
+    ""content"": ""### 文本生成\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th></tr></thead><tbody><tr><td>文本生成</td><td>答案准确率</td><td>模型生成答案与人工标注的正确答案一致性</td><td>准确答案数 ÷ 总答案数</td><td>0.4</td></tr><tr><td></td><td>覆盖率</td><td>模型生成答案是否包含参考答案的核心信息点</td><td>生成答案覆盖的信息点数 ÷ 标准答案信息点数</td><td>0.5</td></tr><tr><td></td><td>容错性</td><td>有错别字的问题能否正确给出答案</td><td>可接受答案数 ÷ 总答案数</td><td>0.7</td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.44060498,
+    ""knowledgeName"": ""知识库模型评测.pdf""
+  }
+]",6.624,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于费曼图振幅计算表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.47659698,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12845994"",
+        ""type"": 4,
+        ""content"": ""### 文本生成\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th></tr></thead><tbody><tr><td>文本生成</td><td>答案准确率</td><td>模型生成答案与人工标注的正确答案一致性</td><td>准确答案数 ÷ 总答案数</td><td>0.4</td></tr><tr><td></td><td>覆盖率</td><td>模型生成答案是否包含参考答案的核心信息点</td><td>生成答案覆盖的信息点数 ÷ 标准答案信息点数</td><td>0.5</td></tr><tr><td></td><td>容错性</td><td>有错别字的问题能否正确给出答案</td><td>可接受答案数 ÷ 总答案数</td><td>0.7</td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.44060498,
+        ""knowledgeName"": ""知识库模型评测.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.624
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,费曼图振幅计算的积分部分是什么?,费曼图振幅计算的积分部分是\left( e^4 \int \frac{d^4 k}{(2\pi)^4} \frac{\bar{u}(p')\gamma^\alpha (\not{k} + m) \gamma^\beta u(p) \epsilon_\beta^{\lambda' *} \epsilon_\alpha^\lambda}{(k^2 - m^2 + i\epsilon)((p' - k)^2 - \mu^2 + i\epsilon)((p + k)^2 - \mu^2 + i\epsilon)} \right),很抱歉，我无法回答您关于费曼图振幅计算的积分部分的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.47946817,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",5.177,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于费曼图振幅计算的积分部分的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.47946817,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.177
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,高维张量分析的表达式是什么?,高维张量分析的表达式是\nabla \times (\nabla \times \vec{E}) = -\mu_0 \frac{\partial}{\partial t} \left( \epsilon_0 \frac{\partial \vec{E}}{\partial t} + \vec{P} \right) = \nabla (\nabla \cdot \vec{E}) - \nabla^2 \vec{E} = -\mu_0 \frac{\partial^2 \vec{D}}{\partial t^2} \quad \text{其中} \quad \vec{D} = \epsilon_0 \vec{E} + \vec{P} = \epsilon_0 (1 + \chi_e) \vec{E},很抱歉，我无法回答您关于高维张量分析表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5022533,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12845994"",
+    ""type"": 4,
+    ""content"": ""### 文本生成\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th></tr></thead><tbody><tr><td>文本生成</td><td>答案准确率</td><td>模型生成答案与人工标注的正确答案一致性</td><td>准确答案数 ÷ 总答案数</td><td>0.4</td></tr><tr><td></td><td>覆盖率</td><td>模型生成答案是否包含参考答案的核心信息点</td><td>生成答案覆盖的信息点数 ÷ 标准答案信息点数</td><td>0.5</td></tr><tr><td></td><td>容错性</td><td>有错别字的问题能否正确给出答案</td><td>可接受答案数 ÷ 总答案数</td><td>0.7</td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49185598,
+    ""knowledgeName"": ""知识库模型评测.pdf""
+  },
+  {
+    ""id"": ""10933814"",
+    ""type"": 1,
+    ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.49262094,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12845964"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th><th>得分</th></tr></thead><tbody><tr><td>文件解析</td><td>解析字符准确率</td><td>上传扫描件/截图, 人工转录文本作为标准答案</td><td>CAR 准确率 (字符级)</td><td>0.90</td><td>93</td></tr><tr><td></td><td>解析速度</td><td>上传文档, 统计解析耗时 (服务端排队机制)</td><td>平均解析时间 (秒)</td><td>1</td><td></td></tr><tr><td>文件切片</td><td>切片完整性</td><td>判断切片是否为一个完整的语义单元</td><td></td><td>0.3</td><td>90</td></tr><tr><td></td><td>覆盖率</td><td>文档切片后, 是否丢失重要内容</td><td></td><td>0.4</td><td>88</td></tr><tr><td>文本召回</td><td>Recall@K</td><td>有没有把正确答案召回来</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>Precision @K</td><td>前 K 个结果里有多少是对的</td><td></td><td>0.7</td><td></td></tr><tr><td></td><td>MRR</td><td>第一个正确答案出现的位置</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>nDCG</td><td>相关答案是不是排在靠前位置, 而且排序合理</td><td></td><td>0.7</td><td></td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5248159,
+    ""knowledgeName"": ""知识库模型评测.pdf""
+  }
+]",9.931,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于高维张量分析表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5022533,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12845994"",
+        ""type"": 4,
+        ""content"": ""### 文本生成\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th></tr></thead><tbody><tr><td>文本生成</td><td>答案准确率</td><td>模型生成答案与人工标注的正确答案一致性</td><td>准确答案数 ÷ 总答案数</td><td>0.4</td></tr><tr><td></td><td>覆盖率</td><td>模型生成答案是否包含参考答案的核心信息点</td><td>生成答案覆盖的信息点数 ÷ 标准答案信息点数</td><td>0.5</td></tr><tr><td></td><td>容错性</td><td>有错别字的问题能否正确给出答案</td><td>可接受答案数 ÷ 总答案数</td><td>0.7</td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49185598,
+        ""knowledgeName"": ""知识库模型评测.pdf""
+      },
+      {
+        ""id"": ""10933814"",
+        ""type"": 1,
+        ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.49262094,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12845964"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th><th>得分</th></tr></thead><tbody><tr><td>文件解析</td><td>解析字符准确率</td><td>上传扫描件/截图, 人工转录文本作为标准答案</td><td>CAR 准确率 (字符级)</td><td>0.90</td><td>93</td></tr><tr><td></td><td>解析速度</td><td>上传文档, 统计解析耗时 (服务端排队机制)</td><td>平均解析时间 (秒)</td><td>1</td><td></td></tr><tr><td>文件切片</td><td>切片完整性</td><td>判断切片是否为一个完整的语义单元</td><td></td><td>0.3</td><td>90</td></tr><tr><td></td><td>覆盖率</td><td>文档切片后, 是否丢失重要内容</td><td></td><td>0.4</td><td>88</td></tr><tr><td>文本召回</td><td>Recall@K</td><td>有没有把正确答案召回来</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>Precision @K</td><td>前 K 个结果里有多少是对的</td><td></td><td>0.7</td><td></td></tr><tr><td></td><td>MRR</td><td>第一个正确答案出现的位置</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>nDCG</td><td>相关答案是不是排在靠前位置, 而且排序合理</td><td></td><td>0.7</td><td></td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5248159,
+        ""knowledgeName"": ""知识库模型评测.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 9.931
+}",,,,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,高维张量分析的参数定义是什么?,高维张量分析的参数定义是\vec{D} = \epsilon_0 \vec{E} + \vec{P} = \epsilon_0 (1 + \chi_e) \vec{E},很抱歉，我无法回答您关于高维张量分析参数定义的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""12849264"",
+    ""type"": 1,
+    ""content"": ""### ⑥ 标准相关系数匹配\n$$R(x, y) = \\frac{\\sum_{x', y'} (T'(x', y') \\cdot I'(x + x', y + y'))}{\\sqrt{\\sum_{x', y'} T'(x', y')^2 \\cdot \\sum_{x', y'} I'(x + x', y + y')^2}}$$\n其中,\nT 代表模板图像, I 代表待匹配图像, R 表示当前坐标的匹配值\nx, y 代表当前搜索框在 I 矩阵中左上角元素的坐标  \nx', y' 代表T和搜索框框出来的 I 的矩阵的元素坐标\n三、代码实现\n1、利用 OpenCV 中的模板匹配函数 matchTemplate 实现, 输入模板图像、待匹配图像以及计算匹配值的方法, 得到 result 图像\nmatchTemplate: 函数的完整表达:\nmatchTemplate(image, templ, method[, result[, mask]])\nImage: 参数表示待匹配图像, 必须是 8 位整数或 32 位浮点。\nTempl: 参数表示模板图像, 必须不大于源图像并具有相同的数据类型。\nMethod: 参数表示计算匹配程度的方法。\nResult: 参数表示匹配结果图像, 必须是单通道 32 位浮点。如果 image 的尺寸为 W x H, templ 的尺寸为 w x h, 则 result 的尺寸为 (W-w+1) x (H-h+1)。"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.50605595,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  },
+  {
+    ""id"": ""12845964"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th><th>得分</th></tr></thead><tbody><tr><td>文件解析</td><td>解析字符准确率</td><td>上传扫描件/截图, 人工转录文本作为标准答案</td><td>CAR 准确率 (字符级)</td><td>0.90</td><td>93</td></tr><tr><td></td><td>解析速度</td><td>上传文档, 统计解析耗时 (服务端排队机制)</td><td>平均解析时间 (秒)</td><td>1</td><td></td></tr><tr><td>文件切片</td><td>切片完整性</td><td>判断切片是否为一个完整的语义单元</td><td></td><td>0.3</td><td>90</td></tr><tr><td></td><td>覆盖率</td><td>文档切片后, 是否丢失重要内容</td><td></td><td>0.4</td><td>88</td></tr><tr><td>文本召回</td><td>Recall@K</td><td>有没有把正确答案召回来</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>Precision @K</td><td>前 K 个结果里有多少是对的</td><td></td><td>0.7</td><td></td></tr><tr><td></td><td>MRR</td><td>第一个正确答案出现的位置</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>nDCG</td><td>相关答案是不是排在靠前位置, 而且排序合理</td><td></td><td>0.7</td><td></td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.53376395,
+    ""knowledgeName"": ""知识库模型评测.pdf""
+  }
+]",6.545,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于高维张量分析参数定义的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""12849264"",
+        ""type"": 1,
+        ""content"": ""### ⑥ 标准相关系数匹配\n$$R(x, y) = \\frac{\\sum_{x', y'} (T'(x', y') \\cdot I'(x + x', y + y'))}{\\sqrt{\\sum_{x', y'} T'(x', y')^2 \\cdot \\sum_{x', y'} I'(x + x', y + y')^2}}$$\n其中,\nT 代表模板图像, I 代表待匹配图像, R 表示当前坐标的匹配值\nx, y 代表当前搜索框在 I 矩阵中左上角元素的坐标  \nx', y' 代表T和搜索框框出来的 I 的矩阵的元素坐标\n三、代码实现\n1、利用 OpenCV 中的模板匹配函数 matchTemplate 实现, 输入模板图像、待匹配图像以及计算匹配值的方法, 得到 result 图像\nmatchTemplate: 函数的完整表达:\nmatchTemplate(image, templ, method[, result[, mask]])\nImage: 参数表示待匹配图像, 必须是 8 位整数或 32 位浮点。\nTempl: 参数表示模板图像, 必须不大于源图像并具有相同的数据类型。\nMethod: 参数表示计算匹配程度的方法。\nResult: 参数表示匹配结果图像, 必须是单通道 32 位浮点。如果 image 的尺寸为 W x H, templ 的尺寸为 w x h, 则 result 的尺寸为 (W-w+1) x (H-h+1)。"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.50605595,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      },
+      {
+        ""id"": ""12845964"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th><th>得分</th></tr></thead><tbody><tr><td>文件解析</td><td>解析字符准确率</td><td>上传扫描件/截图, 人工转录文本作为标准答案</td><td>CAR 准确率 (字符级)</td><td>0.90</td><td>93</td></tr><tr><td></td><td>解析速度</td><td>上传文档, 统计解析耗时 (服务端排队机制)</td><td>平均解析时间 (秒)</td><td>1</td><td></td></tr><tr><td>文件切片</td><td>切片完整性</td><td>判断切片是否为一个完整的语义单元</td><td></td><td>0.3</td><td>90</td></tr><tr><td></td><td>覆盖率</td><td>文档切片后, 是否丢失重要内容</td><td></td><td>0.4</td><td>88</td></tr><tr><td>文本召回</td><td>Recall@K</td><td>有没有把正确答案召回来</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>Precision @K</td><td>前 K 个结果里有多少是对的</td><td></td><td>0.7</td><td></td></tr><tr><td></td><td>MRR</td><td>第一个正确答案出现的位置</td><td></td><td>0.8</td><td></td></tr><tr><td></td><td>nDCG</td><td>相关答案是不是排在靠前位置, 而且排序合理</td><td></td><td>0.7</td><td></td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.53376395,
+        ""knowledgeName"": ""知识库模型评测.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.545
+}",,,,,,,,,,,,,,
+233514,url,复杂积分变换的表达式是什么?,复杂积分变换的表达式是\mathcal{F}\{f(t)\} = \int_{-\infty}^{\infty} f(t) e^{-i\omega t} dt = \frac{1}{\sqrt{2\alpha}} e^{-\omega^2/(4\alpha)} \quad \text{且} \quad \mathcal{F}^{-1}\{F(\omega)\} = \frac{1}{2\pi} \int_{-\infty}^{\infty} F(\omega) e^{i\omega t} d\omega,很抱歉，我无法回答您关于复杂积分变换表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5371152,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",5.269,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于复杂积分变换表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5371152,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.269
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,复杂积分变换的逆变换表达式是什么?,复杂积分变换的逆变换表达式是\mathcal{F}^{-1}\{F(\omega)\} = \frac{1}{2\pi} \int_{-\infty}^{\infty} F(\omega) e^{i\omega t} d\omega,很抱歉，我无法回答您关于复杂积分变换逆变换表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4748726,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",5.532,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于复杂积分变换逆变换表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4748726,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.532
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,复杂积分变换的逆变换表达式是什么?,配分函数的展开式是Z = \sum_{N=0}^{\infty} \frac{z^N}{N!} \iiint d^3 r_1 \cdots d^3 r_N \exp \left[ -\beta \sum_{i<j} V(\vec{r_i} - \vec{r_j}) \right] = \prod_{k} \frac{V}{\lambda_T^3} \exp \left( \beta \mu k \right) \quad \text{其中} \quad \lambda_T = \sqrt{\frac{h^2}{2\pi m k_B T}},很抱歉，我无法回答您关于配分函数展开式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.5410226,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12846354"",
+    ""type"": 4,
+    ""content"": ""## 四、分值设计\n\n<table><thead><tr><th>核心功能</th><th>文本</th><th>图片</th><th>音频</th><th>视频</th><th>分值</th></tr></thead><tbody><tr><td>解析/切片</td><td>100</td><td>100</td><td>0</td><td>0</td><td>35</td></tr><tr><td>内容召回</td><td>100</td><td>100</td><td>0</td><td>0</td><td>30</td></tr><tr><td>生成</td><td>100</td><td>100</td><td>0</td><td>0</td><td>20</td></tr></tbody></table>\n\n注: 红色部分为缺失部分"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.53180945,
+    ""knowledgeName"": ""知识库模型评测.pdf""
+  }
+]",6.373,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于配分函数展开式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.5410226,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12846354"",
+        ""type"": 4,
+        ""content"": ""## 四、分值设计\n\n<table><thead><tr><th>核心功能</th><th>文本</th><th>图片</th><th>音频</th><th>视频</th><th>分值</th></tr></thead><tbody><tr><td>解析/切片</td><td>100</td><td>100</td><td>0</td><td>0</td><td>35</td></tr><tr><td>内容召回</td><td>100</td><td>100</td><td>0</td><td>0</td><td>30</td></tr><tr><td>生成</td><td>100</td><td>100</td><td>0</td><td>0</td><td>20</td></tr></tbody></table>\n\n注: 红色部分为缺失部分"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.53180945,
+        ""knowledgeName"": ""知识库模型评测.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.373
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,复杂积分变换的逆变换表达式是什么?,配分函数的参数定义是\lambda_T = \sqrt{\frac{h^2}{2\pi m k_B T}},很抱歉，我无法回答您关于配分函数参数定义的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""12849444"",
+    ""type"": 1,
+    ""content"": ""result图像\n(1) result 中数据的含义\n模板匹配函数依次计算模板与待匹配图片的重叠区域的相似度,并将结果存入映射图像\nresult 当中,也就是说 result 图像中的每一个点的值代表了一次相似度比较结果\n(2) 如何 result 中获得最佳匹配区域\n使用函数 MinMaxLoc, 根据选择的匹配方法不同, 从 result 中提取最大值/最小值 (相似度最高) 以及相似度最高时对应的位置 (即模板滑行时左上角的坐标)\nminMaxLoc 函数的完整表达:\nminMaxLoc(src[, mask], minVal, maxVal, minLoc, maxLoc)\nsrc 参数表示输入单通道图像。\nmask 参数表示用于选择子数组的可选掩码。\nminVal 参数表示返回的最小值, 如果不需要, 则使用 NULL。\nmaxVal 参数表示返回的最大值, 如果不需要, 则使用 NULL。\nminLoc 参数表示返回的最小位置的指针(在2D情况下); 如果不需要,  \n则使用 NULL。\nmaxLoc 参数表示返回的最大位置的指针（在 2D 情况下）；如果不需要，则使用 NULL。"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.55816627,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  }
+]",6.238,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于配分函数参数定义的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""12849444"",
+        ""type"": 1,
+        ""content"": ""result图像\n(1) result 中数据的含义\n模板匹配函数依次计算模板与待匹配图片的重叠区域的相似度,并将结果存入映射图像\nresult 当中,也就是说 result 图像中的每一个点的值代表了一次相似度比较结果\n(2) 如何 result 中获得最佳匹配区域\n使用函数 MinMaxLoc, 根据选择的匹配方法不同, 从 result 中提取最大值/最小值 (相似度最高) 以及相似度最高时对应的位置 (即模板滑行时左上角的坐标)\nminMaxLoc 函数的完整表达:\nminMaxLoc(src[, mask], minVal, maxVal, minLoc, maxLoc)\nsrc 参数表示输入单通道图像。\nmask 参数表示用于选择子数组的可选掩码。\nminVal 参数表示返回的最小值, 如果不需要, 则使用 NULL。\nmaxVal 参数表示返回的最大值, 如果不需要, 则使用 NULL。\nminLoc 参数表示返回的最小位置的指针(在2D情况下); 如果不需要,  \n则使用 NULL。\nmaxLoc 参数表示返回的最大位置的指针（在 2D 情况下）；如果不需要，则使用 NULL。"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.55816627,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 6.238
+}",,,,,,,,,,,,,,
+233514,url,复杂积分变换的逆变换表达式是什么?,流形度规的表达式是ds^2 = g_{\mu\nu} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) c^2 dt^2 + \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2 \theta d\phi^2),很抱歉，我无法回答您关于流形度规表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""10933844"",
+    ""type"": 1,
+    ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.46739298,
+    ""knowledgeName"": ""url_long.pdf""
+  },
+  {
+    ""id"": ""12849204"",
+    ""type"": 1,
+    ""content"": ""### ④ 标准相关性匹配\n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') \\cdot I'(x + x', y + y'))}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4363147,
+    ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+  },
+  {
+    ""id"": ""12845994"",
+    ""type"": 4,
+    ""content"": ""### 文本生成\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th></tr></thead><tbody><tr><td>文本生成</td><td>答案准确率</td><td>模型生成答案与人工标注的正确答案一致性</td><td>准确答案数 ÷ 总答案数</td><td>0.4</td></tr><tr><td></td><td>覆盖率</td><td>模型生成答案是否包含参考答案的核心信息点</td><td>生成答案覆盖的信息点数 ÷ 标准答案信息点数</td><td>0.5</td></tr><tr><td></td><td>容错性</td><td>有错别字的问题能否正确给出答案</td><td>可接受答案数 ÷ 总答案数</td><td>0.7</td></tr></tbody></table>\n\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.47986755,
+    ""knowledgeName"": ""知识库模型评测.pdf""
+  },
+  {
+    ""id"": ""10933814"",
+    ""type"": 1,
+    ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.52511376,
+    ""knowledgeName"": ""url_long.pdf""
+  }
+]",10.212,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于流形度规表达式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""10933844"",
+        ""type"": 1,
+        ""content"": ""& \\quad \\times \\Psi(\\mathbf{r}_1) \\Psi(\\mathbf{r}_2) \\Psi(\\mathbf{r}_3)\n\\end{aligned}\n\\quad \\text{d}^3\\mathbf{r}_1 \\text{d}^3\\mathbf{r}_2 \\text{d}^3\\mathbf{r}_3\n复杂统计分布联合概率密度函数\nf_{\\{X, Y\\}}(x, y) = \\frac{\\left(\\frac{1}{2}\\pi\\sigma_X\\sigma_Y\\right)^{\\frac{1}{2}}\\left(1-\\rho\\right)^{\\frac{1}{2}}}{\\left(\\exp\\left[-\\frac{1}{2}\\left(1-\\rho\\right)^2\\right]\\right)^{\\frac{1}{2}}\\left(\\frac{1-\\rho}{\\mu_X}\\right)^{\\frac{1}{2}}}  \n$$\n\\begin{align*}\nds^2 &= g_{\\{\\mu\\nu\\}} dx^\\mu dx^\\nu = -\\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right) dt^2 + \\\\\n&\\quad \\left(1 - \\frac{2GM}{c^2 r} + \\frac{Q^2 G}{4\\pi\\epsilon_0 c^4 r^2} - \\frac{\\Lambda r^2}{3}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2)\n\\end{align*}\n$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.46739298,
+        ""knowledgeName"": ""url_long.pdf""
+      },
+      {
+        ""id"": ""12849204"",
+        ""type"": 1,
+        ""content"": ""### ④ 标准相关性匹配\n$$R(x, y) = \\frac{\\sum_{x', y'} (T(x', y') \\cdot I'(x + x', y + y'))}{\\sqrt{\\sum_{x', y'} T(x', y')^2 \\cdot \\sum_{x', y'} I(x + x', y + y')^2}}$$"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4363147,
+        ""knowledgeName"": ""自动化测试--模拟人工实现滑块验证.pdf""
+      },
+      {
+        ""id"": ""12845994"",
+        ""type"": 4,
+        ""content"": ""### 文本生成\n\n<table><thead><tr><th>评测维度</th><th>指标名称</th><th>指标解释</th><th>计算方式</th><th>推荐 α</th></tr></thead><tbody><tr><td>文本生成</td><td>答案准确率</td><td>模型生成答案与人工标注的正确答案一致性</td><td>准确答案数 ÷ 总答案数</td><td>0.4</td></tr><tr><td></td><td>覆盖率</td><td>模型生成答案是否包含参考答案的核心信息点</td><td>生成答案覆盖的信息点数 ÷ 标准答案信息点数</td><td>0.5</td></tr><tr><td></td><td>容错性</td><td>有错别字的问题能否正确给出答案</td><td>可接受答案数 ÷ 总答案数</td><td>0.7</td></tr></tbody></table>\n\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.47986755,
+        ""knowledgeName"": ""知识库模型评测.pdf""
+      },
+      {
+        ""id"": ""10933814"",
+        ""type"": 1,
+        ""content"": ""platform=Aura&processingLevel=L2&project=MEaSUREs&lat=35.6762&long=139.65\n03&bbox=-71.06%2C42.36%2C-70.86%2C42.46&startTime=2021-01-01&EndTime=2\n022-12-31&timeResolution=daily&dayNightBoth=day&sortKeys=short_name%2C%2\nBversion&provider=GES_DISC&campaignFocus=&portal=GHRC&gridType=lat&mbr=\nPolygon((-180+-90%2C180+-90%2C180+90%2C-180+90%2C-180+-90))&view=table&\npg[0][id]=f6a29a1d-71ff-4a1e-8daa-e08e4e2df2c6&pg[0][v]=2&pg[0][gsk]=-start dat\ne\n量子力学薛定谔方程推导公式\ni\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r}, t) =\n\\left\\langle -\\frac{\\hbar^2}{2m} \\left( \\mathbf{nabla} \\right)^2 + V(\\mathbf{r}, t) \\right\\rangle \\Psi(\\mathbf{r}, t)\n= \\hat{H}\\Psi(\\mathbf{r}, t)\n\\quad\n\\begin{aligned}[t]\n& \\text{quad } \\text{text{其中}} \\\\\n& \\text{quad } \\Psi(\\mathbf{r}, t) =\n\\end{aligned}\n\\frac{1}{2}(\\mathbf{r} \\cdot \\hat{\\mathbf{r}})^2\n\\quad\n\\begin{aligned}[t]\n& \\text{iint}_{\\{-\\infty, \\infty\\}^3} \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_1) \\hat{\\Psi}(\\mathbf{r}_2) \\hat{\\Psi}^{\\dagger}(\\mathbf{r}_3) \\\\\n"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.52511376,
+        ""knowledgeName"": ""url_long.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 10.212
+}",,,,,,,10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",10933844,"& \quad \times \Psi(\mathbf{r}_1) \Psi(\mathbf{r}_2) \Psi(\mathbf{r}_3)
+\end{aligned}
+\quad \text{d}^3\mathbf{r}_1 \text{d}^3\mathbf{r}_2 \text{d}^3\mathbf{r}_3
+复杂统计分布联合概率密度函数
+f_{\{X, Y\}}(x, y) = \frac{\left(\frac{1}{2}\pi\sigma_X\sigma_Y\right)^{\frac{1}{2}}\left(1-\rho\right)^{\frac{1}{2}}}{\left(\exp\left[-\frac{1}{2}\left(1-\rho\right)^2\right]\right)^{\frac{1}{2}}\left(\frac{1-\rho}{\mu_X}\right)^{\frac{1}{2}}}  
+$$
+\begin{align*}
+ds^2 &= g_{\{\mu\nu\}} dx^\mu dx^\nu = -\left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right) dt^2 + \\
+&\quad \left(1 - \frac{2GM}{c^2 r} + \frac{Q^2 G}{4\pi\epsilon_0 c^4 r^2} - \frac{\Lambda r^2}{3}\right)^{-1} dr^2 + r^2 (d\theta^2 + \sin^2\theta d\phi^2)
+\end{align*}
+$$",,,,
+233514,url,复杂积分变换的逆变换表达式是什么?,流形度规的参数形式是g_{\mu\nu} dx^\mu dx^\nu,很抱歉，我无法回答您关于流形度规参数形式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。,"[
+  {
+    ""id"": ""12672924"",
+    ""type"": 4,
+    ""content"": ""\n\n<table><thead><tr><th>□ A= 需求名称</th><th>A= 提出原因</th><th>产品目标</th><th>A= 验收标准</th></tr></thead><tbody><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr></tbody></table>\n\n## 2.2 设计稿地址"",
+    ""question"": null,
+    ""answer"": null,
+    ""keywords"": [],
+    ""score"": 0.4799794,
+    ""knowledgeName"": ""【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf""
+  }
+]",5.516,"{
+  ""success"": true,
+  ""code"": 0,
+  ""msg"": ""success"",
+  ""data"": {
+    ""result"": ""很抱歉，我无法回答您关于流形度规参数形式的问题，因为提供的参考信息中没有相关内容。请您提供更多详细信息或联系相关部门获取帮助。"",
+    ""refer"": [
+      {
+        ""id"": ""12672924"",
+        ""type"": 4,
+        ""content"": ""\n\n<table><thead><tr><th>□ A= 需求名称</th><th>A= 提出原因</th><th>产品目标</th><th>A= 验收标准</th></tr></thead><tbody><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr></tbody></table>\n\n## 2.2 设计稿地址"",
+        ""question"": null,
+        ""answer"": null,
+        ""keywords"": [],
+        ""score"": 0.4799794,
+        ""knowledgeName"": ""【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf""
+      }
+    ],
+    ""recommend"": [],
+    ""canAnswer"": false,
+    ""score"": [],
+    ""quoteKnowledge"": [],
+    ""structuredClass"": null
+  },
+  ""_response_time"": 5.516
+}",,,,,,,,,,,,,,

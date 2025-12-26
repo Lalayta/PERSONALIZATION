@@ -111,8 +111,8 @@ class FileUploadClient:
 
 if __name__ == "__main__":
     env = "formal"
-    user_name = "zhuli1001"
-    file_path = r"D:\Users\zhuli1001\pyprojects\LangChainTest\knowledge-test\data\input\url\url_long.pdf"
+    user_name = "chenjialing"
+    file_path = r"C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\《软件安全测试艺术》ch01.pdf"
 
     # 获取登录会话
     session_manager = SessionManager(env= env)

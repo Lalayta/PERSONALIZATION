@@ -79,9 +79,9 @@ class KnowledgeCutClient:
             return {}
 
 def main():
-    user_name = "zhuli1001"
-    kl_id = 61584
-    file_path = r"D:\Users\zhuli1001\pyprojects\LangChainTest\knowledge-test\data\input\picture\pic_test.docx"
+    user_name = "chenjialing"
+    kl_id = 121914 
+    file_path = r"C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\2309.15217v2.pdf"
 
     # 获取登录会话
     session_manager = SessionManager(env="prod")

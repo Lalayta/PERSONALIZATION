@@ -1,153 +1,170 @@
 """
-自定义 LangChain ChatModel 封装
-兼容 AIGCClient 请求结构
+AIGC API 客户端模块
+提供多模型支持的统一调用接口
 """
-import os
-import sys
+
 import requests
 import json
-from dotenv import load_dotenv
-load_dotenv()# 加载 .env文件
-python_path = os.getenv("PYTHONPATH")
-if python_path and python_path not in sys.path:
-    sys.path.insert(0,python_path)
-
-from knowledge_test.utils.logger import Logger
+import logging
 from typing import Optional, Dict, Any, List
-from langchain_core.language_models.chat_models import BaseChatModel
-from langchain_core.messages import BaseMessage, HumanMessage, SystemMessage, AIMessage
-from langchain_core.outputs import ChatGeneration, ChatResult
 
-logger = Logger.get_logger('AIGCClient')
-# 禁止日志冒泡到 root，避免重复打印
-logger.propagate = False
+logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
 
-class AIGCClient(BaseChatModel):
+class AIGCClient:
     """
-    封装 AIGCClient 的调用，适配 LangChain ChatModel
+    AIGC服务客户端，支持多种模型调用
+    特性：
+    - 多模型配置管理
+    - 请求参数自动合并
+    - 响应结构验证
+    - 详细的错误日志
     """
 
-    url: str
-    headers: Dict[str, str]
-    model: str
-    channel: Optional[str] = None
-    max_tokens: int = 1000  # 默认值
-    enable_stream: bool = False  # >>> 优化位置：支持流式参数
-    temperature: float = 0.7  # >>> 优化位置：支持温度参数
-    top_p: float = 1.0  # >>> 优化位置：支持 top_p 参数
-
-    # >>> 优化位置：LangChain >=0.2.x 要求显式字段定义（pydantic v2兼容）
-    def __init__(self, default_params: Optional[Dict[str, Any]] = None, **kwargs: Any):
-        if default_params:
-            kwargs.update(default_params)  # 将 default_params 展开合并
-        super().__init__(**kwargs)
-
-    def _convert_messages(self, messages: List[BaseMessage]) -> List[Dict[str, str]]:
-        """LangChain 的 BaseMessage 转换成 API 消息格式"""
-        result = []
-        for msg in messages:
-            if isinstance(msg, HumanMessage):
-                result.append({"role": "user", "content": msg.content})
-            elif isinstance(msg, SystemMessage):
-                result.append({"role": "system", "content": msg.content})
-            elif isinstance(msg, AIMessage):
-                result.append({"role": "assistant", "content": msg.content})
-            else:
-                raise ValueError(f"不支持的消息类型: {type(msg)}")
-        return result
-
-    def _generate(
-        self, messages: List[BaseMessage], stop: Optional[List[str]] = None, **kwargs: Any
-    ) -> ChatResult:
-        """
-        核心方法：返回 ChatResult，而不是 dict
-        """
-
-        payload = {
-            "model": self.model,
-            "maxTokens": self.max_tokens,
-            "temperature": self.temperature,
-            "top_p": self.top_p,
-            "messages": self._convert_messages(messages),
-            "session": "123e4567-e89b-12d3-a456-426614174000", 
+    def __init__(self):
+        """初始化模型配置"""
+        self.models = {
+            "chatgpt": {
+                "url": "http://fosp-gateway.vemic.com/aigc-direct/api/aigc-server-t2/mix/v1/chat/completion/plus",
+                "headers": {
+                    "Content-Type": "application/json",
+                    "Open-ID": "hrIjaJ495biYds56jT",
+                    "Developer-Secret": "sxnEM90Q",
+                    "Service-Code": "aigc-direct",
+                    "Service-Type": "3",
+                    "User-Flag": "auto_test_answer_quality"
+                },
+                "default_params": {
+                    "model": "gpt-4o-mini",
+                    "channel": "OpenAI",
+                    "maxTokens": 10000,
+                }
+            },
+            "deepseek": {
+                "url": "http://192.168.25.10:30061/v1/chat/completions",
+                "headers": {
+                    "Content-Type": "application/json",
+                },
+                "default_params": {
+                    "model": "/xuhao/xcxhy/models/QwQ-32B-AWQ",
+                    "stream": False,
+                    "max_tokens": 5012,
+                    "frequency_penalty": 0.0,
+                    "presence_penalty": 0.0,
+                    "top_p": 1.0,
+                }
+            },
+            "qianwen": {
+                "url": "http://192.168.25.10:32317/v1/chat/completions",
+                "headers": {
+                    "Content-Type": "application/json",
+                },
+                "default_params": {
+                    "model": "/Qwen3-32B-AWQ",
+                    "stream": False,
+                    "max_tokens": 5012,
+                    "frequency_penalty": 0.0,
+                    "presence_penalty": 0.0,
+                    "top_p": 1.0,
+                }
+            }
         }
 
-        if self.channel:
-            payload["channel"] = self.channel
+    def call_api(
+            self,
+            model_type: str,
+            system_prompt: str,
+            user_prompt: str,
+            **extra_params
+    ) -> Optional[Dict[str, Any]]:
+        """
+        调用指定模型的API
 
-        # >>> 优化位置：kwargs 会覆盖默认参数
-        payload["stream"] = self.enable_stream
-        payload.update(kwargs)
+        参数:
+            model_type: 模型类型（chatgpt/deepseek/qianwen）
+            system_prompt: 系统提示词
+            user_prompt: 用户提示词
+            extra_params: 额外参数（将覆盖默认参数）
 
-        logger.info(f"这个是请求内容{payload}")
-        logger.info(f"这个是请求头{self.headers}")
-        logger.info(f"这个是url{self.url}")
+        返回:
+            API响应数据（失败时返回None）
+        """
+        # 参数校验
+        if model_type not in self.models:
+            raise ValueError(f"不支持的模型类型: {model_type}")
+        if not system_prompt or not user_prompt:
+            raise ValueError("system_prompt 和 user_prompt 不能为空")
+
+        model_config = self.models[model_type]
+        url = model_config["url"]
+        headers = model_config["headers"]
+
+        # 构建请求消息
+        messages = [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ]
+
+        # 合并参数
+        data = {**model_config["default_params"], **extra_params}
+        data["messages"] = messages
 
         try:
-            response = requests.post(self.url, headers=self.headers, json=payload, timeout=60, proxies={"http":None,"https":None})
+            logging.info(f"[调试] 正在调用 {model_type} API...")
+            response = requests.post(url, headers=headers, json=data, timeout=300)
+
+            # 添加原始响应日志
+            logging.info("\n=== 原始API响应 ===")
+            logging.info(f"HTTP状态码: {response.status_code}")
+            logging.info(f"响应内容: {response.text[:500]}...")
+            logging.info("=================\n")
+
             response.raise_for_status()
-            data = response.json()
 
-            # >>> 优化位置：兼容多种响应结构
-            if "data" in data and isinstance(data["data"], dict) and "text" in data["data"]:
-                text = data["data"]["text"]
-            elif "choices" in data and len(data["choices"]) > 0:
-                # OpenAI 风格
-                text = data["choices"][0]["message"]["content"]
-            elif "output" in data:
-                # DeepSeek / Qianwen 风格
-                text = data["output"]
-            else:
-                raise ValueError(f"未能解析响应: {data}")
+            try:
+                result = response.json()
+                # 添加解析后的响应日志
+                logging.info("\n=== 解析后的API响应 ===")
+                logging.info(json.dumps(result, indent=2, ensure_ascii=False)[:500] + "...")
+                logging.info("=====================\n")
 
-            # 转换成 AIMessage
-            ai_msg = AIMessage(content=text)
-            generation = ChatGeneration(message=ai_msg)
-            return ChatResult(generations=[generation])
+                return result
+            except json.JSONDecodeError:
+                logging.info("[错误] 无法解析API响应为JSON")
+                logging.info("原始响应:", response.text[:500])
+                return None
 
         except requests.RequestException as e:
-            raise RuntimeError(f"请求出错: {e}")
+            logging.info(f"[错误] 调用 {model_type} API 失败: {str(e)}")
+            if hasattr(e, 'response') and e.response is not None:
+                logging.info(f"错误响应内容: {e.response.text[:500]}")
+            return None
 
-    @property
-    def _llm_type(self) -> str:
-        return "custom_chat_llm"
 
-# 使用示例
-if __name__ == "__main__":
+if __name__ == '__main__':
+    client = AIGCClient()
 
-    llm_chat = AIGCClient(
-        url= "http://fosp-gateway.vemic.com/aigc-direct/api/aigc-server-t2/mix/v1/chat/completion/plus",
-        headers= {
-                "Content-Type": "application/json",
-                "Open-ID": "Im14F3LHQa72ool5Od",
-                "Developer-Secret": "lRMpLoRP",
-                "Service-Code": "aigc-direct",
-                "Service-Type": "3",
-                "User-Flag": "auto_test_answer_quality"
-                },
-
-        default_params={
-            "model": "gpt-4.1",
-            "channel": "OpenAI",
-            "maxTokens": 10000,
-        },
-        vendor="chatgpt",
+    # 测试ChatGPT模型
+    chatgpt_response = client.call_api(
+        model_type="chatgpt",
+        system_prompt="你是一个聊天机器人",
+        user_prompt="你好，请返回JSON格式的测试响应"
     )
+    logging.info("ChatGPT Response:", chatgpt_response)
 
-    llm_qianwen = AIGCClient(
-        url= "http://192.168.25.10:32317/v1/chat/completions",
-        headers= {"Content-Type": "application/json"},
-        model= "/Qwen3-32B-AWQ",
-        stream= False,
-        max_tokens= 5012,
-        frequency_penalty= 0.0,
-        presence_penalty= 0.0,
-        top_p= 1.0,
-        vendor= "qianwen"
+    # 测试Deepseek模型
+    deepseek_response = client.call_api(
+        model_type="deepseek",
+        system_prompt="你是一个智能问答机器人",
+        user_prompt="你好",
+        temperature=0.8,
+        top_p=0.9
     )
+    logging.info("Deepseek Response:", deepseek_response)
 
-    result = llm_chat.invoke([
-        SystemMessage(content="你是一个聊天机器人"),
-        HumanMessage(content="你好，请用JSON格式回答我：今天的心情如何？")
-    ])
-    print(f"{result}")
+    # 测试Qianwen模型
+    qianwen_response = client.call_api(
+        model_type="qianwen",
+        system_prompt="你是一个聊天机器人",
+        user_prompt="你好"
+    )
+    logging.info("Qianwen Response:", qianwen_response)

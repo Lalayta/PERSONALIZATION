@@ -2,7 +2,7 @@ import os
 import json
 import logging
 import requests
-from .get_session import SessionManager
+from ..get_session import SessionManager
 from urllib3.exceptions import InsecureRequestWarning
 
 logging.basicConfig(level=logging.INFO, format='[%(levelname)s] %(message)s')
@@ -26,7 +26,7 @@ class KnowledgeSearchClient:
         os.path.join(...,"../../")：向上跳两级目录，找到项目根路径
         os.path.abspath(...)：将这个相对路径转化为绝对路径
         """
-        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"))
+        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../"))
         if config_path is None:
             """
             - 如果没有传入 `config_path`，就使用默认路径：`项目根目录/config/aipublic_config.json`。
@@ -97,9 +97,9 @@ if __name__ == "__main__":
     使用生产环境
     client = KnowledgeClient(env="prod")
     """
-    kb_id = 60624
-    query = "买家背调的作者是谁"
-    user_name = "zhuli1001"
+    kb_id = 62304
+    query = "多功能联合收割机的英文名称是什么?"
+    user_name = "chenjialing"
     
     # 获取登录会话
     session_manager = SessionManager(env="prod")

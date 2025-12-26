@@ -3077,3 +3077,1201 @@
 2025-10-13 16:09:55 | INFO | AIGCClient | 这个是请求内容{'model': 'gpt-4.1', 'maxTokens': 1000, 'temperature': 0.7, 'top_p': 1.0, 'messages': [{'role': 'system', 'content': '你是一个聊天机器人'}, {'role': 'user', 'content': '你好，请用JSON格式回答我：今天的心情如何？'}], 'session': '123e4567-e89b-12d3-a456-426614174000', 'channel': 'OpenAI', 'stream': False}
 2025-10-13 16:09:55 | INFO | AIGCClient | 这个是请求头{'Content-Type': 'application/json', 'Open-ID': 'Im14F3LHQa72ool5Od', 'Developer-Secret': 'lRMpLoRP', 'Service-Code': 'aigc-direct', 'Service-Type': '3', 'User-Flag': 'auto_test_answer_quality'}
 2025-10-13 16:09:55 | INFO | AIGCClient | 这个是urlhttp://fosp-gateway.vemic.com/aigc-direct/api/aigc-server-t2/mix/v1/chat/completion/plus
+2025-10-22 15:39:24 | INFO | get_file_content | 请先安装依赖：pip install python-docx pdfplumber pandas openpyxl
+2025-10-22 15:56:04 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-22 15:56:05 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-22 15:56:05 | INFO | SessionManager | 
+2025-10-22 16:04:40 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-22 16:04:41 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-22 16:04:41 | INFO | SessionManager | 
+2025-10-22 16:14:57 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-22 16:14:57 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-22 16:14:57 | INFO | SessionManager | 
+2025-10-22 17:16:21 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-22 17:16:22 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-22 17:16:22 | INFO | SessionManager | 
+2025-10-22 17:18:16 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-22 17:18:16 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-22 17:18:16 | INFO | SessionManager | 
+2025-10-22 17:21:06 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-22 17:21:07 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-22 17:21:11 | INFO | SessionManager | 
+2025-10-23 10:36:55 | INFO | SessionManager | https://aipublic.vemic.com/auth/user
+2025-10-23 10:36:55 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/user?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-23 10:36:55 | INFO | SessionManager | 
+2025-10-23 10:40:52 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 10:40:53 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-23 10:40:53 | INFO | SessionManager | 
+2025-10-23 11:43:48 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 11:43:49 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-23 11:43:49 | INFO | SessionManager | 
+2025-10-23 11:46:16 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 11:46:17 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-23 11:46:17 | INFO | SessionManager | 
+2025-10-23 11:48:09 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 11:48:09 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a771baf1-639c-4e63-8d2d-87ca2d0f5de9
+2025-10-23 11:48:09 | INFO | SessionManager | a771baf1-639c-4e63-8d2d-87ca2d0f5de9
+2025-10-23 11:52:21 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 11:52:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: b7c6c616-6106-44dd-9c0e-843e65f96d04
+2025-10-23 11:52:21 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{'http': 'http://192.168.16.110:9090'}
+2025-10-23 11:52:21 | INFO | FileUploadClient | 这个是上传的文件路径C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\2309.15217v2.pdf
+2025-10-23 11:52:21 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"PQmEqHzrWxDg","fileName":"2309.15217v2.pdf","fileUrl":"//aipublic.vemic.com/file/download/PQmEqHzrWxDg","fileSize":226.55,"fileExtension":"pdf"}}
+2025-10-23 11:52:21 | INFO | KnowledgeCutClient | 上传结果: {'ffsId': 'PQmEqHzrWxDg', 'file_name': '2309.15217v2.pdf', 'name': '2309.15217v2', 'fileExtension': 'pdf', 'fileSize': 226.55}
+2025-10-23 11:52:21 | INFO | KnowledgeCutClient | 知识切割成功: 2309.15217v2.pdf -> {'success': True, 'code': 0, 'msg': 'success', 'data': 232794}
+2025-10-23 13:08:00 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:08:00 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d5a03b14-e721-4485-8039-6edb02ec73e3
+2025-10-23 13:08:00 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{}
+2025-10-23 13:08:00 | INFO | FileUploadClient | 这个是上传的文件路径C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\《软件安全测试艺术》ch01.pdf
+2025-10-23 13:08:02 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"zEQmqSPbRnHu","fileName":"《软件安全测试艺术》ch01.pdf","fileUrl":"//aipublic.vemic.com/file/download/zEQmqSPbRnHu","fileSize":2947.0,"fileExtension":"pdf"}}
+2025-10-23 13:08:02 | INFO | FileUploadClient | [上传结果]: {'ffsId': 'zEQmqSPbRnHu', 'file_name': '《软件安全测试艺术》ch01.pdf', 'name': '《软件安全测试艺术》ch01', 'fileExtension': 'pdf', 'fileSize': 2947.0}
+2025-10-23 13:32:07 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:32:07 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ea6c297e-bddf-4c4e-a6ab-f219184035ac
+2025-10-23 13:32:07 | INFO | DecodeFfsID | 这个是请求的相关内容：headers= {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}, proxies= {'http': 'http://192.168.16.110:9090'}
+2025-10-23 13:32:07 | INFO | DecodeFfsID | 这个是响应内容363374
+2025-10-23 13:32:07 | INFO | DecodeFfsID | 这个是解码后的数据363374
+2025-10-23 13:37:20 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:37:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3875522d-b4da-4df6-a13d-9f4453442d8e
+2025-10-23 13:41:51 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:41:51 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: dbaa16b3-236b-4064-b268-45cd6055ebed
+2025-10-23 13:50:19 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:50:19 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4bae4f1f-c5d0-46f6-80cd-17c33733d43c
+2025-10-23 13:51:02 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:51:02 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 046fd157-87e8-4682-90a2-ce94ec190af1
+2025-10-23 13:53:29 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:53:29 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-23 13:55:05 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 13:55:05 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7895b529-f5e6-488f-8bda-90859853b944
+2025-10-23 14:00:02 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:00:02 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3a9a0c77-5c57-4a35-a6df-b2fc98d012e7
+2025-10-23 14:04:29 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:04:29 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8a8cdab9-a4e9-48d7-b109-b43380be5b43
+2025-10-23 14:07:20 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:07:20 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: df178ee0-9126-477a-8261-bc71c62846ff
+2025-10-23 14:10:45 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:10:45 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ec89d385-d3e8-49c4-a6d3-a2f4684a5297
+2025-10-23 14:16:15 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:16:16 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 87931512-33a9-4892-be38-e306718d330e
+2025-10-23 14:16:16 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{'http': 'http://192.168.16.110:9090'}
+2025-10-23 14:16:16 | INFO | FileUploadClient | 这个是上传的文件路径C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\《软件安全测试艺术》ch01.pdf
+2025-10-23 14:16:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"QxnEjpGMDJDu","fileName":"《软件安全测试艺术》ch01.pdf","fileUrl":"//aipublic.vemic.com/file/download/QxnEjpGMDJDu","fileSize":2947.0,"fileExtension":"pdf"}}
+2025-10-23 14:16:18 | INFO | FileAnalysisAndCut | 这个是文件上传的加密idQxnEjpGMDJDu
+2025-10-23 14:16:18 | INFO | DecodeFfsID | 这个是请求的相关内容：headers= {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}, proxies= {'http': 'http://192.168.16.110:9090'}
+2025-10-23 14:16:19 | INFO | DecodeFfsID | 这个是响应内容183024
+2025-10-23 14:16:19 | INFO | DecodeFfsID | 这个是解码后的数据183024
+2025-10-23 14:16:19 | INFO | FileAnalysisAndCut | 文件解析和切片接口初始化完成 headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Open-ID': 'jHnWgXo1Q3QvtMaequ', 'Developer-Secret': 'i2osUJvk', 'Service-Code': 'aim_knowledge_server-pre'}, proxies={}
+2025-10-23 14:16:19 | INFO | FileAnalysisAndCut | 这个是文件切片和解析的接口请求内容：{'uuid': '359cd891-f04b-465c-ab58-8f97de8cb5fd', 'fileType': 'pdf', 'fileName': '《软件安全测试艺术》ch01', 'ffsKey': '183024', 'fileLabel': 'generic', 'storageForm': 'knowledge', 'mode': '1', 'test': True, 'maxSlicelen': 3867}
+2025-10-23 14:16:19 | INFO | FileAnalysisAndCut | 上传成功, status=200
+2025-10-23 14:21:55 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:21:57 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 275dfb9f-71aa-477c-b801-686d78421336
+2025-10-23 14:21:57 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{}
+2025-10-23 14:21:57 | INFO | FileUploadClient | 这个是上传的文件路径C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\《软件安全测试艺术》ch01.pdf
+2025-10-23 14:21:57 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"emJxSwTDJEIO","fileName":"《软件安全测试艺术》ch01.pdf","fileUrl":"//aipublic.vemic.com/file/download/emJxSwTDJEIO","fileSize":2947.0,"fileExtension":"pdf"}}
+2025-10-23 14:21:57 | INFO | TaskResultClient | 这个是文件上传的加密idemJxSwTDJEIO
+2025-10-23 14:21:57 | INFO | DecodeFfsID | 这个是请求的相关内容：headers= {'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'}, proxies= {}
+2025-10-23 14:21:59 | INFO | DecodeFfsID | 这个是响应内容179694
+2025-10-23 14:21:59 | INFO | DecodeFfsID | 这个是解码后的数据179694
+2025-10-23 14:21:59 | INFO | FileAnalysisAndCut | 文件解析和切片接口初始化完成 headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Open-ID': 'jHnWgXo1Q3QvtMaequ', 'Developer-Secret': 'i2osUJvk', 'Service-Code': 'aim_knowledge_server'}, proxies={}
+2025-10-23 14:21:59 | INFO | FileAnalysisAndCut | 这个是文件切片和解析的接口请求内容：{'uuid': '359cd891-f04b-465c-ab58-8f97de8cb5fd', 'fileType': 'pdf', 'fileName': '《软件安全测试艺术》ch01', 'ffsKey': '179694', 'fileLabel': 'generic', 'storageForm': 'knowledge', 'mode': '1', 'test': False, 'maxSlicelen': 3867}
+2025-10-23 14:21:59 | INFO | FileAnalysisAndCut | 上传成功, status=200
+2025-10-23 14:21:59 | INFO | TaskResultClient | 文件解析和切片接口初始化完成 headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Open-ID': 'jHnWgXo1Q3QvtMaequ', 'Developer-Secret': 'i2osUJvk', 'Service-Code': 'aim_knowledge_server'}, proxies={}
+2025-10-23 14:21:59 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:21:59 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:21:59 | INFO | TaskResultClient | 这个是第1次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:21:59 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:00 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:00 | INFO | TaskResultClient | 这个是第2次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:00 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:00 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:00 | INFO | TaskResultClient | 这个是第3次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:01 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:01 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:01 | INFO | TaskResultClient | 这个是第4次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:01 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:02 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:02 | INFO | TaskResultClient | 这个是第5次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:02 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:02 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:02 | INFO | TaskResultClient | 这个是第6次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:03 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:03 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:03 | INFO | TaskResultClient | 这个是第7次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:03 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:03 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:03 | INFO | TaskResultClient | 这个是第8次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:04 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:04 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:04 | INFO | TaskResultClient | 这个是第9次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:04 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:04 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:04 | INFO | TaskResultClient | 这个是第10次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:05 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:05 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:05 | INFO | TaskResultClient | 这个是第11次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:06 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:06 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:06 | INFO | TaskResultClient | 这个是第12次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:06 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:06 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:06 | INFO | TaskResultClient | 这个是第13次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:07 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:07 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:07 | INFO | TaskResultClient | 这个是第14次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:07 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:07 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:07 | INFO | TaskResultClient | 这个是第15次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:08 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:08 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:08 | INFO | TaskResultClient | 这个是第16次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:08 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:08 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:08 | INFO | TaskResultClient | 这个是第17次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:09 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:09 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:09 | INFO | TaskResultClient | 这个是第18次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:09 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:09 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:09 | INFO | TaskResultClient | 这个是第19次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:10 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:10 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:10 | INFO | TaskResultClient | 这个是第20次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:11 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:11 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:11 | INFO | TaskResultClient | 这个是第21次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:11 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:11 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:11 | INFO | TaskResultClient | 这个是第22次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:12 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:12 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:12 | INFO | TaskResultClient | 这个是第23次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:12 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:12 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:12 | INFO | TaskResultClient | 这个是第24次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:13 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:13 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:13 | INFO | TaskResultClient | 这个是第25次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:13 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:13 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:13 | INFO | TaskResultClient | 这个是第26次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:14 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:14 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:14 | INFO | TaskResultClient | 这个是第27次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:14 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:14 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:14 | INFO | TaskResultClient | 这个是第28次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:15 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:15 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:15 | INFO | TaskResultClient | 这个是第29次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:15 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:16 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:16 | INFO | TaskResultClient | 这个是第30次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:16 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:16 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:16 | INFO | TaskResultClient | 这个是第31次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:17 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:17 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:17 | INFO | TaskResultClient | 这个是第32次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:17 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:18 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:18 | INFO | TaskResultClient | 这个是第33次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:18 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:18 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:18 | INFO | TaskResultClient | 这个是第34次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:19 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:19 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:19 | INFO | TaskResultClient | 这个是第35次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:19 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:19 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:19 | INFO | TaskResultClient | 这个是第36次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:20 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:20 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:20 | INFO | TaskResultClient | 这个是第37次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:20 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:20 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:20 | INFO | TaskResultClient | 这个是第38次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:21 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:23 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:23 | INFO | TaskResultClient | 这个是第39次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:24 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:24 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:24 | INFO | TaskResultClient | 这个是第40次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:24 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:24 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:24 | INFO | TaskResultClient | 这个是第41次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:25 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:25 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:25 | INFO | TaskResultClient | 这个是第42次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:25 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:25 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:25 | INFO | TaskResultClient | 这个是第43次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:26 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:26 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:26 | INFO | TaskResultClient | 这个是第44次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:26 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:26 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:26 | INFO | TaskResultClient | 这个是第45次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:27 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:27 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:27 | INFO | TaskResultClient | 这个是第46次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:27 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:27 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:27 | INFO | TaskResultClient | 这个是第47次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:28 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:28 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:28 | INFO | TaskResultClient | 这个是第48次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:29 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:29 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:29 | INFO | TaskResultClient | 这个是第49次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:29 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:29 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:29 | INFO | TaskResultClient | 这个是第50次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:30 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:30 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:30 | INFO | TaskResultClient | 这个是第51次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:30 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:30 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:30 | INFO | TaskResultClient | 这个是第52次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:31 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:31 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:31 | INFO | TaskResultClient | 这个是第53次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:31 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:31 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:31 | INFO | TaskResultClient | 这个是第54次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:32 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:32 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:32 | INFO | TaskResultClient | 这个是第55次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:32 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:32 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:32 | INFO | TaskResultClient | 这个是第56次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:33 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:33 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:33 | INFO | TaskResultClient | 这个是第57次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:33 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:33 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:33 | INFO | TaskResultClient | 这个是第58次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:34 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:34 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:34 | INFO | TaskResultClient | 这个是第59次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:34 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:34 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:34 | INFO | TaskResultClient | 这个是第60次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:35 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:35 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:35 | INFO | TaskResultClient | 这个是第61次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:35 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:36 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:36 | INFO | TaskResultClient | 这个是第62次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:36 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:36 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:36 | INFO | TaskResultClient | 这个是第63次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:37 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:37 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:37 | INFO | TaskResultClient | 这个是第64次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:37 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:37 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:37 | INFO | TaskResultClient | 这个是第65次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:38 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:38 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:38 | INFO | TaskResultClient | 这个是第66次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:38 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:38 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:38 | INFO | TaskResultClient | 这个是第67次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:39 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:39 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:39 | INFO | TaskResultClient | 这个是第68次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:39 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:39 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:39 | INFO | TaskResultClient | 这个是第69次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:40 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:40 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:40 | INFO | TaskResultClient | 这个是第70次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'processing', 'success': True, 'code': 0, 'msg': 'Task is processing', 'data': {'task_id': 'f20be36e'}}
+2025-10-23 14:22:40 | INFO | TaskResultClient | 请求任务结果接口: http://fosp-gateway.vemic.com/aim_knowledge_server/task_result/f20be36e
+2025-10-23 14:22:42 | INFO | TaskResultClient | 任务 f20be36e 成功完成
+2025-10-23 14:22:42 | INFO | TaskResultClient | 这个是第71次轮询！，返回内容为{'task_id': 'f20be36e', 'status': 'completed', 'success': True, 'code': 0, 'msg': 'success', 'data': {'ffsKeys': ['5eb8b532kno'], 'task_id': 'f20be36e'}}
+2025-10-23 14:22:42 | INFO | TaskResultClient | 轮询结束！
+2025-10-23 14:26:21 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 14:26:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 734cc844-22a0-4d47-8121-3d526998e05e
+2025-10-23 14:26:21 | INFO | KnowledgeListDetailBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-23 14:26:21 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232974&pageNo=1&pageSize=5
+2025-10-23 14:26:21 | INFO | KnowledgeListDetailBaseClient | 总共筛选到 0 条处理完成的数据
+2025-10-23 16:31:32 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 16:31:32 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 0f5d6789-6136-487c-8f8f-2e3f3d30b5a7
+2025-10-23 16:31:32 | INFO | KnowledgeListDetailBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-23 16:31:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232974&pageNo=1&pageSize=5
+2025-10-23 16:31:32 | INFO | KnowledgeListDetailBaseClient | 总共筛选到 0 条处理完成的数据
+2025-10-23 16:32:48 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 16:32:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2ded7036-93cb-4fb9-bec5-79c503f879ec
+2025-10-23 16:32:49 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-23 16:32:49 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=121914&pageNo=1&pageSize=5
+2025-10-23 16:33:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-23 16:33:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a82bd87d-39d7-4f87-8b35-da5c73ab8d64
+2025-10-23 16:33:49 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-23 16:33:49 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=121914&pageNo=0&pageSize=15
+2025-10-24 16:31:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-24 16:31:10 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3e4a893e-3493-4bfa-8b14-52bdb7facbba
+2025-10-27 09:11:39 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:11:39 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7b8d4c35-794b-4806-b77a-7dbefaef042f
+2025-10-27 09:15:03 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:15:03 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d7c3064e-a7a8-4dc5-989d-0201df4720a7
+2025-10-27 09:16:21 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:16:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d8cea2c0-052f-4720-bf83-c30b53dd113d
+2025-10-27 09:30:44 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:30:44 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 139eb584-16e3-45d6-baa0-bc7cc4d6efb5
+2025-10-27 09:31:20 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:31:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 449bd49f-4c1b-4167-bbc8-12a240cc714e
+2025-10-27 09:34:25 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:34:25 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 35391e3e-3151-4536-bc9f-ab40927332dd
+2025-10-27 09:44:33 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:44:33 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-27 09:44:51 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:44:52 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f4327ad4-1271-40ec-bdea-cf033e486c4c
+2025-10-27 09:49:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 09:49:11 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a7a704ab-09b1-4bd9-ad19-2ef2cb578d58
+2025-10-27 10:11:06 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 10:11:06 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 31a72161-16ad-4d2d-842b-6a473c0aa4dd
+2025-10-27 10:15:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 10:15:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: af7b0bb7-532c-493b-9e49-aa46d668650d
+2025-10-27 10:24:20 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 10:24:20 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f8267363-283b-4428-bd73-fdc2d74b0c47
+2025-10-27 10:42:25 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 10:42:26 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9df8cada-b1e4-4e51-9738-b8a452d7ed38
+2025-10-27 10:52:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 10:52:10 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: df09fec3-b45b-4a50-b6ee-36657fc0e984
+2025-10-27 10:58:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 10:58:54 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 22b750d0-b9a6-4f03-ac90-80a4871d2166
+2025-10-27 11:22:31 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:22:31 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d40b1d2d-7edb-48eb-be8d-78ef28f7573c
+2025-10-27 11:26:07 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:26:07 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: fb7964fe-9481-43b4-9295-483108c5c7f2
+2025-10-27 11:33:23 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:33:23 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 18b8155a-6df2-4971-9c6c-169198b46543
+2025-10-27 11:38:18 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:38:18 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9cfdaca9-0ba9-450e-9cde-814797327fd5
+2025-10-27 11:45:19 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:45:19 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a05c5637-cdc6-48fd-ba1b-685ed12b9571
+2025-10-27 11:50:04 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:50:04 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 082e8ea4-6598-48d9-b914-721cdefa398a
+2025-10-27 11:51:13 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:51:13 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 07e91d2c-0585-455f-a500-03763a816912
+2025-10-27 11:52:51 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 11:52:51 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 5921e4ff-ea08-4c2d-a27b-d3378e60d6fe
+2025-10-27 12:11:20 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 12:11:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a5250b94-cac1-4ba0-8ca7-69992aafb6a6
+2025-10-27 12:13:39 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 12:13:39 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: aab7893b-1b33-424a-bba8-8e4cc8d64811
+2025-10-27 12:18:53 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 12:18:53 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7c8692cf-6525-4ba7-871b-d0dfd64938f8
+2025-10-27 13:02:24 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:02:24 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 49e1780b-3e15-4429-bf05-f193533cfebc
+2025-10-27 13:06:23 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:06:23 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2382bdad-3d5e-4048-be2b-fa0fb92af2a9
+2025-10-27 13:08:01 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:08:01 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 6b6537b1-fff8-40b5-b7a8-845b77f4f701
+2025-10-27 13:10:13 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:10:13 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7a619311-0de9-4689-ace8-f703b55000c0
+2025-10-27 13:11:25 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:11:25 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9ff3b5b2-a645-49b4-9e0a-1befc40dcb54
+2025-10-27 13:17:01 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:17:02 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 503 Service Unavailable')))
+2025-10-27 13:17:36 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:17:36 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 48194ba6-ae97-4366-8177-78956b5687c0
+2025-10-27 13:22:08 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:22:08 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2b3d4bae-0b46-47df-b2ab-552f118f68b7
+2025-10-27 13:23:20 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:23:20 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ce573306-2179-4a41-b241-91e28140f858
+2025-10-27 13:28:19 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:28:20 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 793ef0e5-3ee9-4029-a190-03a1539dbc44
+2025-10-27 13:28:42 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:28:42 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 33662a1a-1f9f-4460-a740-c6c159c9c5fe
+2025-10-27 13:34:59 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:34:59 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2a475b20-6724-4c3e-8670-4d8b1d75b7f2
+2025-10-27 13:36:47 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:36:47 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 94c5b362-789c-432e-9c8f-1b16083c47d1
+2025-10-27 13:41:23 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:41:23 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: c2fca8e8-201f-427b-86b8-4dd8b28b3c6f
+2025-10-27 13:45:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:45:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3af7e232-54f2-409a-b4cf-cff99b5ea950
+2025-10-27 13:48:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:48:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d0f0526b-997a-44ec-b5cc-51ef7045e09f
+2025-10-27 13:49:30 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:49:30 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7bac07e0-e09a-4cf6-9373-c5307d9e259a
+2025-10-27 13:54:14 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:54:14 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a26ee305-e594-4abb-838f-38abfd95f187
+2025-10-27 13:55:56 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 13:55:56 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a6952345-fb08-4214-a865-013ed7f8ea53
+2025-10-27 14:00:22 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:00:22 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 5adcfb0b-66ae-4546-87a0-5fa64049d6f3
+2025-10-27 14:02:13 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:02:13 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4dd411a3-4884-4a09-a9d5-0a223ae00ee9
+2025-10-27 14:04:33 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:04:33 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3cb4144a-24d0-473a-9265-62c5cec913ca
+2025-10-27 14:09:33 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:09:33 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 0e12e2a2-46d2-457a-902f-e3ee179ecbb1
+2025-10-27 14:10:45 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:10:45 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 01c730cb-2684-47f2-a880-bfda958cab1e
+2025-10-27 14:11:14 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:11:15 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ef27a636-2153-4016-9de5-8b6727be1454
+2025-10-27 14:15:52 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:15:52 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8bea3dbb-3676-455e-8be9-020d516902c4
+2025-10-27 14:22:17 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:22:18 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7cf3f4f9-9cd4-4987-92b4-f229e334dc07
+2025-10-27 14:24:55 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:24:55 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: e12f83e0-0718-471f-8fc9-2f9031bf02a0
+2025-10-27 14:27:27 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:27:27 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 14717826-7883-4eff-a0ad-544ca8eeeda8
+2025-10-27 14:28:03 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:28:03 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: bae1c366-76db-4f7f-b197-20c4e5094ff5
+2025-10-27 14:30:43 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:30:43 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ba208d46-e620-4423-a4f3-948932d317bd
+2025-10-27 14:32:42 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:32:42 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1682d307-453f-4d26-9499-7d7709dcaee1
+2025-10-27 14:34:53 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:34:53 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 886943d9-3cdb-4c95-8787-883877afac8c
+2025-10-27 14:36:38 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:36:38 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3f717237-4a82-4fc4-a3a0-1edf6ebd45ad
+2025-10-27 14:40:52 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:40:52 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ba4f7d9a-673c-4fdb-95d7-74bdf22185bb
+2025-10-27 14:44:28 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 14:44:28 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a02c2f17-0dcc-4c83-8c37-7eca4a0ab06b
+2025-10-27 15:11:36 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 15:11:36 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1d8fdf8e-da50-4b17-8339-36cb796bfe02
+2025-10-27 15:20:07 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 15:20:07 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9fd905e5-13f2-4bdb-83ff-6b60cd59dba3
+2025-10-27 15:22:04 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 15:22:04 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d078ab56-22f8-4c76-8bb7-f6413d4fca9c
+2025-10-27 16:16:11 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 16:16:11 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 117829a4-69e6-4f0c-8269-7e66ce223a96
+2025-10-27 16:17:18 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 16:17:19 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f61ecffe-82af-4623-acb4-2ed78ed68095
+2025-10-27 16:47:11 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 16:47:11 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: be39fe9f-2ab6-483e-b38c-627f532adcf2
+2025-10-27 16:47:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 16:47:55 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 32a139d1-fa72-40b9-9381-a7d072035362
+2025-10-27 16:48:46 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 16:48:46 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a5d6814d-d21e-45f1-8577-812bb4d45827
+2025-10-27 17:14:02 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:14:02 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a811e065-d6e4-4b01-bfcc-86001e0bb8bd
+2025-10-27 17:16:17 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:16:17 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7976de10-d402-4cea-bd5b-18886d3dcbd7
+2025-10-27 17:20:06 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:20:17 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001DDB7677990>: Failed to resolve 'aipublic.vemic.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-27 17:20:51 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:20:51 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: b8da6aa4-ffdf-4e05-83ac-d8935595952b
+2025-10-27 17:21:37 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:21:37 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a58f6eb5-f2e6-4431-84ee-be9275259584
+2025-10-27 17:26:05 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:26:06 | INFO | SessionManager | get_Session接口登录失败: HTTPSConnectionPool(host='aipublic.vemic.com', port=443): Max retries exceeded with url: /auth/login?userName=chenjialing (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000245CE3B68D0>: Failed to resolve 'aipublic.vemic.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-27 17:27:44 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:27:44 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8279e057-43eb-4994-bb6a-6d3ff39458bd
+2025-10-27 17:28:55 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:28:55 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1d236a07-5565-4eb1-9a76-deb9730cd470
+2025-10-27 17:30:01 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:30:01 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 18796566-91ed-42e1-b841-a409eec7ce03
+2025-10-27 17:30:53 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:30:53 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 31740a9c-bd36-412f-a101-64551eeb057a
+2025-10-27 17:39:28 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-27 17:39:28 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7351fbe5-c7f2-4eff-8bbc-813407295702
+2025-10-28 10:03:15 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-28 10:03:15 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 222ee4b3-e7af-4474-817f-ac58789b4e2c
+2025-10-28 10:03:15 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-28 10:03:16 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=62304&pageNo=1&pageSize=5
+2025-10-28 10:24:12 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-28 10:24:12 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: e43a0e33-15f6-4a26-8a2c-a40244ea9414
+2025-10-28 10:24:12 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | 环境 prod 登录成功，用户：chenjialing
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | 开始获取知识库 62304 的知识与切片数据...
+2025-10-28 10:24:12 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=62304&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [1/62] 知识ID=233514（url_long.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233514&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [2/62] 知识ID=233484（自动化测试--模拟人工实现滑块验证.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233484&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [3/62] 知识ID=176604（邮箱配置.docx） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176604&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [4/62] 知识ID=294044（移动应用Android端的UI自动化测试实例（Appium+java）.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294044&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [5/62] 知识ID=294014（国际线25-01需求方案.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294014&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [6/62] 知识ID=176574（【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176574&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [7/62] 知识ID=176544（dishuiji-166891585-170425-1704-22.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176544&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [8/62] 知识ID=176514（知识库模型评测.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176514&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [9/62] 知识ID=293894（买家邮件回复半自动化测试过程.pdf） -> 获取切片中...
+2025-10-28 10:24:12 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293894&pageNo=1&pageSize=100
+2025-10-28 10:24:12 | INFO | KnowledgeSliceCollector | [10/62] 知识ID=293924（使用AI生成自动化测试脚本.pdf） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293924&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [11/62] 知识ID=293954（数据标注方法_表格数据.xlsx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293954&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [12/62] 知识ID=293984（小数据测试.xlsx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293984&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [13/62] 知识ID=233454（买家邮件自动化发送测试方法总结.pdf） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233454&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [14/62] 知识ID=176484（多主题表格数据_20250626_144234.xlsx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176484&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [15/62] 知识ID=233364（多主题表格数据_20250626_145035.xlsx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233364&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [16/62] 知识ID=233394（多主题表格数据_20250626_150007.xlsx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233394&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [17/62] 知识ID=233424（国际线25-01需求方案.pdf） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233424&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [18/62] 知识ID=293864（供应商邮箱验证功能测试总结.docx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293864&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [19/62] 知识ID=176424（测试软件.docx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176424&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [20/62] 知识ID=176454（多主题表格数据_20250626_134944.xlsx） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176454&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [21/62] 知识ID=233334（大模型安全解决方案白皮书.pdf） -> 获取切片中...
+2025-10-28 10:24:13 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233334&pageNo=1&pageSize=100
+2025-10-28 10:24:13 | INFO | KnowledgeSliceCollector | [22/62] 知识ID=293804（多主题表格数据.xlsx） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293804&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [23/62] 知识ID=293834（多主题表格数据_20250626_140918.xlsx） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293834&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [24/62] 知识ID=233244（MICTEST-191037941-170425-1630-20.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233244&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [25/62] 知识ID=233304（百卓优采接口自动化测试（使用postman）.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233304&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [26/62] 知识ID=293744（url_test.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293744&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [27/62] 知识ID=293774（WEB+UI+自动化测试.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293774&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [28/62] 知识ID=176394（MICTEST-128442622-170425-1627-14.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176394&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [29/62] 知识ID=293654（llava+13B+提示词自动化测试.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293654&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [30/62] 知识ID=293684（MICTEST-128442782-170425-1715-34.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293684&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [31/62] 知识ID=293714（MICTEST-184915059-170425-1711-28.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293714&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [32/62] 知识ID=293624（jacoco结合自动化测试统计集成测试代码覆盖率.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293624&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [33/62] 知识ID=233154（infosec-76649872-170425-1719-36.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233154&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [34/62] 知识ID=176334（FTM自动化测试集创建步骤.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176334&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [35/62] 知识ID=233184（infosec-184921960-120925-1600-166.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233184&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [36/62] 知识ID=176364（infosec-136451319-120925-1602-168.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176364&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [37/62] 知识ID=233214（infosec-220645020-120925-1600-164.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233214&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [38/62] 知识ID=233094（dishuiji-73467304-170425-1627-12.pdf） -> 获取切片中...
+2025-10-28 10:24:14 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233094&pageNo=1&pageSize=100
+2025-10-28 10:24:14 | INFO | KnowledgeSliceCollector | [39/62] 知识ID=293534（dishuiji-73467294-170425-1710-26.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293534&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [40/62] 知识ID=233124（dishuiji-73468392-170425-1629-18.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233124&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [41/62] 知识ID=293564（dishuiji-73468374-170425-1712-32.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293564&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [42/62] 知识ID=293594（dishuiji-84714526-170425-1711-30.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293594&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [43/62] 知识ID=293444（8000_考勤管理制度.docx） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293444&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [44/62] 知识ID=233034（8000服务号.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233034&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [45/62] 知识ID=293474（AIdept-04-01Charles-170425-1627-10.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293474&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [46/62] 知识ID=233064（AIdept-230183748-170425-1707-24.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233064&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [47/62] 知识ID=293504（dishuiji-72424343-170425-1628-16.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293504&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [48/62] 知识ID=293414（7000.docx） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293414&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [49/62] 知识ID=233004（7000_2.docx） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233004&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [50/62] 知识ID=176244（7000.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176244&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [51/62] 知识ID=176274（7000_1.docx） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176274&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [52/62] 知识ID=176304（7000_3.docx） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176304&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [53/62] 知识ID=293384（6000.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293384&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [54/62] 知识ID=232974（12+天宫-自动化测试综合管理平台.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232974&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [55/62] 知识ID=176214（2024.6.pdf） -> 获取切片中...
+2025-10-28 10:24:15 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176214&pageNo=1&pageSize=100
+2025-10-28 10:24:15 | INFO | KnowledgeSliceCollector | [56/62] 知识ID=293354（6000.docx） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293354&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | [57/62] 知识ID=232944（【海外线3月】Sourcing AI .pdf） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232944&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | [58/62] 知识ID=176154（【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176154&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | [59/62] 知识ID=176184（【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176184&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | [60/62] 知识ID=293294（【创新线3月】买家背调.pdf） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293294&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | [61/62] 知识ID=293324（【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293324&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | [62/62] 知识ID=232914（【海外线2月】Sourcing AI 用户体验优化+精确匹配场景深入.pdf） -> 获取切片中...
+2025-10-28 10:24:16 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232914&pageNo=1&pageSize=100
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | 共获取到 1959 条切片记录。
+2025-10-28 10:24:16 | INFO | KnowledgeSliceCollector | 结果已保存至文件：knowledge_62304_slices.csv
+2025-10-28 15:00:09 | INFO | AIGCClient | 这个是请求内容{'model': 'gpt-4.1', 'maxTokens': 1000, 'temperature': 0.7, 'top_p': 1.0, 'messages': [{'role': 'system', 'content': '你是一个聊天机器人'}, {'role': 'user', 'content': '你好，请用JSON格式回答我：今天的心情如何？'}], 'session': '123e4567-e89b-12d3-a456-426614174000', 'channel': 'OpenAI', 'stream': False}
+2025-10-28 15:00:09 | INFO | AIGCClient | 这个是请求头{'Content-Type': 'application/json', 'Open-ID': 'Im14F3LHQa72ool5Od', 'Developer-Secret': 'lRMpLoRP', 'Service-Code': 'aigc-direct', 'Service-Type': '3', 'User-Flag': 'auto_test_answer_quality'}
+2025-10-28 15:00:09 | INFO | AIGCClient | 这个是urlhttp://fosp-gateway.vemic.com/aigc-direct/api/aigc-server-t2/mix/v1/chat/completion/plus
+2025-10-28 15:01:14 | INFO | AIGCClient | 这个是请求内容{'model': '/Qwen3-32B-AWQ', 'maxTokens': 5012, 'temperature': 0.7, 'top_p': 1.0, 'messages': [{'role': 'system', 'content': '你是一个聊天机器人'}, {'role': 'user', 'content': '你好，请用JSON格式回答我：今天的心情如何？'}], 'session': '123e4567-e89b-12d3-a456-426614174000', 'stream': False}
+2025-10-28 15:01:14 | INFO | AIGCClient | 这个是请求头{'Content-Type': 'application/json'}
+2025-10-28 15:01:14 | INFO | AIGCClient | 这个是urlhttp://192.168.25.10:32317/v1/chat/completions
+2025-10-30 12:08:12 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-30 12:08:13 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 00b202d1-d90e-44e1-a117-8ba16a086390
+2025-10-30 12:13:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-30 12:13:54 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 17c62710-06d7-4faa-a253-d131d3ae9e54
+2025-10-30 12:16:24 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-30 12:16:24 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9cb5169a-e949-48eb-9f0f-a9c39abd8856
+2025-10-31 13:20:33 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-31 13:20:33 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 0a7ad0fe-55ed-4320-8bd0-8169e11496ed
+2025-10-31 13:23:17 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-31 13:23:17 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: b00ade22-6c95-40ab-9968-5280ea0dde67
+2025-10-31 14:13:24 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-10-31 14:13:24 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 45278f95-5757-449e-a7d9-5a09dd9709fe
+2025-11-03 09:30:45 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 09:30:45 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 98c45a8f-250e-4028-90c4-46aef4fdcee3
+2025-11-03 18:45:06 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 18:45:06 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 51453881-7fc6-450f-9101-8c94beb48f32
+2025-11-03 19:00:34 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 19:00:36 | INFO | SessionManager | get_Session接口登录失败: Expecting value: line 1 column 1 (char 0)
+2025-11-03 19:11:00 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 19:11:02 | INFO | SessionManager | get_Session接口登录失败: Expecting value: line 1 column 1 (char 0)
+2025-11-03 19:11:13 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 19:11:13 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1eb6956a-f72c-4c66-9f34-13a2be4b9aa2
+2025-11-03 19:16:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 19:16:55 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 51ad522d-3951-4b10-b121-9656ddc8cf87
+2025-11-03 19:19:12 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-03 19:19:12 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 60cf03e5-ab88-435d-a5e1-c3ed42e85e7d
+2025-11-04 08:42:01 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 08:42:01 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1fb9c692-dce6-4833-a72a-f06e9726775a
+2025-11-04 08:49:50 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 08:49:50 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1b0de58b-89b4-4f0b-8974-7ac4361207ca
+2025-11-04 08:54:38 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 08:54:38 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8ef52bfd-6751-4ce5-a710-d50fa631c9ec
+2025-11-04 08:55:48 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 08:55:48 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: fb9ec49c-72f2-4c36-9f91-2f8461ec09b4
+2025-11-04 09:24:04 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 09:24:04 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7249eb9b-a6e8-4593-9c4c-0fcee0d63605
+2025-11-04 09:27:26 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 09:27:26 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f8f7b544-006b-455c-ab83-9eaab88b5c16
+2025-11-04 09:35:15 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 09:35:15 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a0d3b561-f0e1-4664-a86f-2d410cd3625e
+2025-11-04 09:42:05 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 09:42:05 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 095a6d0c-6e05-4a3e-a12e-f66303c34ad9
+2025-11-04 11:53:31 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 11:53:31 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 313254aa-ed1b-42cd-95ea-798ae892bfd3
+2025-11-04 11:53:31 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-11-04 11:53:31 | INFO | KnowledgeListDetailBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | 环境 prod 登录成功，用户：chenjialing
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | 开始获取知识库 62304 的知识与切片数据...
+2025-11-04 11:53:31 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=62304&pageNo=1&pageSize=100
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | [1/62] 知识ID=233514（url_long.pdf） -> 获取切片中...
+2025-11-04 11:53:31 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233514&pageNo=1&pageSize=100
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | [2/62] 知识ID=233484（自动化测试--模拟人工实现滑块验证.pdf） -> 获取切片中...
+2025-11-04 11:53:31 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233484&pageNo=1&pageSize=100
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | [3/62] 知识ID=176604（邮箱配置.docx） -> 获取切片中...
+2025-11-04 11:53:31 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176604&pageNo=1&pageSize=100
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | [4/62] 知识ID=294044（移动应用Android端的UI自动化测试实例（Appium+java）.pdf） -> 获取切片中...
+2025-11-04 11:53:31 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294044&pageNo=1&pageSize=100
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | [5/62] 知识ID=294014（国际线25-01需求方案.pdf） -> 获取切片中...
+2025-11-04 11:53:31 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294014&pageNo=1&pageSize=100
+2025-11-04 11:53:31 | INFO | KnowledgeSliceCollector | [6/62] 知识ID=176574（【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176574&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [7/62] 知识ID=176544（dishuiji-166891585-170425-1704-22.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176544&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [8/62] 知识ID=176514（知识库模型评测.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176514&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [9/62] 知识ID=293894（买家邮件回复半自动化测试过程.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293894&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [10/62] 知识ID=293924（使用AI生成自动化测试脚本.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293924&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [11/62] 知识ID=293954（数据标注方法_表格数据.xlsx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293954&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [12/62] 知识ID=293984（小数据测试.xlsx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293984&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [13/62] 知识ID=233454（买家邮件自动化发送测试方法总结.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233454&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [14/62] 知识ID=176484（多主题表格数据_20250626_144234.xlsx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176484&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [15/62] 知识ID=233364（多主题表格数据_20250626_145035.xlsx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233364&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [16/62] 知识ID=233394（多主题表格数据_20250626_150007.xlsx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233394&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [17/62] 知识ID=233424（国际线25-01需求方案.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233424&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [18/62] 知识ID=293864（供应商邮箱验证功能测试总结.docx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293864&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [19/62] 知识ID=176424（测试软件.docx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176424&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [20/62] 知识ID=176454（多主题表格数据_20250626_134944.xlsx） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176454&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [21/62] 知识ID=233334（大模型安全解决方案白皮书.pdf） -> 获取切片中...
+2025-11-04 11:53:32 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233334&pageNo=1&pageSize=100
+2025-11-04 11:53:32 | INFO | KnowledgeSliceCollector | [22/62] 知识ID=293804（多主题表格数据.xlsx） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293804&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [23/62] 知识ID=293834（多主题表格数据_20250626_140918.xlsx） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293834&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [24/62] 知识ID=233244（MICTEST-191037941-170425-1630-20.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233244&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [25/62] 知识ID=233304（百卓优采接口自动化测试（使用postman）.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233304&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [26/62] 知识ID=293744（url_test.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293744&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [27/62] 知识ID=293774（WEB+UI+自动化测试.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293774&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [28/62] 知识ID=176394（MICTEST-128442622-170425-1627-14.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176394&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [29/62] 知识ID=293654（llava+13B+提示词自动化测试.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293654&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [30/62] 知识ID=293684（MICTEST-128442782-170425-1715-34.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293684&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [31/62] 知识ID=293714（MICTEST-184915059-170425-1711-28.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293714&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [32/62] 知识ID=293624（jacoco结合自动化测试统计集成测试代码覆盖率.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293624&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [33/62] 知识ID=233154（infosec-76649872-170425-1719-36.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233154&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [34/62] 知识ID=176334（FTM自动化测试集创建步骤.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176334&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [35/62] 知识ID=233184（infosec-184921960-120925-1600-166.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233184&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [36/62] 知识ID=176364（infosec-136451319-120925-1602-168.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176364&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [37/62] 知识ID=233214（infosec-220645020-120925-1600-164.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233214&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [38/62] 知识ID=233094（dishuiji-73467304-170425-1627-12.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233094&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [39/62] 知识ID=293534（dishuiji-73467294-170425-1710-26.pdf） -> 获取切片中...
+2025-11-04 11:53:33 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293534&pageNo=1&pageSize=100
+2025-11-04 11:53:33 | INFO | KnowledgeSliceCollector | [40/62] 知识ID=233124（dishuiji-73468392-170425-1629-18.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233124&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [41/62] 知识ID=293564（dishuiji-73468374-170425-1712-32.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293564&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [42/62] 知识ID=293594（dishuiji-84714526-170425-1711-30.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293594&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [43/62] 知识ID=293444（8000_考勤管理制度.docx） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293444&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [44/62] 知识ID=233034（8000服务号.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233034&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [45/62] 知识ID=293474（AIdept-04-01Charles-170425-1627-10.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293474&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [46/62] 知识ID=233064（AIdept-230183748-170425-1707-24.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233064&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [47/62] 知识ID=293504（dishuiji-72424343-170425-1628-16.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293504&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [48/62] 知识ID=293414（7000.docx） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293414&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [49/62] 知识ID=233004（7000_2.docx） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233004&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [50/62] 知识ID=176244（7000.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176244&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [51/62] 知识ID=176274（7000_1.docx） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176274&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [52/62] 知识ID=176304（7000_3.docx） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176304&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [53/62] 知识ID=293384（6000.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293384&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [54/62] 知识ID=232974（12+天宫-自动化测试综合管理平台.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232974&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [55/62] 知识ID=176214（2024.6.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176214&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [56/62] 知识ID=293354（6000.docx） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293354&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [57/62] 知识ID=232944（【海外线3月】Sourcing AI .pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232944&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [58/62] 知识ID=176154（【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf） -> 获取切片中...
+2025-11-04 11:53:34 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176154&pageNo=1&pageSize=100
+2025-11-04 11:53:34 | INFO | KnowledgeSliceCollector | [59/62] 知识ID=176184（【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf） -> 获取切片中...
+2025-11-04 11:53:35 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176184&pageNo=1&pageSize=100
+2025-11-04 11:53:35 | INFO | KnowledgeSliceCollector | [60/62] 知识ID=293294（【创新线3月】买家背调.pdf） -> 获取切片中...
+2025-11-04 11:53:35 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293294&pageNo=1&pageSize=100
+2025-11-04 11:53:35 | INFO | KnowledgeSliceCollector | [61/62] 知识ID=293324（【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf） -> 获取切片中...
+2025-11-04 11:53:35 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293324&pageNo=1&pageSize=100
+2025-11-04 11:53:35 | INFO | KnowledgeSliceCollector | [62/62] 知识ID=232914（【海外线2月】Sourcing AI 用户体验优化+精确匹配场景深入.pdf） -> 获取切片中...
+2025-11-04 11:53:35 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232914&pageNo=1&pageSize=100
+2025-11-04 11:53:35 | INFO | KnowledgeSliceCollector | 共获取到 1959 条切片记录。
+2025-11-04 11:53:35 | INFO | KnowledgeSliceCollector | 结果已保存至文件：knowledge_62304_slices.csv
+2025-11-04 12:24:43 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 12:24:43 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 656d9793-9082-4cd3-863c-ffb5af2af0fd
+2025-11-04 12:24:43 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-11-04 12:24:43 | INFO | KnowledgeListDetailBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | 环境 prod 登录成功，用户：chenjialing
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | 开始获取知识库 62304 的知识与切片数据...
+2025-11-04 12:24:43 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=62304&pageNo=1&pageSize=100
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | [1/62] 知识ID=233514（url_long.pdf） -> 获取切片中...
+2025-11-04 12:24:43 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233514&pageNo=1&pageSize=100
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | [2/62] 知识ID=233484（自动化测试--模拟人工实现滑块验证.pdf） -> 获取切片中...
+2025-11-04 12:24:43 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233484&pageNo=1&pageSize=100
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | [3/62] 知识ID=176604（邮箱配置.docx） -> 获取切片中...
+2025-11-04 12:24:43 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176604&pageNo=1&pageSize=100
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | [4/62] 知识ID=294044（移动应用Android端的UI自动化测试实例（Appium+java）.pdf） -> 获取切片中...
+2025-11-04 12:24:43 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294044&pageNo=1&pageSize=100
+2025-11-04 12:24:43 | INFO | KnowledgeSliceCollector | [5/62] 知识ID=294014（国际线25-01需求方案.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294014&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [6/62] 知识ID=176574（【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176574&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [7/62] 知识ID=176544（dishuiji-166891585-170425-1704-22.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176544&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [8/62] 知识ID=176514（知识库模型评测.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176514&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [9/62] 知识ID=293894（买家邮件回复半自动化测试过程.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293894&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [10/62] 知识ID=293924（使用AI生成自动化测试脚本.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293924&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [11/62] 知识ID=293954（数据标注方法_表格数据.xlsx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293954&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [12/62] 知识ID=293984（小数据测试.xlsx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293984&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [13/62] 知识ID=233454（买家邮件自动化发送测试方法总结.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233454&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [14/62] 知识ID=176484（多主题表格数据_20250626_144234.xlsx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176484&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [15/62] 知识ID=233364（多主题表格数据_20250626_145035.xlsx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233364&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [16/62] 知识ID=233394（多主题表格数据_20250626_150007.xlsx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233394&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [17/62] 知识ID=233424（国际线25-01需求方案.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233424&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [18/62] 知识ID=293864（供应商邮箱验证功能测试总结.docx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293864&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [19/62] 知识ID=176424（测试软件.docx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176424&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [20/62] 知识ID=176454（多主题表格数据_20250626_134944.xlsx） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176454&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [21/62] 知识ID=233334（大模型安全解决方案白皮书.pdf） -> 获取切片中...
+2025-11-04 12:24:44 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233334&pageNo=1&pageSize=100
+2025-11-04 12:24:44 | INFO | KnowledgeSliceCollector | [22/62] 知识ID=293804（多主题表格数据.xlsx） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293804&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [23/62] 知识ID=293834（多主题表格数据_20250626_140918.xlsx） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293834&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [24/62] 知识ID=233244（MICTEST-191037941-170425-1630-20.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233244&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [25/62] 知识ID=233304（百卓优采接口自动化测试（使用postman）.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233304&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [26/62] 知识ID=293744（url_test.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293744&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [27/62] 知识ID=293774（WEB+UI+自动化测试.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293774&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [28/62] 知识ID=176394（MICTEST-128442622-170425-1627-14.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176394&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [29/62] 知识ID=293654（llava+13B+提示词自动化测试.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293654&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [30/62] 知识ID=293684（MICTEST-128442782-170425-1715-34.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293684&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [31/62] 知识ID=293714（MICTEST-184915059-170425-1711-28.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293714&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [32/62] 知识ID=293624（jacoco结合自动化测试统计集成测试代码覆盖率.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293624&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [33/62] 知识ID=233154（infosec-76649872-170425-1719-36.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233154&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [34/62] 知识ID=176334（FTM自动化测试集创建步骤.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176334&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [35/62] 知识ID=233184（infosec-184921960-120925-1600-166.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233184&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [36/62] 知识ID=176364（infosec-136451319-120925-1602-168.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176364&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [37/62] 知识ID=233214（infosec-220645020-120925-1600-164.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233214&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [38/62] 知识ID=233094（dishuiji-73467304-170425-1627-12.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233094&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [39/62] 知识ID=293534（dishuiji-73467294-170425-1710-26.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293534&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [40/62] 知识ID=233124（dishuiji-73468392-170425-1629-18.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233124&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [41/62] 知识ID=293564（dishuiji-73468374-170425-1712-32.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293564&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [42/62] 知识ID=293594（dishuiji-84714526-170425-1711-30.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293594&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [43/62] 知识ID=293444（8000_考勤管理制度.docx） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293444&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [44/62] 知识ID=233034（8000服务号.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233034&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [45/62] 知识ID=293474（AIdept-04-01Charles-170425-1627-10.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293474&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [46/62] 知识ID=233064（AIdept-230183748-170425-1707-24.pdf） -> 获取切片中...
+2025-11-04 12:24:45 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233064&pageNo=1&pageSize=100
+2025-11-04 12:24:45 | INFO | KnowledgeSliceCollector | [47/62] 知识ID=293504（dishuiji-72424343-170425-1628-16.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293504&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [48/62] 知识ID=293414（7000.docx） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293414&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [49/62] 知识ID=233004（7000_2.docx） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233004&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [50/62] 知识ID=176244（7000.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176244&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [51/62] 知识ID=176274（7000_1.docx） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176274&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [52/62] 知识ID=176304（7000_3.docx） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176304&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [53/62] 知识ID=293384（6000.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293384&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [54/62] 知识ID=232974（12+天宫-自动化测试综合管理平台.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232974&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [55/62] 知识ID=176214（2024.6.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176214&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [56/62] 知识ID=293354（6000.docx） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293354&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [57/62] 知识ID=232944（【海外线3月】Sourcing AI .pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232944&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [58/62] 知识ID=176154（【国内线2月】AI麦可-AI接待（流程+试用）&询盘生成回复优化.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176154&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [59/62] 知识ID=176184（【国内线3月】AI麦可-AI接待（用户修正）&询盘跟进（试用+授权+知识库）优化 .pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176184&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [60/62] 知识ID=293294（【创新线3月】买家背调.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293294&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [61/62] 知识ID=293324（【国内线】AI麦可-无人值守&产品升星 & 独立产品MVP.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293324&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | [62/62] 知识ID=232914（【海外线2月】Sourcing AI 用户体验优化+精确匹配场景深入.pdf） -> 获取切片中...
+2025-11-04 12:24:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=232914&pageNo=1&pageSize=100
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | 共获取到 1959 条切片记录。
+2025-11-04 12:24:46 | INFO | KnowledgeSliceCollector | 结果已保存至文件：knowledge_62304_slices.csv
+2025-11-04 12:26:46 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 12:26:46 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 0795ac5a-5e57-4cca-a627-0e7fb9c7ae7e
+2025-11-04 12:26:46 | INFO | KnowledgeListBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 初始化成功，base_url=https://aipublic.vemic.com
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | 环境 prod 登录成功，用户：chenjialing
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | 开始获取知识库 62274 的知识与切片数据...
+2025-11-04 12:26:46 | INFO | KnowledgeListBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/knowledge-list?knowledgeBaseId=62274&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [1/15] 知识ID=294494（test_Entable3.xlsx） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294494&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [2/15] 知识ID=176844（test_Entable2.xlsx） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176844&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [3/15] 知识ID=233934（test-Entable0.xlsx） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233934&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [4/15] 知识ID=176874（test-Entable1.xlsx） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=176874&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [5/15] 知识ID=294434（CC_light.pdf） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294434&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [6/15] 知识ID=294404（2209.01890v38.pdf） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294404&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [7/15] 知识ID=233754（NASDAQ_ADEA_2024-pages-3.pdf） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233754&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [8/15] 知识ID=233784（2405.01876v1.pdf） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233784&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [9/15] 知识ID=233814（ch2.pdf） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233814&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [10/15] 知识ID=233724（rfc9870_ipfix.pdf） -> 获取切片中...
+2025-11-04 12:26:46 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233724&pageNo=1&pageSize=100
+2025-11-04 12:26:46 | INFO | KnowledgeSliceCollector | [11/15] 知识ID=233664（ma616_iphone_ios3_1_user_guide-pages-21.pdf） -> 获取切片中...
+2025-11-04 12:26:47 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233664&pageNo=1&pageSize=100
+2025-11-04 12:26:47 | INFO | KnowledgeSliceCollector | [12/15] 知识ID=294344（doc1_python_beginner.pdf） -> 获取切片中...
+2025-11-04 12:26:47 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294344&pageNo=1&pageSize=100
+2025-11-04 12:26:47 | INFO | KnowledgeSliceCollector | [13/15] 知识ID=233694（ma616_iphone_ios3_1_user_guide-pages-23.pdf） -> 获取切片中...
+2025-11-04 12:26:47 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=233694&pageNo=1&pageSize=100
+2025-11-04 12:26:47 | INFO | KnowledgeSliceCollector | [14/15] 知识ID=294374（ma616_iphone_ios3_1_user_guide-pages-24.pdf） -> 获取切片中...
+2025-11-04 12:26:47 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=294374&pageNo=1&pageSize=100
+2025-11-04 12:26:47 | INFO | KnowledgeSliceCollector | [15/15] 知识ID=293264（Job_Requipment.docx） -> 获取切片中...
+2025-11-04 12:26:47 | INFO | KnowledgeListDetailBaseClient | 请求成功: https://aipublic.vemic.com/knowledge-base/slice-list-non-structed?knowledgeId=293264&pageNo=1&pageSize=100
+2025-11-04 12:26:47 | INFO | KnowledgeSliceCollector | 共获取到 738 条切片记录。
+2025-11-04 12:26:47 | INFO | KnowledgeSliceCollector | 结果已保存至文件：knowledge_62274_slices.csv
+2025-11-04 12:49:56 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 12:49:56 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4d362c53-701f-4acd-bd84-d40e88a51e73
+2025-11-04 13:33:30 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 13:33:42 | INFO | SessionManager | get_Session接口登录失败: Expecting value: line 1 column 1 (char 0)
+2025-11-04 13:33:42 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{'http': 'http://192.168.16.110:9090'}
+2025-11-04 13:34:22 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 13:34:22 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 210c93b2-0631-4fed-bc02-02c6866274af
+2025-11-04 13:34:22 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{'http': 'http://192.168.16.110:9090'}
+2025-11-04 13:39:16 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 13:39:16 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 656be38a-c399-4476-b774-a4ad0509d33d
+2025-11-04 13:39:16 | INFO | FileUploadClient | 这个是FileUploadClient请求的相关内容，请求头：{'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'},请求代理：{'http': 'http://192.168.16.110:9090'}
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_1.xlsx
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"mxGnuYQEGJit","fileName":"squad_knowledge_1.xlsx","fileUrl":"//aipublic.vemic.com/file/download/mxGnuYQEGJit","fileSize":35.89,"fileExtension":"xlsx"}}
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_2.xlsx
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"imxEGgdAmQHj","fileName":"squad_knowledge_2.xlsx","fileUrl":"//aipublic.vemic.com/file/download/imxEGgdAmQHj","fileSize":33.73,"fileExtension":"xlsx"}}
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_3.xlsx
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"EnGxgVJjUmlf","fileName":"squad_knowledge_3.xlsx","fileUrl":"//aipublic.vemic.com/file/download/EnGxgVJjUmlf","fileSize":27.88,"fileExtension":"xlsx"}}
+2025-11-04 13:39:17 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_4.xlsx
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"HQExAeOdamls","fileName":"squad_knowledge_4.xlsx","fileUrl":"//aipublic.vemic.com/file/download/HQExAeOdamls","fileSize":33.29,"fileExtension":"xlsx"}}
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_5.xlsx
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"knQJXEFdsmHI","fileName":"squad_knowledge_5.xlsx","fileUrl":"//aipublic.vemic.com/file/download/knQJXEFdsmHI","fileSize":34.02,"fileExtension":"xlsx"}}
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_6.xlsx
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"VEJQSzOKOnli","fileName":"squad_knowledge_6.xlsx","fileUrl":"//aipublic.vemic.com/file/download/VEJQSzOKOnli","fileSize":37.23,"fileExtension":"xlsx"}}
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_7.xlsx
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"imQnGZdrvEDy","fileName":"squad_knowledge_7.xlsx","fileUrl":"//aipublic.vemic.com/file/download/imQnGZdrvEDy","fileSize":37.49,"fileExtension":"xlsx"}}
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_8.xlsx
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"QnGJPymEKxDt","fileName":"squad_knowledge_8.xlsx","fileUrl":"//aipublic.vemic.com/file/download/QnGJPymEKxDt","fileSize":48.73,"fileExtension":"xlsx"}}
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_9.xlsx
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"WmJxKodcJnil","fileName":"squad_knowledge_9.xlsx","fileUrl":"//aipublic.vemic.com/file/download/WmJxKodcJnil","fileSize":40.69,"fileExtension":"xlsx"}}
+2025-11-04 13:39:18 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_10.xlsx
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"hEQmarZxFJDC","fileName":"squad_knowledge_10.xlsx","fileUrl":"//aipublic.vemic.com/file/download/hEQmarZxFJDC","fileSize":39.75,"fileExtension":"xlsx"}}
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_11.xlsx
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"kmJQthOKOnlN","fileName":"squad_knowledge_11.xlsx","fileUrl":"//aipublic.vemic.com/file/download/kmJQthOKOnlN","fileSize":42.95,"fileExtension":"xlsx"}}
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_12.xlsx
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"TnaQzAmUPxlG","fileName":"squad_knowledge_12.xlsx","fileUrl":"//aipublic.vemic.com/file/download/TnaQzAmUPxlG","fileSize":40.21,"fileExtension":"xlsx"}}
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_13.xlsx
+2025-11-04 13:39:19 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"kQEnXOwrJJiI","fileName":"squad_knowledge_13.xlsx","fileUrl":"//aipublic.vemic.com/file/download/kQEnXOwrJJiI","fileSize":39.28,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_14.xlsx
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"eQmxBrFdaJHl","fileName":"squad_knowledge_14.xlsx","fileUrl":"//aipublic.vemic.com/file/download/eQmxBrFdaJHl","fileSize":38.87,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_15.xlsx
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"TQaEuDnlNJIG","fileName":"squad_knowledge_15.xlsx","fileUrl":"//aipublic.vemic.com/file/download/TQaEuDnlNJIG","fileSize":39.57,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_16.xlsx
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"tmAEuXQTNxIf","fileName":"squad_knowledge_16.xlsx","fileUrl":"//aipublic.vemic.com/file/download/tmAEuXQTNxIf","fileSize":42.78,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_17.xlsx
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"bJnEvVwrvxiD","fileName":"squad_knowledge_17.xlsx","fileUrl":"//aipublic.vemic.com/file/download/bJnEvVwrvxiD","fileSize":37.09,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_18.xlsx
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"hmQJtsZEVniy","fileName":"squad_knowledge_18.xlsx","fileUrl":"//aipublic.vemic.com/file/download/hmQJtsZEVniy","fileSize":34.16,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_19.xlsx
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"enJxtfdGmQHs","fileName":"squad_knowledge_19.xlsx","fileUrl":"//aipublic.vemic.com/file/download/enJxtfdGmQHs","fileSize":37.29,"fileExtension":"xlsx"}}
+2025-11-04 13:39:20 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_20.xlsx
+2025-11-04 13:39:21 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"qJEmKjwxsQlI","fileName":"squad_knowledge_20.xlsx","fileUrl":"//aipublic.vemic.com/file/download/qJEmKjwxsQlI","fileSize":38.51,"fileExtension":"xlsx"}}
+2025-11-04 13:39:21 | INFO | FileUploadClient | 这个是上传的文件路径squad_excel_files\squad_knowledge_21.xlsx
+2025-11-04 13:39:21 | INFO | FileUploadClient | 这个是文件上传接口的返回结果：{"success":true,"code":0,"msg":"success","data":{"ffsId":"bmQnaHZlqJIj","fileName":"squad_knowledge_21.xlsx","fileUrl":"//aipublic.vemic.com/file/download/bmQnaHZlqJIj","fileSize":27.53,"fileExtension":"xlsx"}}
+2025-11-04 14:22:39 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-04 14:22:39 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: dd1f60db-2244-4e3b-be88-e9ec3b6d2779
+2025-11-06 12:20:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-06 12:20:10 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 6ff079d4-3ab9-46f0-8d53-018561a0d5cc
+2025-11-06 12:22:05 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-06 12:22:05 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 65bf696f-4600-4b69-92b5-37dc060068c8
+2025-11-06 12:22:40 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-06 12:22:40 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 32f39030-4747-4457-bce7-8720393ad4bc
+2025-11-06 13:50:29 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-06 13:50:29 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7c52d5f5-df27-4b92-a1e0-a41887ad25c2
+2025-11-07 14:32:22 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-07 14:32:22 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: b186050e-daae-415c-8e73-6cbd6c66b214
+2025-11-07 14:33:31 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-07 14:33:31 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 06251545-0687-49e1-83a8-4390efbaa305
+2025-11-07 14:35:32 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-07 14:35:32 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3219d597-e110-4322-b112-4dc27691a3bb
+2025-11-07 14:48:01 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-07 14:48:01 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 207cb632-5d52-496b-b0c6-23d056946553
+2025-11-18 10:12:14 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:12:14 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2726efba-011c-481a-bf8b-7055de0ab271
+2025-11-18 10:14:01 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:14:01 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4e8ac496-f4ab-4750-abcb-1c10b4f0a384
+2025-11-18 10:24:38 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:24:38 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: c10133d1-af03-43d7-a08c-c3dd41d4e01f
+2025-11-18 10:25:23 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:25:23 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 62c83325-d74e-4920-bae5-67160883b3b0
+2025-11-18 10:26:39 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:26:39 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f045b884-e116-491f-8e19-3df7205f3125
+2025-11-18 10:27:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:27:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d59ba5aa-17e4-46c9-8b28-c527ecdec120
+2025-11-18 10:28:38 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:28:38 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3a6a9a96-c8b6-4edd-9e17-7315ff395aa3
+2025-11-18 10:29:59 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:29:59 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 66db1839-df66-4e8b-9d8c-c7f205dd783e
+2025-11-18 10:34:07 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 10:34:07 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 5b006448-2cc4-43ed-8835-8a5f1a5d9e10
+2025-11-18 11:24:32 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 11:24:32 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: c8e5aa72-39ae-4a0e-87e9-6c6087727bea
+2025-11-18 11:25:46 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 11:25:46 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 0d17af12-057b-4292-9010-c0f87f842dbd
+2025-11-18 11:55:58 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 11:55:58 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4edccff4-ea3a-4f2a-90ef-c5ad0d460965
+2025-11-18 12:10:58 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 12:11:00 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 69f82647-b639-4824-8b3a-5b86cfd16065
+2025-11-18 12:11:41 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 12:11:41 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2a0dcfb0-6777-4b72-8a7f-ce66218700b0
+2025-11-18 12:16:16 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 12:16:17 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 57ef06e1-9177-4d4e-8bcd-b36ca851bf08
+2025-11-18 12:20:28 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 12:20:28 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 40591c7f-0416-4938-b42b-56a65d34ae6f
+2025-11-18 12:22:40 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 12:22:40 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8ad3ab95-6418-4764-89b2-0f8c4a8c0ef5
+2025-11-18 12:28:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 12:28:54 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: c69010b1-8556-4d6b-aa28-34d8e3f96859
+2025-11-18 13:04:43 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 13:04:43 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2c6331d6-79a1-4c6f-b27f-359827c239ee
+2025-11-18 13:06:45 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 13:06:45 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: b8a22538-6ee7-4069-82bb-5f0fac169fc7
+2025-11-18 15:51:35 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 15:51:35 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4fa9d740-9929-4fe0-b549-c8f8d5cd3868
+2025-11-18 17:22:58 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 17:22:58 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 709d534b-dd8f-4087-808a-8a4abe3dfddc
+2025-11-18 17:35:32 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-18 17:35:32 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 108c158b-b882-4f0c-a890-8981ca43fdec
+2025-11-19 08:43:50 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 08:43:50 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 3244954b-d453-4b98-bc99-a6896042c335
+2025-11-19 08:48:51 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 08:48:51 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4e15ee6e-14ac-4570-b8e8-03cd587c5b38
+2025-11-19 08:58:23 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 08:58:23 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 2ca65032-7731-480b-b1ef-ea58e5f6ff77
+2025-11-19 10:14:26 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 10:14:26 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ddc7fd6c-ac00-429d-a1be-6916268b21e0
+2025-11-19 10:17:48 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 10:17:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 117c0da8-d3c2-4e52-b59d-b4ee30010605
+2025-11-19 12:14:31 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 12:14:31 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9aef378a-90cb-43c1-b37b-2b3c402b1812
+2025-11-19 13:02:08 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-19 13:02:08 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 64e2e99e-6258-4c90-81cf-37801a377b9b
+2025-11-20 11:52:19 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-20 11:52:20 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: e47497f9-5bc8-4825-876a-ceaef20cddfc
+2025-11-20 12:20:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-20 12:20:54 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: e07e3662-f800-4986-9fac-3574f9739bb9
+2025-11-20 12:25:53 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-20 12:25:53 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: eb57b249-f7ac-49fd-82de-0e58ef577c12
+2025-11-20 13:31:08 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-20 13:31:08 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 7e65248f-b1ce-468e-86ca-68189c2c4253
+2025-11-20 15:33:17 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-20 15:33:17 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 4b87d6e9-c2fe-4203-86f0-ebdcb42b9160
+2025-11-20 15:33:37 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-20 15:33:37 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 19e59164-03fb-45ca-9824-6a63ef692330
+2025-11-24 08:45:59 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 08:45:59 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 65a4c513-1964-4481-9c91-13fe3c37deec
+2025-11-24 08:46:59 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 08:46:59 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: c11f136c-307d-4158-b512-140c8de9acd7
+2025-11-24 09:01:22 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 09:01:22 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 1f97df11-d29e-46b1-87e4-da7fbae69995
+2025-11-24 09:03:14 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 09:03:14 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a76fc37d-a127-4428-8b9f-f0314045dfe5
+2025-11-24 10:19:53 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 10:19:53 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8d79c6ee-0494-4e0d-b8fb-86af47211420
+2025-11-24 10:25:35 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 10:25:35 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ddb8e697-6668-449b-a129-8e7f8644a4c5
+2025-11-24 10:43:57 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 10:43:57 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: c6104855-eda7-4b8d-ac23-f8972a9f748a
+2025-11-24 10:44:18 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 10:44:18 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: e91ceca6-ef94-44a0-827a-137484cde322
+2025-11-24 11:52:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 11:52:50 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d4129ad8-6986-446d-9570-1b0a59fd824e
+2025-11-24 15:25:02 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-11-24 15:25:02 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: bf58b7e6-cf23-4300-af9e-734cd50f71f1
+2025-12-12 16:01:21 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-12 16:01:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: fe5a952a-945e-4249-a088-2c2fcf2aec95
+2025-12-12 16:10:12 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-12 16:10:12 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 6857cd37-f2c6-48c0-8ffb-1a5b2b7e585b
+2025-12-12 16:11:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-12 16:11:10 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: be3fb621-98ef-42b1-9a57-ac6ef52c86c8
+2025-12-12 16:13:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-12 16:13:10 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 44fefc5b-3c9e-40ff-ae8c-e37e18b385e5
+2025-12-12 16:19:49 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-12 16:19:49 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 744e5ac8-c740-4b90-844e-785686615f7c
+2025-12-12 16:35:54 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-12 16:35:54 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: bf97f7c8-92e2-4a1c-b5d7-e614388ab286
+2025-12-15 08:46:08 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-15 08:46:16 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d33e743f-acda-4709-b260-ca3ba3590fb4
+2025-12-15 08:47:39 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-15 08:47:39 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: fcac9499-c96a-4fe6-bd57-18c7ad461c0d
+2025-12-15 09:19:55 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-15 09:19:56 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 547f64a2-3e32-43b2-b32c-812cebaf1519
+2025-12-15 09:21:50 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-15 09:21:50 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d618f7cb-4fbf-4daf-925b-4b532ec515c9
+2025-12-22 08:51:39 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 08:51:39 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 0309e957-1a65-4423-a1d5-b59e803e8d8c
+2025-12-22 08:53:55 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 08:53:55 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: ca5a4923-7dde-4206-85b3-b4e6bb4ab901
+2025-12-22 09:17:17 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 09:17:18 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 03dff939-5e8f-47ac-b5ea-f8181e40c470
+2025-12-22 09:19:29 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 09:19:30 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f5b4d743-fd6d-4b56-8bea-15ab196fed5d
+2025-12-22 09:21:31 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 09:21:31 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: bddd7efc-3d99-425e-946b-1f39a7d5463a
+2025-12-22 09:22:45 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 09:22:45 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 8fba3b00-91d3-42c5-b556-801e16cdb9fc
+2025-12-22 09:24:10 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 09:24:10 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9908b49c-3aca-4936-a130-d9dd86e7547b
+2025-12-22 09:25:29 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-22 09:25:29 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f32374ca-93c5-444c-9f9e-125ae1963e1a
+2025-12-25 10:41:21 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 10:41:21 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d8b9bb9d-1208-4e5d-b9b6-7fee95e63d36
+2025-12-25 10:43:35 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 10:43:35 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: d06865de-1ec3-480f-b9d5-4945952e5b0c
+2025-12-25 10:44:59 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 10:44:59 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: f2fef457-07d1-4b80-881f-21fce56108f0
+2025-12-25 15:51:07 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 15:51:07 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 451d5c28-cc71-431a-9636-9805d6a990fe
+2025-12-25 15:54:41 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 15:54:42 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 03881567-a452-4678-b9d4-634d04062d50
+2025-12-25 15:56:59 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 15:56:59 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 9bb19e3a-f617-42c4-81b4-f1bbec2f7695
+2025-12-25 17:33:31 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 17:33:31 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: a7c98b47-b021-428d-b62d-e154e99eb00b
+2025-12-25 17:45:19 | INFO | SessionManager | https://aipublic.vemic.com/auth/login
+2025-12-25 17:45:19 | INFO | SessionManager | get_Session接口登录用户 chenjialing 成功，SESSION_ID: 12a8ac88-ab64-479d-91ce-c19be7571422

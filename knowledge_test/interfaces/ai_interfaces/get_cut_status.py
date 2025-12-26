@@ -164,8 +164,8 @@ def get_file_paths(file_fold_path: str, extensions: List[str] = None) -> List[st
 if __name__ == "__main__":
   
     env = "formal"
-    user_name = "zhuli1001"
-    file_path = r"D:\Users\zhuli1001\pyprojects\LangChainTest\knowledge-test\data\input\表格\多主题表格数据_20250626_140918.xlsx"
+    user_name = "chenjialing"
+    file_path = r"C:\Users\chenjialing\Desktop\学习内容整理文档\软件测试学习资料\《软件安全测试艺术》ch01.pdf"
 
     # 1、登陆获取session_id
     session_manager = SessionManager(env= env)
